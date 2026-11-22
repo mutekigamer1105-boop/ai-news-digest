@@ -65,6 +65,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rM0I3cXRGRTZuZVFpdUhXbWc1cFhxY0NOdHI4bUw0aF81SW9SRDlJMnZQWFlJdmF0NkdBZGUxVnNrNy10VGNiN0tHYW5rOVdQbXRnY2F6ckxZTEx4Y01n?oc=5\" target=\"_blank\">Feasibility and impact of a large language model pipeline for surgical trial abstracts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nature</font>",
    "fetched_at": "2026-10-29T10:36:48+00:00"
+  },
+  {
+   "id": "web-1035-29563279ba",
+   "source_id": "news",
+   "source_name": "新华网客户端",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "新华网科技观察丨AI智能体：不止聊天，真能干活 - 新华网客户端",
+   "summary": "新华网科技观察丨AI智能体：不止聊天，真能干活 &nbsp;&nbsp; 新华网客户端",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX0FHR0FuUHYtWF94VFhyTVlkSVdXWE1wZXNwa0ZBWTRrdE5ycFAxUXZmU0xERF8zMWg1Ui1PY09TazROdVBSRlZBUWJ5QzVRMWllZGZCV05BR1ktcXN0ZE5nbUFNZ0ZiaWFpOWZJcG5tVDhaclFaNGd4d1Q1UVI1b0x3UkZFb2VWQ29Wc09GaHBBTk1yMlFFSGx3?oc=5",
+   "published_at": "2026-05-26T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQX0FHR0FuUHYtWF94VFhyTVlkSVdXWE1wZXNwa0ZBWTRrdE5ycFAxUXZmU0xERF8zMWg1Ui1PY09TazROdVBSRlZBUWJ5QzVRMWllZGZCV05BR1ktcXN0ZE5nbUFNZ0ZiaWFpOWZJcG5tVDhaclFaNGd4d1Q1UVI1b0x3UkZFb2VWQ29Wc09GaHBBTk1yMlFFSGx3?oc=5\" target=\"_blank\">新华网科技观察丨AI智能体：不止聊天，真能干活</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新华网客户端</font>",
+   "fetched_at": "2026-11-22T12:10:00+00:00"
   }
  ]
 }
