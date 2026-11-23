@@ -1,0 +1,25 @@
+{
+ "items": [
+  {
+   "id": "web-641-34a89f3ee6",
+   "source_id": "news",
+   "source_name": "mistral.ai",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Magistral - mistral.ai",
+   "summary": "Magistral &nbsp;&nbsp; mistral.ai",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBYZGFxUDR4blAtUjBhODdFRGlhWmxWMlVJTW9rcVRjdHIwWkZVMFkwajFLSTVVMTM4YWtJWS1fZk5DdTV6b3o1ZGNn?oc=5",
+   "published_at": "2025-06-10T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTFBYZGFxUDR4blAtUjBhODdFRGlhWmxWMlVJTW9rcVRjdHIwWkZVMFkwajFLSTVVMTM4YWtJWS1fZk5DdTV6b3o1ZGNn?oc=5\" target=\"_blank\">Magistral</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">mistral.ai</font>",
+   "fetched_at": "2026-11-23T13:54:20+00:00"
+  }
+ ]
+}

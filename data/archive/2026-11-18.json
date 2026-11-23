@@ -14021,6 +14021,95 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxORlExTDI4WnpUN2NBSDRncFpFcktrdmc3QjhIVVcySU5qcWt2MU1pTFVldTVsckJfMU1kcGFLaUFVbFQyVEF4NEl3NlhfdnhYdWY3ZGRQazl0ai1DWUZqUzBocHoxZDgtRGsxYVhfR1dHQXo3VXhJamx2TnUzTi02YWsydGltaktaaFZRRUptNGRJYkNIaWt4cHdpNlFHa3dLclg5OEVfWlpyekI0RWFLNGxBZURtMm1QRmFnbE1nRGx0Y20wRXBsaENJb0VCR2M4SmZzMnpVQXJUVW80UW1RbVVPY3c5bTNh?oc=5\" target=\"_blank\">Physical AI startup Humyn Labs raises $47 million in Series A funding to expand global operations</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
    "fetched_at": "2026-11-22T12:10:00+00:00"
+  },
+  {
+   "id": "web-882-9c3c6c7c10",
+   "source_id": "news",
+   "source_name": "CSDN",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "从聊天机器人到AI智能体：工具调用与工作流如何重塑自动化边界 - CSDN",
+   "summary": "从聊天机器人到AI智能体：工具调用与工作流如何重塑自动化边界 &nbsp;&nbsp; CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DYlRORXB1QjUxTXNmTTRFeGhwLW5neG52ckFVQkVFUlFkZGJveGoyNVRlaHE4cllJNm9GYlBmeXJESkdaaWxFMDJRQ28zZG9IV1h3dUlUUGQ1SndValV3?oc=5",
+   "published_at": "2026-11-18T19:45:43+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DYlRORXB1QjUxTXNmTTRFeGhwLW5neG52ckFVQkVFUlFkZGJveGoyNVRlaHE4cllJNm9GYlBmeXJESkdaaWxFMDJRQ28zZG9IV1h3dUlUUGQ1SndValV3?oc=5\" target=\"_blank\">从聊天机器人到AI智能体：工具调用与工作流如何重塑自动化边界</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
+   "fetched_at": "2026-11-23T13:54:20+00:00"
+  },
+  {
+   "id": "web-859-50a5ed4a91",
+   "source_id": "news",
+   "source_name": "东方财富网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "中美大模型密集“上新”！AI智能体加速走向任务交付(附股) - 东方财富网",
+   "summary": "中美大模型密集“上新”！AI智能体加速走向任务交付(附股) &nbsp;&nbsp; 东方财富网",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GVzZFcGdwWVl5M3dRZ1JKYVFSMTdtbGhBcy1GZ1Z0WWNmbUFpOWVySDFxUnZ2R204VVRMYmtFMFRIeXlqYy04elg5MDBJQ1pUUlFXMHJfOXZBMmdyZ0w3Yw?oc=5",
+   "published_at": "2026-11-18T18:15:49+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GVzZFcGdwWVl5M3dRZ1JKYVFSMTdtbGhBcy1GZ1Z0WWNmbUFpOWVySDFxUnZ2R204VVRMYmtFMFRIeXlqYy04elg5MDBJQ1pUUlFXMHJfOXZBMmdyZ0w3Yw?oc=5\" target=\"_blank\">中美大模型密集“上新”！AI智能体加速走向任务交付(附股)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富网</font>",
+   "fetched_at": "2026-11-23T13:54:20+00:00"
+  },
+  {
+   "id": "web-881-d88df0df75",
+   "source_id": "news",
+   "source_name": "CSDN",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI智能体选型四大硬标准：状态管理、工具调用、可观测性与确定性 - CSDN",
+   "summary": "AI智能体选型四大硬标准：状态管理、工具调用、可观测性与确定性 &nbsp;&nbsp; CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wclBUTUN5dFNTclNTbTZLY1k4d1YycGFiQUlFVDZZaWlwQTJWd1NGdlU2aEFfcl9Mdk5BNDJ0MmNObThLY0ZhcHFWZzZrRy1MVDBjSWgxbTBLZHRUYmdB?oc=5",
+   "published_at": "2026-11-18T15:46:34+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wclBUTUN5dFNTclNTbTZLY1k4d1YycGFiQUlFVDZZaWlwQTJWd1NGdlU2aEFfcl9Mdk5BNDJ0MmNObThLY0ZhcHFWZzZrRy1MVDBjSWgxbTBLZHRUYmdB?oc=5\" target=\"_blank\">AI智能体选型四大硬标准：状态管理、工具调用、可观测性与确定性</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
+   "fetched_at": "2026-11-23T13:54:20+00:00"
+  },
+  {
+   "id": "web-852-7efbc8b0b9",
+   "source_id": "news",
+   "source_name": "CSDN",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI智能体选型指南：四个硬标准避免落地踩坑 - CSDN",
+   "summary": "AI智能体选型指南：四个硬标准避免落地踩坑 &nbsp;&nbsp; CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5va1RiUUpwNnpsdE9makE0cXNfeW1vTTlqNDRXcWhlTVdRd09NS0daeWRIcjR1d2JKWEg5UC1hWTdMbjJnY3I5ZXRzZHJrMGdZdzg1UnQ4RUN6X0wxcGpv?oc=5",
+   "published_at": "2026-11-18T14:01:25+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5va1RiUUpwNnpsdE9makE0cXNfeW1vTTlqNDRXcWhlTVdRd09NS0daeWRIcjR1d2JKWEg5UC1hWTdMbjJnY3I5ZXRzZHJrMGdZdzg1UnQ4RUN6X0wxcGpv?oc=5\" target=\"_blank\">AI智能体选型指南：四个硬标准避免落地踩坑</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
+   "fetched_at": "2026-11-23T13:54:20+00:00"
   }
  ]
 }

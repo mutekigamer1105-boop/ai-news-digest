@@ -12897,6 +12897,51 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5yZ0U0dGRlaVZCYVliZ0pGX0s1V0pLS2lrRHYzTkhNNXA0SUtvZFFEVmpOUnZLZW11RjZkMHA3T2txY05tVnNjU1hWcWNzLXFHV180?oc=5\" target=\"_blank\">大模型与AI智能体时代，金融机构如何从风险防御到价值经营？2026年“陆家嘴金融沙龙金融科技专场”9月18日开启</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">第一财经</font>",
    "fetched_at": "2026-11-21T11:55:58+00:00"
+  },
+  {
+   "id": "web-894-2b10fba4c2",
+   "source_id": "news",
+   "source_name": "东方财富网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "Meta：旗下AI智能体Muse已在澳大利亚的iOS、Android、Muse.ai和Mac应用上线 - 东方财富网",
+   "summary": "Meta：旗下AI智能体Muse已在澳大利亚的iOS、Android、Muse.ai和Mac应用上线 &nbsp;&nbsp; 东方财富网",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uSGtjcFBtOW9yTllyNTk3V0RzVXBYTTVrOFBmVUduMUZBakVPYURsZ3dsX29UcEYzcVZkV2d5SV9HTnBkNWpLcXRsWm91TGFpM0hOU2l3N3dNQS1LTmFlMw?oc=5",
+   "published_at": "2026-11-17T18:35:35+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uSGtjcFBtOW9yTllyNTk3V0RzVXBYTTVrOFBmVUduMUZBakVPYURsZ3dsX29UcEYzcVZkV2d5SV9HTnBkNWpLcXRsWm91TGFpM0hOU2l3N3dNQS1LTmFlMw?oc=5\" target=\"_blank\">Meta：旗下AI智能体Muse已在澳大利亚的iOS、Android、Muse.ai和Mac应用上线</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富网</font>",
+   "fetched_at": "2026-11-23T13:54:20+00:00"
+  },
+  {
+   "id": "web-864-947dd8d9bb",
+   "source_id": "news",
+   "source_name": "IBM",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "借助软件治理扩展智能体 AI - IBM",
+   "summary": "借助软件治理扩展智能体 AI &nbsp;&nbsp; IBM",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY0xReDBwV0VmeUQ2d0RuemRQYnd6QlhNRnRSZ0ZYdnJUNXNIQWVlQ0dwQ1lqQzFhTEdpV3N3XzN3enVhOEhvdUluMDFqd2MtOFhSRTZnSm1tOFlRbWxoaEU5OFhIbDNBcVRlNnNQYVBEb010UnYtbTcyNkFiUkZrLVRnd3hKRVQzajROOA?oc=5",
+   "published_at": "2026-11-17T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent",
+    "治理"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQY0xReDBwV0VmeUQ2d0RuemRQYnd6QlhNRnRSZ0ZYdnJUNXNIQWVlQ0dwQ1lqQzFhTEdpV3N3XzN3enVhOEhvdUluMDFqd2MtOFhSRTZnSm1tOFlRbWxoaEU5OFhIbDNBcVRlNnNQYVBEb010UnYtbTcyNkFiUkZrLVRnd3hKRVQzajROOA?oc=5\" target=\"_blank\">借助软件治理扩展智能体 AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IBM</font>",
+   "fetched_at": "2026-11-23T13:54:20+00:00"
   }
  ]
 }

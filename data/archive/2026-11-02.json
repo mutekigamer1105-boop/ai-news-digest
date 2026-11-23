@@ -12298,6 +12298,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQUmU5ZDh1Y0Iwd0NTcDN0VVQ4czVMTXNOQlhBVU9DdEQ0M3M2MzdpbFN1NUFISkUxVlBVWTFTSUt3c1NNbXhfQ05XS0JJLVNqM09JX0xTOW5QNkN6Sm9PdEdvQkptRTFQQTVxd0pCR1pPUlBHVTc3U21wcnJ6TU1ZVDZsUzN2Sml5S2xuUTVzR3NuZk5BQXdmdg?oc=5\" target=\"_blank\">Intel (INTC) Joined A $700 Million AI Startup Funding Round</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
    "fetched_at": "2026-11-12T12:00:17+00:00"
+  },
+  {
+   "id": "web-903-1cf4e02ce6",
+   "source_id": "news",
+   "source_name": "IBM",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "IBM 被评为 2026 年 Gartner Magic Quadrant AI 智能体管理平台领导者 - IBM",
+   "summary": "IBM 被评为 2026 年 Gartner Magic Quadrant AI 智能体管理平台领导者 &nbsp;&nbsp; IBM",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSmpWZklPU05jT0RrRVNDVV9nemtLNl9xcnZfZG0tSVNTMUNxOElrdHlrOVRCT211blppQ213N1p6ZV9HTXVadE9rcXhYQm1tOWhKYlhaU0NRbDNlXzRRclVTVHplQUVBOVFWeS1ONGJsV3JyQlJvd2V1WGFnX0dSbVVWay0xSFhWY1h6V0ROYmhjTzllRHV0XzR1dTVZcERYR2Fyajd3RzI5b0x1bHg2U1dXYUFnNm9ZNVZ1TjBHZXJQOGctMXYtY3VPUQ?oc=5",
+   "published_at": "2026-11-02T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNSmpWZklPU05jT0RrRVNDVV9nemtLNl9xcnZfZG0tSVNTMUNxOElrdHlrOVRCT211blppQ213N1p6ZV9HTXVadE9rcXhYQm1tOWhKYlhaU0NRbDNlXzRRclVTVHplQUVBOVFWeS1ONGJsV3JyQlJvd2V1WGFnX0dSbVVWay0xSFhWY1h6V0ROYmhjTzllRHV0XzR1dTVZcERYR2Fyajd3RzI5b0x1bHg2U1dXYUFnNm9ZNVZ1TjBHZXJQOGctMXYtY3VPUQ?oc=5\" target=\"_blank\">IBM 被评为 2026 年 Gartner Magic Quadrant AI 智能体管理平台领导者</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IBM</font>",
+   "fetched_at": "2026-11-23T13:54:20+00:00"
   }
  ]
 }

@@ -1,0 +1,26 @@
+{
+ "items": [
+  {
+   "id": "web-175-0a54adfd2b",
+   "source_id": "news",
+   "source_name": "Stanford HAI",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Hallucinating Law: Legal Mistakes with Large Language Models are Pervasive - Stanford HAI",
+   "summary": "Hallucinating Law: Legal Mistakes with Large Language Models are Pervasive &nbsp;&nbsp; Stanford HAI",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMVpYa0NrRGozN2dGcHJ1MnlzRVc1YWpOQjdHVEhpbHFkbXd6NnJYa0w4aXo2NHc2QzcxLW1BSWpkUTJJQ3EteUNmel9KNWNleTdZVUZRc2NkQkdmR0ZQcUJzeUgtdU1TTDMzUUNfdVpOb011dkt1Vl9CdHpRT3hGOWNVVlZLbEN1eUV4SmpJcHlWMGNfSUlCVHFqMElHRFE?oc=5",
+   "published_at": "2024-01-11T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOMVpYa0NrRGozN2dGcHJ1MnlzRVc1YWpOQjdHVEhpbHFkbXd6NnJYa0w4aXo2NHc2QzcxLW1BSWpkUTJJQ3EteUNmel9KNWNleTdZVUZRc2NkQkdmR0ZQcUJzeUgtdU1TTDMzUUNfdVpOb011dkt1Vl9CdHpRT3hGOWNVVlZLbEN1eUV4SmpJcHlWMGNfSUlCVHFqMElHRFE?oc=5\" target=\"_blank\">Hallucinating Law: Legal Mistakes with Large Language Models are Pervasive</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Stanford HAI</font>",
+   "fetched_at": "2026-11-23T13:54:20+00:00"
+  }
+ ]
+}

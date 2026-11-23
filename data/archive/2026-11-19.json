@@ -13191,6 +13191,51 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9ScVotSFNubUFsUXphSFVPNWQ0UFNoaUlKOFpwejZ2UVh5LWRiUDB3emFhaGZKT0pPSWF3ejMxdnQwZ1JTbFktcGoycTdUNXluZnlpUENvYndkcktiS2xWcFFUVzdNZ0FXQjJHSGRlTDRWbE80ZEY3dFNRdw?oc=5\" target=\"_blank\">Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NVIDIA Blog</font>",
    "fetched_at": "2026-11-22T12:10:00+00:00"
+  },
+  {
+   "id": "web-868-992b451bf5",
+   "source_id": "news",
+   "source_name": "CSDN",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI智能体选型与落地：2026生产级方案、评测与成本控制 - CSDN",
+   "summary": "AI智能体选型与落地：2026生产级方案、评测与成本控制 &nbsp;&nbsp; CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mcnpUUmJCd3JmdHlnMEN6U0cwM056UlJJaGdKa2NKR0NVNy1IVlkxOHdLQVBCY3JPeFM1cVdyejlQMlNtLTdxTl9tb25zRnhNRDh1TV94c0g4cWcxVEhn?oc=5",
+   "published_at": "2026-11-19T19:01:54+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mcnpUUmJCd3JmdHlnMEN6U0cwM056UlJJaGdKa2NKR0NVNy1IVlkxOHdLQVBCY3JPeFM1cVdyejlQMlNtLTdxTl9tb25zRnhNRDh1TV94c0g4cWcxVEhn?oc=5\" target=\"_blank\">AI智能体选型与落地：2026生产级方案、评测与成本控制</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
+   "fetched_at": "2026-11-23T13:54:20+00:00"
+  },
+  {
+   "id": "web-829-4d46df6e7a",
+   "source_id": "news",
+   "source_name": "IBM",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "使用 watsonx.governance 识别潜在的 AI 智能体安全风险 - IBM",
+   "summary": "使用 watsonx.governance 识别潜在的 AI 智能体安全风险 &nbsp;&nbsp; IBM",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQZlZaZkJSWm0xZjJYN1R2dWFVVTc5a0h6R2hmakl5WDhwX25RSUlXeF93ZE4zT001eTZKbFdwTnlyYUt1dFFVeGtpQS15Q2NJYlpOZFhmRWhHZlJxUER4ZWxZQmx6eEh6ZEN3dnJDOHF5RW5iSEVhMjR0cXBkb184YWVHR0M1THFqU2tPR0hYeFViU0hIbHhOWlBPbWN3cXRGTUxncDhmdjZPczdLTzBSSHQ0R2lFLTJ6Sk5VcXNnelpFV1NVSnBOaUtFX2wyZ1dFODJ2R1RTeW9panVxRmJJS1R1V2FNb0c1VWhsWlRoSjV6bm15c1Jtb0tMZnNOUW5DUEE?oc=5",
+   "published_at": "2026-11-19T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent",
+    "治理"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiggJBVV95cUxQZlZaZkJSWm0xZjJYN1R2dWFVVTc5a0h6R2hmakl5WDhwX25RSUlXeF93ZE4zT001eTZKbFdwTnlyYUt1dFFVeGtpQS15Q2NJYlpOZFhmRWhHZlJxUER4ZWxZQmx6eEh6ZEN3dnJDOHF5RW5iSEVhMjR0cXBkb184YWVHR0M1THFqU2tPR0hYeFViU0hIbHhOWlBPbWN3cXRGTUxncDhmdjZPczdLTzBSSHQ0R2lFLTJ6Sk5VcXNnelpFV1NVSnBOaUtFX2wyZ1dFODJ2R1RTeW9panVxRmJJS1R1V2FNb0c1VWhsWlRoSjV6bm15c1Jtb0tMZnNOUW5DUEE?oc=5\" target=\"_blank\">使用 watsonx.governance 识别潜在的 AI 智能体安全风险</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IBM</font>",
+   "fetched_at": "2026-11-23T13:54:20+00:00"
   }
  ]
 }

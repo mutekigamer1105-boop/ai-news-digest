@@ -13110,6 +13110,27 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mdEhLdjFqRnQtbmJla0F6S0trSUNtN1FLTlFlSUtMSDMwMjZFbElzOVBrR3BkWHJFclVubVhkdnNsTDRBeGQtcjVsUUFlS0xhR2JQZXBiQVVqSjFiTGNObA?oc=5\" target=\"_blank\">全球AI大模型周调用量榜单中国产品拿下前五中四席，Q3公募基金加仓大模型龙头丨盘中雷达</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
    "fetched_at": "2026-11-21T11:55:58+00:00"
+  },
+  {
+   "id": "web-45-f512382e1a",
+   "source_id": "news",
+   "source_name": "Nature",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "AI has transformed maths — this is how we got here - Nature",
+   "summary": "AI has transformed maths — this is how we got here &nbsp;&nbsp; Nature",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tU09lVkV0aEtFbndvalp2MFMxNF9Pa1RvbmgzTVFxUzZkcXU4RmM3c0VoWU1DcE1Oazg2WkpYdTNRRG5RUVFxY2syNEZEb0F2NUVZZXY0YllQMU5MNV84?oc=5",
+   "published_at": "2026-11-09T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tU09lVkV0aEtFbndvalp2MFMxNF9Pa1RvbmgzTVFxUzZkcXU4RmM3c0VoWU1DcE1Oazg2WkpYdTNRRG5RUVFxY2syNEZEb0F2NUVZZXY0YllQMU5MNV84?oc=5\" target=\"_blank\">AI has transformed maths — this is how we got here</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nature</font>",
+   "fetched_at": "2026-11-23T13:54:20+00:00"
   }
  ]
 }
