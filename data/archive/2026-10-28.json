@@ -11599,6 +11599,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ2FKT1AxQ1BIOC1ldGx3cUg2dHZUZVRsRGZFSTNpMTNqd1BOQ2VGbVJnZHVyUTZVcGY3ZzNSQ1VIZlJENU1pSF8yeGdPeloxcEFUUnNJeHhEMzNHRHFlUEw3YWFyYW9YVDRHeVZBaUFtNW81QkNqZ1NONWpyX21HWU05SnZiQjh1bzBybEVKVDY1NUVGUlcyRFI3TFZXSVVrczlJM2hvNld2NHNvTU9nRlE1SlRfM1JTQUZ6ajJsRQ?oc=5\" target=\"_blank\">Enterprise AI Startup QwikBuild Raises $2.3 Mn In Pre-seed Funding</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
    "fetched_at": "2026-11-03T11:30:51+00:00"
+  },
+  {
+   "id": "web-720-5a342024f3",
+   "source_id": "reuters-tech",
+   "source_name": "Reuters Technology",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.9,
+   "title": "Google launches Gemini 4 Carbon AI model with cybersecurity focus - Reuters",
+   "summary": "Google launches Gemini 4 Carbon AI model with cybersecurity focus &nbsp;&nbsp; Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLXQyWUp5N0QwdVRZWXFkd1M5b2RrcExtNVBJS0JKaDdhaG1DQThXeEVlUWVWQUNPTjNOak9ZSnZlQjhDUkNIT2oxSlJrSjlJSkVSMVZFMW5acXV1N0l5bWxKTU1CNmtzZVM3U2dZVE5RbHlrZ2k5LTljM2FnNDVLM3NFbGI4N1hSMVIyQ2FNZXZYY0ZuNV9KR0lQYzdxT2RGdzkxamkzLXloVUVmLUhmdUZ3?oc=5",
+   "published_at": "2026-10-28T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "demis-hassabis",
+   "builder_name": "Demis Hassabis",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNLXQyWUp5N0QwdVRZWXFkd1M5b2RrcExtNVBJS0JKaDdhaG1DQThXeEVlUWVWQUNPTjNOak9ZSnZlQjhDUkNIT2oxSlJrSjlJSkVSMVZFMW5acXV1N0l5bWxKTU1CNmtzZVM3U2dZVE5RbHlrZ2k5LTljM2FnNDVLM3NFbGI4N1hSMVIyQ2FNZXZYY0ZuNV9KR0lQYzdxT2RGdzkxamkzLXloVUVmLUhmdUZ3?oc=5\" target=\"_blank\">Google launches Gemini 4 Carbon AI model with cybersecurity focus</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+   "fetched_at": "2026-11-24T14:26:52+00:00"
   }
  ]
 }

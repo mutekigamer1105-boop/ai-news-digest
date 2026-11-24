@@ -13850,6 +13850,49 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxUDUwTGVLcHROLW42Z2tDY2NjQnE0NzFxZHhrUTZJdll1TVBlLW1GNnhERkNOck1penZUVzVjblNMbzJRQUsyTXZPVHhueGd6d1pIcG1ZRVdZV3d2R05V?oc=5\" target=\"_blank\">AI智能体四大支柱：感知、规划、执行与反思</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
    "fetched_at": "2026-11-23T13:54:20+00:00"
+  },
+  {
+   "id": "web-262-c36db610fa",
+   "source_id": "hn",
+   "source_name": "Hacker News",
+   "source_type": "community",
+   "source_lang": "en",
+   "source_credibility": 0.72,
+   "title": "Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control - The Hacker News",
+   "summary": "Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control &nbsp;&nbsp; The Hacker News",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMEdSb0Q3SGVkUlREZEZVaGRfX24yd2NlZmdzRWh1dW4yQWlEcDBFeDV6UnFLS3NHWmxHdzg5Vy03WFAtdHpSaTZpbENQWmcyb2ZBWS1WWTE3Q1lhSTlPampRVkh4SmRIQi02TTdhUFFDTjVmNHgtTXRJZzN2dm1XUFdWTzE?oc=5",
+   "published_at": "2026-11-20T16:58:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOMEdSb0Q3SGVkUlREZEZVaGRfX24yd2NlZmdzRWh1dW4yQWlEcDBFeDV6UnFLS3NHWmxHdzg5Vy03WFAtdHpSaTZpbENQWmcyb2ZBWS1WWTE3Q1lhSTlPampRVkh4SmRIQi02TTdhUFFDTjVmNHgtTXRJZzN2dm1XUFdWTzE?oc=5\" target=\"_blank\">Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hacker News</font>",
+   "fetched_at": "2026-11-24T14:26:52+00:00"
+  },
+  {
+   "id": "web-218-9faaa46b1a",
+   "source_id": "news",
+   "source_name": "Nature",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "A retrieval-augmented local large language model for ICD-10-CM terminology mapping of clinical signs and symptoms - Nature",
+   "summary": "A retrieval-augmented local large language model for ICD-10-CM terminology mapping of clinical signs and symptoms &nbsp;&nbsp; Nature",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41YkFsUGQ1T3g5WF9TeXg2RXRUVUlzMHhFVHEyZXlfYi1ZZnRQd2VWR05mQWlrZ2tuWk1VOE8yMWllZkplcjNYcGM3QVVBVDNSaVpBcGxYNDFYYTEtQTNR?oc=5",
+   "published_at": "2026-11-20T12:00:58+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE41YkFsUGQ1T3g5WF9TeXg2RXRUVUlzMHhFVHEyZXlfYi1ZZnRQd2VWR05mQWlrZ2tuWk1VOE8yMWllZkplcjNYcGM3QVVBVDNSaVpBcGxYNDFYYTEtQTNR?oc=5\" target=\"_blank\">A retrieval-augmented local large language model for ICD-10-CM terminology mapping of clinical signs and symptoms</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nature</font>",
+   "fetched_at": "2026-11-24T14:26:52+00:00"
   }
  ]
 }

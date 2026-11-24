@@ -13670,6 +13670,49 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5aRllmMHFwSmtFNVhMV0dnNXpZa0RkejJ2bDkzYUlTLXRBaHF5TXd0VldHSEZxbWEyQ25EdlM1azgxV2p5dGs0cnZ2dG56ekEzQTJDY1FFWjN5MzZh?oc=5\" target=\"_blank\">Introducing Images 2.6 I n t r o d u c i n g I m a g e s 2 6</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
    "fetched_at": "2026-11-09T12:23:07+00:00"
+  },
+  {
+   "id": "web-883-90358f3042",
+   "source_id": "news",
+   "source_name": "中华人民共和国商务部",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "商务部等8部门关于加快“人工智能+消费”发展的实施意见 - 中华人民共和国商务部",
+   "summary": "商务部等8部门关于加快“人工智能+消费”发展的实施意见 &nbsp;&nbsp; 中华人民共和国商务部",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLWFuWUE4bGEwcXRyN0tERFFQc0JNYlFDUTJ0ZWVUR052TVlISE13OTRRNlpQVHVqLUJIRzhnODNheEpva3VNd1Q2bnRTem12b3lsSjF6eDh0X09fTkZpRFN3Mlp6WENSc1JLWVZva3dVc2VlM0pOaUVwT2xka2dKMFYwNEVLYUktQ2JyZlR1LV83YkZKZS1NdzhFZ0t2R1RlWVhZN1hXNA?oc=5",
+   "published_at": "2026-11-05T21:45:26+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNLWFuWUE4bGEwcXRyN0tERFFQc0JNYlFDUTJ0ZWVUR052TVlISE13OTRRNlpQVHVqLUJIRzhnODNheEpva3VNd1Q2bnRTem12b3lsSjF6eDh0X09fTkZpRFN3Mlp6WENSc1JLWVZva3dVc2VlM0pOaUVwT2xka2dKMFYwNEVLYUktQ2JyZlR1LV83YkZKZS1NdzhFZ0t2R1RlWVhZN1hXNA?oc=5\" target=\"_blank\">商务部等8部门关于加快“人工智能+消费”发展的实施意见</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中华人民共和国商务部</font>",
+   "fetched_at": "2026-11-24T14:26:52+00:00"
+  },
+  {
+   "id": "web-950-6f3012067e",
+   "source_id": "news",
+   "source_name": "21财经",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "从“手搓”AI到“AI造AI” 大模型自进化驶入快车道 - 21财经",
+   "summary": "从“手搓”AI到“AI造AI” 大模型自进化驶入快车道 &nbsp;&nbsp; 21财经",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYkdOcloxbGFXcVFROERUNGlURlpKMmctM2U1eDNQUkRiZ0hld1I0dnFkdUFQMVBNYmFUZjJXSW5XX0hhaVBqb3Q4R200RVZDUzZpNjBYa0JKc3BWeEF6NnFQal9CcDFXa2oteWt3Q0c5NVg5OVNoMDl3ME5yT29pUnNxRlJQd0FtNUhLVlVZUQ?oc=5",
+   "published_at": "2026-11-05T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOYkdOcloxbGFXcVFROERUNGlURlpKMmctM2U1eDNQUkRiZ0hld1I0dnFkdUFQMVBNYmFUZjJXSW5XX0hhaVBqb3Q4R200RVZDUzZpNjBYa0JKc3BWeEF6NnFQal9CcDFXa2oteWt3Q0c5NVg5OVNoMDl3ME5yT29pUnNxRlJQd0FtNUhLVlVZUQ?oc=5\" target=\"_blank\">从“手搓”AI到“AI造AI” 大模型自进化驶入快车道</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">21财经</font>",
+   "fetched_at": "2026-11-24T14:26:52+00:00"
   }
  ]
 }

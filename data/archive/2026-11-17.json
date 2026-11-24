@@ -12942,6 +12942,48 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQY0xReDBwV0VmeUQ2d0RuemRQYnd6QlhNRnRSZ0ZYdnJUNXNIQWVlQ0dwQ1lqQzFhTEdpV3N3XzN3enVhOEhvdUluMDFqd2MtOFhSRTZnSm1tOFlRbWxoaEU5OFhIbDNBcVRlNnNQYVBEb010UnYtbTcyNkFiUkZrLVRnd3hKRVQzajROOA?oc=5\" target=\"_blank\">借助软件治理扩展智能体 AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IBM</font>",
    "fetched_at": "2026-11-23T13:54:20+00:00"
+  },
+  {
+   "id": "web-932-9e146f7336",
+   "source_id": "news",
+   "source_name": "中国科大新闻网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "【江淮晨报】AI大咖将任教母校中国科大 - 中国科大新闻网",
+   "summary": "【江淮晨报】AI大咖将任教母校中国科大 &nbsp;&nbsp; 中国科大新闻网",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1aYnJIbXlFaElLdkJhbVFaYjcxWWdWbUc1bWpMUlBtVlljMzhvVEVqVjRuOWs0ejBJdFl5RWNlVW9sXzFsdGlLTmhmRkVuWUJCSHlhenFwdw?oc=5",
+   "published_at": "2026-11-17T13:48:33+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE1aYnJIbXlFaElLdkJhbVFaYjcxWWdWbUc1bWpMUlBtVlljMzhvVEVqVjRuOWs0ejBJdFl5RWNlVW9sXzFsdGlLTmhmRkVuWUJCSHlhenFwdw?oc=5\" target=\"_blank\">【江淮晨报】AI大咖将任教母校中国科大</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中国科大新闻网</font>",
+   "fetched_at": "2026-11-24T14:26:52+00:00"
+  },
+  {
+   "id": "web-893-7c073017f1",
+   "source_id": "news",
+   "source_name": "上海浦东",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "浦东推动人工智能产业融合创新，加快打造世界级产业集群 - 上海浦东",
+   "summary": "浦东推动人工智能产业融合创新，加快打造世界级产业集群 &nbsp;&nbsp; 上海浦东",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03QTAxZ21CRnBqSUF3UlRXSS1YcmNOaWdyTUVOaURIc29GTldOVlF0Y0d2b2Zjc2NuWmE3cloxTUstQXBTbEdsYkVpWWRSQUFLVGxOY2NaV1lycjduVFYtektRQ2NwNzBrQWVjSldR?oc=5",
+   "published_at": "2026-11-17T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE03QTAxZ21CRnBqSUF3UlRXSS1YcmNOaWdyTUVOaURIc29GTldOVlF0Y0d2b2Zjc2NuWmE3cloxTUstQXBTbEdsYkVpWWRSQUFLVGxOY2NaV1lycjduVFYtektRQ2NwNzBrQWVjSldR?oc=5\" target=\"_blank\">浦东推动人工智能产业融合创新，加快打造世界级产业集群</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">上海浦东</font>",
+   "fetched_at": "2026-11-24T14:26:52+00:00"
   }
  ]
 }

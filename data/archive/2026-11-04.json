@@ -10943,6 +10943,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YNndWbW1YdWJ1bFpGb3cyOGcyamlnWV9keHhVSV9NQ0poX0JTSzNMckF1TkNEZ05wdTNObGFXS04xU2xzVlIteXRFSkxfSnFsQVlnY0dLcUpGa1doY0NvX0VVNEVGYjg?oc=5\" target=\"_blank\">A thousand fewer paths to root</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
    "fetched_at": "2026-11-10T11:58:14+00:00"
+  },
+  {
+   "id": "web-969-612f3ccbb1",
+   "source_id": "news",
+   "source_name": "京报网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "硬核国产AI！我用这个大模型做了哪些事？ - 京报网",
+   "summary": "硬核国产AI！我用这个大模型做了哪些事？ &nbsp;&nbsp; 京报网",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GenFYeGh5cEw0SE9TOV9CUG5GUDA5d2J6VmcyWmQ4bDY1bnA5NGU4MjNDTVBfbXZrTDNPS3Uwal9zenJoTVc0YzJUWWpLUnZTd1NRRVNrRDBwTlFKWF84d296TjdzdjBHb1o1QjMyeTk5Zw?oc=5",
+   "published_at": "2026-11-04T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE5GenFYeGh5cEw0SE9TOV9CUG5GUDA5d2J6VmcyWmQ4bDY1bnA5NGU4MjNDTVBfbXZrTDNPS3Uwal9zenJoTVc0YzJUWWpLUnZTd1NRRVNrRDBwTlFKWF84d296TjdzdjBHb1o1QjMyeTk5Zw?oc=5\" target=\"_blank\">硬核国产AI！我用这个大模型做了哪些事？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">京报网</font>",
+   "fetched_at": "2026-11-24T14:26:52+00:00"
   }
  ]
 }

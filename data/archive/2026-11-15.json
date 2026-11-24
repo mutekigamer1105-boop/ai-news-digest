@@ -5341,6 +5341,27 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNTjUtckI5X3hMbE1kcDJzN19LWWRFa1YtNDJEeTFuVldxc1Q3UVBILTBwX1FQSFdwTXdiSUY2eG5aY0VnVkZTRGZjby1vZFF4UnVSZjZPYlF3ZW1VMEFnNk1RbXBXaDRQWUNHekNBV2NXdFpJNjdXQ1FBd1VPc1lCN0J3?oc=5\" target=\"_blank\">Meet Boris Cherny, the engineer behind Anthropic’s Claude Code - and its miso hobbyist</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mezha.net</font>",
    "fetched_at": "2026-11-18T12:30:41+00:00"
+  },
+  {
+   "id": "web-892-b2d5fdcd0a",
+   "source_id": "news",
+   "source_name": "中国经济网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "“广西集成”推动人工智能差异化发展 - 中国经济网",
+   "summary": "“广西集成”推动人工智能差异化发展 &nbsp;&nbsp; 中国经济网",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoMXlhOEJBOXBYUmU3R2pLVDE5TjdSWWg1dlpuOHU3QXNTZFdRcnJoRWUzTXRYTUp3TWtzc3pmaXNESjNfZXFSd1k1eXIyZ1liWUtvTmt6RG1TYlY4SGxGdm9fdFh3ZTBTMGhr?oc=5",
+   "published_at": "2026-11-15T11:52:43+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBoMXlhOEJBOXBYUmU3R2pLVDE5TjdSWWg1dlpuOHU3QXNTZFdRcnJoRWUzTXRYTUp3TWtzc3pmaXNESjNfZXFSd1k1eXIyZ1liWUtvTmt6RG1TYlY4SGxGdm9fdFh3ZTBTMGhr?oc=5\" target=\"_blank\">“广西集成”推动人工智能差异化发展</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中国经济网</font>",
+   "fetched_at": "2026-11-24T14:26:52+00:00"
   }
  ]
 }
