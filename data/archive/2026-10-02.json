@@ -9057,6 +9057,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE9DcWl6amwzTWtHMjBiem14c0hhNFQ5eDctS0dYcVBXbmRBRE1EcExsM2RlX2t6VlVVTVI5YkJtLXdWUlRVUUN0eHE5cEUtZw?oc=5\" target=\"_blank\">刚刚，AI击穿了“视频图灵测试”，1700万网友在线围观</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">36Kr</font>",
    "fetched_at": "2026-10-25T08:51:01+00:00"
+  },
+  {
+   "id": "web-699-7718e7913b",
+   "source_id": "news",
+   "source_name": "SiliconANGLE",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Robotics AI developer FieldAI reportedly raising $700M in funding - SiliconANGLE",
+   "summary": "Robotics AI developer FieldAI reportedly raising $700M in funding &nbsp;&nbsp; SiliconANGLE",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR2FNdU1RN2pQSV83Yzdwbmt2OGt4azBOTHlBclJ4ZkRsaWhFaE9WOHpwMEo2SXI2YThZM0dKdUtKcEtkYmp2dTFiY1cxYTAtbVFfZ1ZTdjA1Sml3UXBDZU5fbVNqdWp6eDRJVGtWOWVnempoSGVrT0JpbG9UeWRmNlU1MGZJZ0IzZUFMcllLZ1pESGdVSVhTcUpqTW41dGdGdDBR?oc=5",
+   "published_at": "2026-10-02T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "融资"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNR2FNdU1RN2pQSV83Yzdwbmt2OGt4azBOTHlBclJ4ZkRsaWhFaE9WOHpwMEo2SXI2YThZM0dKdUtKcEtkYmp2dTFiY1cxYTAtbVFfZ1ZTdjA1Sml3UXBDZU5fbVNqdWp6eDRJVGtWOWVnempoSGVrT0JpbG9UeWRmNlU1MGZJZ0IzZUFMcllLZ1pESGdVSVhTcUpqTW41dGdGdDBR?oc=5\" target=\"_blank\">Robotics AI developer FieldAI reportedly raising $700M in funding</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SiliconANGLE</font>",
+   "fetched_at": "2026-11-25T13:45:24+00:00"
   }
  ]
 }

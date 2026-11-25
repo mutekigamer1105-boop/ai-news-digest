@@ -4832,6 +4832,72 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTFVzbjZndE83c01yQXdTQWVMUXZ2NWRyM3NzcmtNU2ZvT0NFekt6eWlPdEZpUDloblpuMzFmNEx0dHBuNWRXOGJJQ2wwbUN2TDdTZVpRMU9qZWFJNDYwZ19yNTVDQkYzUEE2VWRLakUxSVJpbHBub3VwQ0NYOGlUbE5CTGJwZ2pCQzRz?oc=5\" target=\"_blank\">Anthropic Publishes Claude's Claimed VP ≠ VNP Proof</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Defiant</font>",
    "fetched_at": "2026-11-24T14:26:52+00:00"
+  },
+  {
+   "id": "web-815-cb08cb50ec",
+   "source_id": "news",
+   "source_name": "东方财富网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "一个问题消耗百元Token？AI大模型计费有黑箱，低价中转站更存风险 - 东方财富网",
+   "summary": "一个问题消耗百元Token？AI大模型计费有黑箱，低价中转站更存风险 &nbsp;&nbsp; 东方财富网",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vWjFQd2g5TGtrQmc3Yy1FM050WlFPMlZOaHM2blVVQk1hN18wcVU5LXZCMVU4MzJjS0c0QWdpcTN0MUYzTUtKMlJmZUVHbTRBZlA0aFAzcFlaa0Z6UUZqRTRocklTZw?oc=5",
+   "published_at": "2026-11-22T22:40:26+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vWjFQd2g5TGtrQmc3Yy1FM050WlFPMlZOaHM2blVVQk1hN18wcVU5LXZCMVU4MzJjS0c0QWdpcTN0MUYzTUtKMlJmZUVHbTRBZlA0aFAzcFlaa0Z6UUZqRTRocklTZw?oc=5\" target=\"_blank\">一个问题消耗百元Token？AI大模型计费有黑箱，低价中转站更存风险</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富网</font>",
+   "fetched_at": "2026-11-25T13:45:24+00:00"
+  },
+  {
+   "id": "web-320-6f8660f7ff",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "en",
+   "source_credibility": 1.0,
+   "title": "Introducing GPT-6 Sol and Luna - OpenAI",
+   "summary": "Introducing GPT-6 Sol and Luna &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5",
+   "published_at": "2026-11-22T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5\" target=\"_blank\">Introducing GPT-6 Sol and Luna</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2026-11-25T13:45:24+00:00"
+  },
+  {
+   "id": "web-828-d2bcec28da",
+   "source_id": "news",
+   "source_name": "21财经",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "部分AI大模型宣称经过中医类别医师资格考试测试，官方回应 - 21财经",
+   "summary": "部分AI大模型宣称经过中医类别医师资格考试测试，官方回应 &nbsp;&nbsp; 21财经",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaDA5NnZZSFVNa2MzWXBYUEd4VjR0NDlwdTFuSHJyc0JFZkxHem5yaW5pcE5FYl8teFRuSldOaU1UbzR2MEd6a28xNXMwUUpleEZTeG53cFlHSmttajMzVVZrdGdxb3NmWWplTm5vcENPdDcxVEU3a1lIVG1vMGx4aUtPYk02ZW80OEhaS1RmWQ?oc=5",
+   "published_at": "2026-11-22T02:34:04+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQaDA5NnZZSFVNa2MzWXBYUEd4VjR0NDlwdTFuSHJyc0JFZkxHem5yaW5pcE5FYl8teFRuSldOaU1UbzR2MEd6a28xNXMwUUpleEZTeG53cFlHSmttajMzVVZrdGdxb3NmWWplTm5vcENPdDcxVEU3a1lIVG1vMGx4aUtPYk02ZW80OEhaS1RmWQ?oc=5\" target=\"_blank\">部分AI大模型宣称经过中医类别医师资格考试测试，官方回应</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">21财经</font>",
+   "fetched_at": "2026-11-25T13:45:24+00:00"
   }
  ]
 }
