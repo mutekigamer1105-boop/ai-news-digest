@@ -12581,6 +12581,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNUWY2TFFHY3ZtRy1oc2w2YkZyQ0FxSnhSRzZCTmxBVVJNNFdtUXZEQ29UZ1FXYm5yMXFXZ1NZSHVKMjBuWm9ydVc1bVp4cXBwZnFqcmFZOFl5MnZvM2psWlM5aTNuNlUwbDhjejBBMTZQT1JBSkk4bDFYWkV0SEQ2WGp4SUVkaUFnY3lZa19R0gGTAUFVX3lxTE5RaEk5ZVNWazYwOHFKT1ZxaGpBUVY3em5JX1hxS3Y3Q0NTZE96QnhKWVd1dHVpb25YS09Ielc1RjNCN0ktUERHMllFSV9fMllzNDZRbTQyTGEwZ2YyTHRmSlFjMXlBcjBtcHpjNGhOZTQ3MEpGTURzZzR4bEctbldqRkgzNC1sd21CY24zTk1MYllyOA?oc=5\" target=\"_blank\">‘Open your doors for AI’: German chancellor urges businesses to embrace AI as Nvidia announces new investments</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
    "fetched_at": "2026-11-03T11:30:51+00:00"
+  },
+  {
+   "id": "web-989-510aaab461",
+   "source_id": "news",
+   "source_name": "东方财富",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "最新全球AI大模型每周Token调用榜出炉！阶跃星辰Step 5 Preview跻身全球前三，DeepSeek V4 Flash正式版跌出榜单 - 东方财富",
+   "summary": "最新全球AI大模型每周Token调用榜出炉！阶跃星辰Step 5 Preview跻身全球前三，DeepSeek V4 Flash正式版跌出榜单 &nbsp;&nbsp; 东方财富",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ESWo1MGZDbW1RYWlsbk9DeXdlb1hURUFvQ3NLUkc1X0VsVlVKc1ZaT1lhUnJHcnFPelFLZTlfUlQ2QVRJSVlzdG5wdmk4aUdWcWU0Z0JSWTFLdG5yX2FOZg?oc=5",
+   "published_at": "2026-10-19T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ESWo1MGZDbW1RYWlsbk9DeXdlb1hURUFvQ3NLUkc1X0VsVlVKc1ZaT1lhUnJHcnFPelFLZTlfUlQ2QVRJSVlzdG5wdmk4aUdWcWU0Z0JSWTFLdG5yX2FOZg?oc=5\" target=\"_blank\">最新全球AI大模型每周Token调用榜出炉！阶跃星辰Step 5 Preview跻身全球前三，DeepSeek V4 Flash正式版跌出榜单</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+   "fetched_at": "2026-11-26T13:24:28+00:00"
   }
  ]
 }

@@ -1,0 +1,26 @@
+{
+ "items": [
+  {
+   "id": "web-1160-dcaf104d64",
+   "source_id": "news",
+   "source_name": "腾讯云",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "社区首页 专栏 拿下SOTA！最强中文Embedding模型对标OpenAI，技术路线公开 - 腾讯云",
+   "summary": "社区首页 专栏 拿下SOTA！最强中文Embedding模型对标OpenAI，技术路线公开 &nbsp;&nbsp; 腾讯云",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHNmRLb29CRkdYSTFMUXUwa2Z1NFVPQk94QWhYTVktdmlybFprTVN3ZjhrNFpoWWNpWVNOdHJqR2xIVEdNaFZZUGt6NWNfME9LYUVib0JXVjBsQ0NiQUpYdQ?oc=5",
+   "published_at": "2024-06-17T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHNmRLb29CRkdYSTFMUXUwa2Z1NFVPQk94QWhYTVktdmlybFprTVN3ZjhrNFpoWWNpWVNOdHJqR2xIVEdNaFZZUGt6NWNfME9LYUVib0JXVjBsQ0NiQUpYdQ?oc=5\" target=\"_blank\">社区首页 专栏 拿下SOTA！最强中文Embedding模型对标OpenAI，技术路线公开</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">腾讯云</font>",
+   "fetched_at": "2026-11-26T13:24:28+00:00"
+  }
+ ]
+}

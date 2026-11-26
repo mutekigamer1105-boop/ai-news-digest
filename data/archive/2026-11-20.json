@@ -13959,6 +13959,29 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zdE5zTm96VWtHWnVZdTJJcjRwSU0zbTFZUlRDS05TSWVCRV9yMHRwanBLZHF2UE9pNFVqM25ZZURpV1hfZzlWbzNsaGQ3UWlzQktQTGN6bmlScXppLVZF?oc=5\" target=\"_blank\">AI智能体选型四条生存标：避开幻觉、落地工具、长记忆与人格一致</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
    "fetched_at": "2026-11-25T13:45:24+00:00"
+  },
+  {
+   "id": "web-1173-ab270d3284",
+   "source_id": "news",
+   "source_name": "Cryptopolitan",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "苹果计划推出自主AI智能体，挑战OpenAI与Anthropic - Cryptopolitan",
+   "summary": "苹果计划推出自主AI智能体，挑战OpenAI与Anthropic &nbsp;&nbsp; Cryptopolitan",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aTDV5QXRId2lZTnJOaUFFaVpvaXFERkF6bW5KcDQyN2h2ay1CSlRGTDZfb19SZzdlUGhTRUMzR20tTEFNZFJwNUk4Xzh5VHlYVW5FZE9VeTBGZnJXTlprTUtpVXNCLTRPdFVma1pLVkFyT21GcmZr?oc=5",
+   "published_at": "2026-11-20T05:15:57+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1aTDV5QXRId2lZTnJOaUFFaVpvaXFERkF6bW5KcDQyN2h2ay1CSlRGTDZfb19SZzdlUGhTRUMzR20tTEFNZFJwNUk4Xzh5VHlYVW5FZE9VeTBGZnJXTlprTUtpVXNCLTRPdFVma1pLVkFyT21GcmZr?oc=5\" target=\"_blank\">苹果计划推出自主AI智能体，挑战OpenAI与Anthropic</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cryptopolitan</font>",
+   "fetched_at": "2026-11-26T13:24:28+00:00"
   }
  ]
 }

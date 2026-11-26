@@ -21,6 +21,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CWDJLNDQ4aDdfWlBlVHRhY2h6Wlo4dFQ0R3J5WE9sbFBNMlVvVVBvMm11QnN5U3FSQjJKaFlwLXlLbm1PX3FkaURUQ3REUlpHWW1tbw?oc=5\" target=\"_blank\">OpenAI发布新模型o1系列及Apple Intelligence中文版即将上线：AI工具新趋势与应用前景</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sohu</font>",
    "fetched_at": "2026-09-17T04:05:51+00:00"
+  },
+  {
+   "id": "web-1158-4869a78dbe",
+   "source_id": "news",
+   "source_name": "QQ News",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI周报| OpenAI发布新模型o1系列；Apple Intelligence 中文版明年上线 - QQ News",
+   "summary": "AI周报| OpenAI发布新模型o1系列；Apple Intelligence 中文版明年上线 &nbsp;&nbsp; QQ News",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JdkUwc3F4Mjc2TDlINU90U1paZWJDanRWM3lrZnNtNUpLM2RrZE9YZ0xxWWktZUZmU2hJazdjMDlFT09hYXU5ajJjU2ZRUjdvejZ3NGlB?oc=5",
+   "published_at": "2024-09-15T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JdkUwc3F4Mjc2TDlINU90U1paZWJDanRWM3lrZnNtNUpLM2RrZE9YZ0xxWWktZUZmU2hJazdjMDlFT09hYXU5ajJjU2ZRUjdvejZ3NGlB?oc=5\" target=\"_blank\">AI周报| OpenAI发布新模型o1系列；Apple Intelligence 中文版明年上线</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">QQ News</font>",
+   "fetched_at": "2026-11-26T13:24:28+00:00"
   }
  ]
 }

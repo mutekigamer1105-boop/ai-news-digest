@@ -174,6 +174,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOZU9xQXVkTWpaeVM0LVVJYUZ4eU5aczFkc0MyaWJDT3ZrY2VOd3FZTDhMMjRyd0hlanpGamw0TmY2X3lrWjR3RFlQejI2cEc4aFVmMGFoV0xjenZicFFac2xwUklKczNGcjYtNE1KaVhvdWg1MzRyQUp6Q0g5aU82VnpFWnNTU2pZLVlSZDNzSTN3WTJTQXlKOWtralVOQTU1SzdXZkRVR2VibHpRdlNXb0VtQXhxOHUxM2NMTQ?oc=5\" target=\"_blank\">Hyperliquid 因创始人关闭项目而失去 Anthropic 和 OpenAI 市场</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CoinDesk</font>",
    "fetched_at": "2026-09-23T04:05:26+00:00"
+  },
+  {
+   "id": "web-998-6036242188",
+   "source_id": "news",
+   "source_name": "东方财富",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "18.42万亿Token！中国AI大模型周调用量连续七周领跑：MiniMax M3升至第二DeepSeek V3.2半年来首次跌出榜单 - 东方财富",
+   "summary": "18.42万亿Token！中国AI大模型周调用量连续七周领跑：MiniMax M3升至第二DeepSeek V3.2半年来首次跌出榜单 &nbsp;&nbsp; 东方财富",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MLW15US1YZDZrRkJjbWUwUUYtQkVJV0xuOUY5MHRMXzV2cEhUMUdzQl9kODJVWEZjeVJfejNQeFFDMXU4a3pmR2I5bF9jYS1rb1VHYWlUdzBBNHdfR0Z6bg?oc=5",
+   "published_at": "2026-06-15T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MLW15US1YZDZrRkJjbWUwUUYtQkVJV0xuOUY5MHRMXzV2cEhUMUdzQl9kODJVWEZjeVJfejNQeFFDMXU4a3pmR2I5bF9jYS1rb1VHYWlUdzBBNHdfR0Z6bg?oc=5\" target=\"_blank\">18.42万亿Token！中国AI大模型周调用量连续七周领跑：MiniMax M3升至第二DeepSeek V3.2半年来首次跌出榜单</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+   "fetched_at": "2026-11-26T13:24:28+00:00"
   }
  ]
 }

@@ -5362,6 +5362,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBoMXlhOEJBOXBYUmU3R2pLVDE5TjdSWWg1dlpuOHU3QXNTZFdRcnJoRWUzTXRYTUp3TWtzc3pmaXNESjNfZXFSd1k1eXIyZ1liWUtvTmt6RG1TYlY4SGxGdm9fdFh3ZTBTMGhr?oc=5\" target=\"_blank\">“广西集成”推动人工智能差异化发展</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中国经济网</font>",
    "fetched_at": "2026-11-24T14:26:52+00:00"
+  },
+  {
+   "id": "web-1175-5f37671b83",
+   "source_id": "news",
+   "source_name": "Cryptopolitan",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "特朗普政府拟将英伟达、OpenAI和Anthropic列为AI“国家冠军” - Cryptopolitan",
+   "summary": "特朗普政府拟将英伟达、OpenAI和Anthropic列为AI“国家冠军” &nbsp;&nbsp; Cryptopolitan",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMTJRS2MwQWM1RTBzdUFpMjlHQUpEZk9SeXRDUXdQV3JoZEQ2WjNCaDdQQjdxUUtfWlp0ZTZJSnhKZWNKVUVMbUZjR0xCUFMxcEtLaml3VVNDNGJWSHBDQW1nbmp6UnNzNTM2M1VHWmVxcDRuWGwtM0o5MkhfTU5LYy1TbGNEelZtMUFxYk80S2IxQQ?oc=5",
+   "published_at": "2026-11-15T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOMTJRS2MwQWM1RTBzdUFpMjlHQUpEZk9SeXRDUXdQV3JoZEQ2WjNCaDdQQjdxUUtfWlp0ZTZJSnhKZWNKVUVMbUZjR0xCUFMxcEtLaml3VVNDNGJWSHBDQW1nbmp6UnNzNTM2M1VHWmVxcDRuWGwtM0o5MkhfTU5LYy1TbGNEelZtMUFxYk80S2IxQQ?oc=5\" target=\"_blank\">特朗普政府拟将英伟达、OpenAI和Anthropic列为AI“国家冠军”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cryptopolitan</font>",
+   "fetched_at": "2026-11-26T13:24:28+00:00"
   }
  ]
 }

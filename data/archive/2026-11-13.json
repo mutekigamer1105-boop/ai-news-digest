@@ -14378,6 +14378,52 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE13V2ZwOUo1bFYzWkF4VGIzWXRKbVdVWlRDRTlCbFBaN2Rqc2dhSC1wM2FMUVE3dTRUUURzcFd3ajdQRFJ1T2xESG4xbkl3a2g1bkZnaTJUY1l1NmNWRDBfeEwzNzRpWlFyVF81M3cxRG9QWkNkaUVv?oc=5\" target=\"_blank\">AI智能体基础设施公司「以太之心」完成数千万种子轮融资</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">雷峰网</font>",
    "fetched_at": "2026-11-23T13:54:20+00:00"
+  },
+  {
+   "id": "web-1176-447c52b507",
+   "source_id": "news",
+   "source_name": "Cryptopolitan",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI 推出 ChatGPT Wallet，让 AI Agent 完成支付而无需成为银行 - Cryptopolitan",
+   "summary": "OpenAI 推出 ChatGPT Wallet，让 AI Agent 完成支付而无需成为银行 &nbsp;&nbsp; Cryptopolitan",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLXFIbXgwVHowSkYyRXpKVThIaWpTWmp6V3lsaHNiUXBmOXp5QkloelpSSkFGYUFubWhCNTV0dG8xb2IxeURvNWpncEw4b29sOWFkVHBKYVNkaVN1REx3aHJlcy1hN2xQYUJwZmVpaVV1ZHB1R2oyRVNHamliaXYtaDgxSjJkTGtoYVBTaFVKYW9ycFNOU3gwYWtaTWNpdVNmYUx0TVB5ZURDeXpLaHNxcw?oc=5",
+   "published_at": "2026-11-13T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNLXFIbXgwVHowSkYyRXpKVThIaWpTWmp6V3lsaHNiUXBmOXp5QkloelpSSkFGYUFubWhCNTV0dG8xb2IxeURvNWpncEw4b29sOWFkVHBKYVNkaVN1REx3aHJlcy1hN2xQYUJwZmVpaVV1ZHB1R2oyRVNHamliaXYtaDgxSjJkTGtoYVBTaFVKYW9ycFNOU3gwYWtaTWNpdVNmYUx0TVB5ZURDeXpLaHNxcw?oc=5\" target=\"_blank\">OpenAI 推出 ChatGPT Wallet，让 AI Agent 完成支付而无需成为银行</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cryptopolitan</font>",
+   "fetched_at": "2026-11-26T13:24:28+00:00"
+  },
+  {
+   "id": "web-1178-454cac563e",
+   "source_id": "news",
+   "source_name": "Cryptopolitan",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI、微软与CrowdStrike推出对抗失控AI智能体的竞争方案 - Cryptopolitan",
+   "summary": "OpenAI、微软与CrowdStrike推出对抗失控AI智能体的竞争方案 &nbsp;&nbsp; Cryptopolitan",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU0wwcmtCandYUWgwTUwwY1VSQl9adzMxdWdwS0NfdkRhRW5kdmxXQTdjOUtqdFZKelRRN2p0VVFHenNSS19zQ2U0WEs5Y2dKdG5rb3NOdlNxazVhRVhVT2c4Mzh1RmFNQi1JS2lrVUJ5a24zVU1jNmxwUkZocjBJZXlRY1ZRZFo1bWFyZk9xbEJuMlluUFNZZzNSdGw1eXpPNk5rMHRaOVpjNWZITkE?oc=5",
+   "published_at": "2026-11-13T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNU0wwcmtCandYUWgwTUwwY1VSQl9adzMxdWdwS0NfdkRhRW5kdmxXQTdjOUtqdFZKelRRN2p0VVFHenNSS19zQ2U0WEs5Y2dKdG5rb3NOdlNxazVhRVhVT2c4Mzh1RmFNQi1JS2lrVUJ5a24zVU1jNmxwUkZocjBJZXlRY1ZRZFo1bWFyZk9xbEJuMlluUFNZZzNSdGw1eXpPNk5rMHRaOVpjNWZITkE?oc=5\" target=\"_blank\">OpenAI、微软与CrowdStrike推出对抗失控AI智能体的竞争方案</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cryptopolitan</font>",
+   "fetched_at": "2026-11-26T13:24:28+00:00"
   }
  ]
 }

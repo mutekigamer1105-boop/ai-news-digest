@@ -13279,6 +13279,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5waVJGRHMzTkFXeDI0dnlfSFphRVVfeXJZZnhCblZGbXZYM1d2UkZEQ0o2WXZaQ3c0OTl5bnNNSmhIT01JYUNGVjQ4VXNtckpnSE9RZXIzOHd1TUZUUWRj?oc=5\" target=\"_blank\">AI智能体效果不好根因：上下文不足与信息供给</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
    "fetched_at": "2026-11-25T13:45:24+00:00"
+  },
+  {
+   "id": "web-1174-51af0b3217",
+   "source_id": "news",
+   "source_name": "blockchain.news",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI 详述前沿 AI 风险管理策略 - blockchain.news",
+   "summary": "OpenAI 详述前沿 AI 风险管理策略 &nbsp;&nbsp; blockchain.news",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1qcWY5MkxNbnJfYW5Nak04LWk2eU0tLWFOdEdSYWFoYzJ5Y0d3YUtJMDhjS0JRMjJKZzR1QjhOWTg2SUl4YmowamNJb3hGQW9EOXRHVGhXb3VrX0ViZlNiNE5rZVNrbXZaemhzdG1wYXM3enRQ?oc=5",
+   "published_at": "2026-11-19T05:51:16+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1qcWY5MkxNbnJfYW5Nak04LWk2eU0tLWFOdEdSYWFoYzJ5Y0d3YUtJMDhjS0JRMjJKZzR1QjhOWTg2SUl4YmowamNJb3hGQW9EOXRHVGhXb3VrX0ViZlNiNE5rZVNrbXZaemhzdG1wYXM3enRQ?oc=5\" target=\"_blank\">OpenAI 详述前沿 AI 风险管理策略</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">blockchain.news</font>",
+   "fetched_at": "2026-11-26T13:24:28+00:00"
   }
  ]
 }

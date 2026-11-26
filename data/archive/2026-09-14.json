@@ -12487,6 +12487,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaHd1WDBteE1hNWM3TkF5bGRyMmR1RFhSS3A0VHNPRDhtZjA1Rk1saURMWU10TVpOX2ZlY3MwUXFmYmE5TUxkeHlqMGpqU0hrVXVFQ2hmcVIzMlM0OEZFLVBHYmpHZzZTcUlybzgtOHgyazZXa0ZXR0o3anI4U2owZklhTVRYeXQ5UEM2Zjg4LWZZaEV0NHVjMENlbDg5OXJaZzlWMG42bDR1SXZIMjUwRzVYejJIOU96ampz?oc=5\" target=\"_blank\">马斯克在Grok 4.7落后于Anthropic和OpenAI最新模型的同时，用Grok 5暗示AGI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cryptopolitan</font>",
    "fetched_at": "2026-10-14T09:10:25+00:00"
+  },
+  {
+   "id": "web-997-b38b3346db",
+   "source_id": "news",
+   "source_name": "21财经",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "中国AI大模型调用量连续二十周领跑：DeepSeek V4.1 Flash上线三天升至第六，智谱GLM 5.3、MiniMax M3跌出榜单 - 21财经",
+   "summary": "中国AI大模型调用量连续二十周领跑：DeepSeek V4.1 Flash上线三天升至第六，智谱GLM 5.3、MiniMax M3跌出榜单 &nbsp;&nbsp; 21财经",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcFo5NW9kRXdCRzhTNmFpVi00VU9kQmpLcVl2SExveUY3cVRHRUFOQlpsOG9GellQcWJZWFFhODhwd0dVRk5xMDVIYnJsdzBnT01NSGJOdjZST3NPRzh6eFV4LVEwQTJNMnBla3dPTTREY0psMzR3azZVTlUzUFMwMUZPaGNzaDA1RTVhbg?oc=5",
+   "published_at": "2026-09-14T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNcFo5NW9kRXdCRzhTNmFpVi00VU9kQmpLcVl2SExveUY3cVRHRUFOQlpsOG9GellQcWJZWFFhODhwd0dVRk5xMDVIYnJsdzBnT01NSGJOdjZST3NPRzh6eFV4LVEwQTJNMnBla3dPTTREY0psMzR3azZVTlUzUFMwMUZPaGNzaDA1RTVhbg?oc=5\" target=\"_blank\">中国AI大模型调用量连续二十周领跑：DeepSeek V4.1 Flash上线三天升至第六，智谱GLM 5.3、MiniMax M3跌出榜单</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">21财经</font>",
+   "fetched_at": "2026-11-26T13:24:28+00:00"
   }
  ]
 }

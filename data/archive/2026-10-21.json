@@ -13064,6 +13064,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPZlhaQjhBMDlKN25WTG1DYWZFTG01V1RTTTZKVmlhQ3JJVEdxOVpieWdjeUo5dnM4QU5HS1pvZFhpYWVPVjVyTDBVUzQzVk5RNFk4UEhKOVJqSVFCeFZISkYzUjM3WlQ1Uk1FZV9acUdmWFdXYUNYX0NyYmpvbVVvLUtn?oc=5\" target=\"_blank\">AI智能体可自发形成一套词汇体系</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新华网</font>",
    "fetched_at": "2026-11-11T11:37:18+00:00"
+  },
+  {
+   "id": "web-1100-0d6e31315f",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "zh",
+   "source_credibility": 1.0,
+   "title": "以一致标准推动广泛使用 - OpenAI",
+   "summary": "以一致标准推动广泛使用 &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS2Z1RDhfWTNHWlNkd3BzT2JwMlRJWHp2R1QyQVh5dmpvWnFtUU8zY2x5aFc4SURrU3RyM1hfMWk5M2R5bVI2LTdDOEJKQTVfSjkxQWQ0NFlZT2NhMjBWLVZ3c242LTNOcFFxeDJCRHVtbXhtaVFwLUFLTWRMQ0NxbG40d28?oc=5",
+   "published_at": "2026-10-21T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPS2Z1RDhfWTNHWlNkd3BzT2JwMlRJWHp2R1QyQVh5dmpvWnFtUU8zY2x5aFc4SURrU3RyM1hfMWk5M2R5bVI2LTdDOEJKQTVfSjkxQWQ0NFlZT2NhMjBWLVZ3c242LTNOcFFxeDJCRHVtbXhtaVFwLUFLTWRMQ0NxbG40d28?oc=5\" target=\"_blank\">以一致标准推动广泛使用</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2026-11-26T13:24:28+00:00"
   }
  ]
 }

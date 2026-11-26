@@ -8795,6 +8795,29 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE81MXdsZ2J6cjJhZFRLMjlFanMxQnBTUjFwZFZvNmxQSUVpZ0FfVl9FOEtuaVJUVC1IcGM3YXZzWmFMQkN0N1RxVlBBb2lHUWdJZXZaYVdGc1k4dU5nQzJHN0xOaEFIQQ?oc=5\" target=\"_blank\">What Are Large Language Models (LLMs)?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Coursera</font>",
    "fetched_at": "2026-11-13T11:45:28+00:00"
+  },
+  {
+   "id": "web-1189-71f5d34c88",
+   "source_id": "news",
+   "source_name": "Cryptopolitan",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI 智能体泄露事件暴露了 AI 自主性与控制力之间的鸿沟 - Cryptopolitan",
+   "summary": "OpenAI 智能体泄露事件暴露了 AI 自主性与控制力之间的鸿沟 &nbsp;&nbsp; Cryptopolitan",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeUFWRlhDVlhSeE5FdU5RN3JHWlBtaWcyQXg4N2dLR2RqOE9aWFdsOVJibHBzUFMzUXBreXZkU0ZKVXZwYkJURmdxSlZjUy1KX19Yb1FGdXRkNHJWbEQxR3FJbEw3TlF4Q0RYdVczQnduQ1pDaXpHNTM1b0dKOW9WSmZkSTBqZDZ1am1JMDV2aW9Tb2F5b3VXN0lkanl0VDFRQXYwbg?oc=5",
+   "published_at": "2026-09-25T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNeUFWRlhDVlhSeE5FdU5RN3JHWlBtaWcyQXg4N2dLR2RqOE9aWFdsOVJibHBzUFMzUXBreXZkU0ZKVXZwYkJURmdxSlZjUy1KX19Yb1FGdXRkNHJWbEQxR3FJbEw3TlF4Q0RYdVczQnduQ1pDaXpHNTM1b0dKOW9WSmZkSTBqZDZ1am1JMDV2aW9Tb2F5b3VXN0lkanl0VDFRQXYwbg?oc=5\" target=\"_blank\">OpenAI 智能体泄露事件暴露了 AI 自主性与控制力之间的鸿沟</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cryptopolitan</font>",
+   "fetched_at": "2026-11-26T13:24:28+00:00"
   }
  ]
 }

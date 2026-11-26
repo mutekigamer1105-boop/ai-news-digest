@@ -7336,6 +7336,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1XRExia3RqMGZRQ0FSLXRidHNhRXJ2RFJYQ0tiMEVwUWVrSnpyMG1JbEdWeGNxbUhJaTZjN2xTaGNPUVhUODJHaVZid3l4U1h1bWhZMlFkMGNURl80cy16X01GTmM4Yl9GSE9wVGkzRkZCZ9IBekFVX3lxTE9qZXAtREJ0V2poOEVQNUhfLVQxN1BtMDNrcE9QNFpqeko3bjlaMVAyajRPd3lXSldkanZPOUtzNkc4b0FkTDhjZ3Nqc0Y4SXZRRWhDTGRJZzctaGlXdkw1R2hSb1NMWW52TjNsZm84X1ZqSjUwN2kxOWN3?oc=5\" target=\"_blank\">UC gives students free access to ChatGPT. Faculty say OpenAI deal is ‘unwise’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EdSource</font>",
    "fetched_at": "2026-11-24T14:26:52+00:00"
+  },
+  {
+   "id": "web-1171-7a071dff35",
+   "source_id": "news",
+   "source_name": "Cryptopolitan",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "甲骨文称OpenAI项目不再依赖额外供应商协议 - Cryptopolitan",
+   "summary": "甲骨文称OpenAI项目不再依赖额外供应商协议 &nbsp;&nbsp; Cryptopolitan",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOb2pjX3QwMHM0RGVza3RwdTZDNkxobmotazZtc0F0X0s4LV9CTjlCelhGcjZmVVhBNHpUb1ZWcEJyMWdIemFjQ0VFTmdvT3NXdHVsYm5fQk1kUFdTemZWNUYySEhheVN6dXRDLVRNTUlWbFJuZE9YUFpMWTFwWDJoU245VTdaZw?oc=5",
+   "published_at": "2026-11-21T01:08:58+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOb2pjX3QwMHM0RGVza3RwdTZDNkxobmotazZtc0F0X0s4LV9CTjlCelhGcjZmVVhBNHpUb1ZWcEJyMWdIemFjQ0VFTmdvT3NXdHVsYm5fQk1kUFdTemZWNUYySEhheVN6dXRDLVRNTUlWbFJuZE9YUFpMWTFwWDJoU245VTdaZw?oc=5\" target=\"_blank\">甲骨文称OpenAI项目不再依赖额外供应商协议</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cryptopolitan</font>",
+   "fetched_at": "2026-11-26T13:24:28+00:00"
   }
  ]
 }

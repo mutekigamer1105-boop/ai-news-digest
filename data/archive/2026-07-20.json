@@ -350,6 +350,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE96ZE9waGdZSFZ0dmcxN0pXbGdqLTdmVmtFV24yQVBHNlhIcTdWVTA1TEdSbkVWU0JzRmJYWThoX24zdmluUUpyaUlyU0toQXFDQjBpTm9QUGVBYXFwQXVMek5QS3NuYXBRckZkelFwT1NkSFRyWHJr?oc=5\" target=\"_blank\">一批开源大模型在这里实现了从“单点亮相”到“群体突破”——北京缘何成为AI创新之源？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">北京市人民政府门户网站</font>",
    "fetched_at": "2026-11-21T11:55:58+00:00"
+  },
+  {
+   "id": "web-994-c2a12110fc",
+   "source_id": "news",
+   "source_name": "东方财富",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "（经济观察）从DeepSeek到Kimi：中国AI大模型群星闪耀时 - 东方财富",
+   "summary": "（经济观察）从DeepSeek到Kimi：中国AI大模型群星闪耀时 &nbsp;&nbsp; 东方财富",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYRG03cTNaelJ1RjJxWF8zRk9PUmM2Zk5Xa3dLTFBRRW04aDkxUVpwXzcxMUVFM2NCZmVFcEt3MlcxQk85YnpqaXF0ZjB3SWRISllKQU93X3Y1a29DbHl4Mg?oc=5",
+   "published_at": "2026-07-20T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYRG03cTNaelJ1RjJxWF8zRk9PUmM2Zk5Xa3dLTFBRRW04aDkxUVpwXzcxMUVFM2NCZmVFcEt3MlcxQk85YnpqaXF0ZjB3SWRISllKQU93X3Y1a29DbHl4Mg?oc=5\" target=\"_blank\">（经济观察）从DeepSeek到Kimi：中国AI大模型群星闪耀时</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+   "fetched_at": "2026-11-26T13:24:28+00:00"
   }
  ]
 }

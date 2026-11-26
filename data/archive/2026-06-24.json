@@ -201,6 +201,29 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPX0lNd05LdHI4Z1Q5bHY0dzlGX2w0d2hIV1JMRW5EQVhNVUVhbG5RWnVNQjFCdFNfMFd0OHdEeFhjS2tNeUk3MHIwRTJleEU3TmtWOFlZQnZvdklDMXRjb20tLWZQY3lsbWdhUmNubE9BRURyd1NHS2VmR21NRUpRRHNabGRSWjFWM2NaWXRXTGFHVFE?oc=5\" target=\"_blank\">IBM 和 OpenAI 合作推出前沿 AI 应用安全服务</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">igor´sLAB</font>",
    "fetched_at": "2026-10-05T11:02:37+00:00"
+  },
+  {
+   "id": "web-1194-32ec8585f8",
+   "source_id": "news",
+   "source_name": "Cryptopolitan",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI的博通定制推理芯片将填补英伟达无法覆盖的市场 - Cryptopolitan",
+   "summary": "OpenAI的博通定制推理芯片将填补英伟达无法覆盖的市场 &nbsp;&nbsp; Cryptopolitan",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVWc0UUFuMVVZMUhrakpudUNVTmtmZGFMTFQ1UnhhSHhnWHNtMDhUejJaUk5RVlVCbFZ2UTVLa19aUE5MTWVVX0JRS1p4bXF6MDZNYUxLMmluM3M0Z0Jpemx2SzhpMVFrSGFMZFNRVzdaaUhDUkgteHozVmF6Y2FkZEZBNjJSQW5M?oc=5",
+   "published_at": "2026-06-24T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "算力",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVWc0UUFuMVVZMUhrakpudUNVTmtmZGFMTFQ1UnhhSHhnWHNtMDhUejJaUk5RVlVCbFZ2UTVLa19aUE5MTWVVX0JRS1p4bXF6MDZNYUxLMmluM3M0Z0Jpemx2SzhpMVFrSGFMZFNRVzdaaUhDUkgteHozVmF6Y2FkZEZBNjJSQW5M?oc=5\" target=\"_blank\">OpenAI的博通定制推理芯片将填补英伟达无法覆盖的市场</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cryptopolitan</font>",
+   "fetched_at": "2026-11-26T13:24:28+00:00"
   }
  ]
 }
