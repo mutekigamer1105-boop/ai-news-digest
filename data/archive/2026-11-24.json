@@ -13802,6 +13802,113 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOFlFaHViZWdWS1dSa0xNLTNJTTJNNVM5a2xTb25wNTE1Y1hBZVdhZm4tdjhwS3RwMG51RHhSdkFYMGk4VzZmbEI1ZkxmT0JiOHZuV3lZei1wZU5ySUg4dHVucDN6bFBmbHFhbzVKYmp1ako5Uk1ocVlvLXl2WG9wU2RnbFkzWFJ1OGdfMjQ0dDFDaDlrbmRfckN5Wi1nTzBUbWxVdGJ4MmZEcnptTFNZcEZybTBKR3NwZmoyRV82SF9TZ9IBwgFBVV95cUxOVXFGR2lwa2dBaVdUZzRwbkNfX1VZc0FCRk0xRC05eG1IZnR5VGY3V21xVVdYbXBudEJnUkZqRVV0eWNMVXI5SGtjMjJsQnpmS1VaaEYxREtEWEVYczhRUUotajFET2YzajNYT0VYeU9naDFuVWt0VS1DN0JlYTA2eHN3WEtfaXltd3ljRFQ5RWRacGxRMGZxaWpwWjZJRlF0NzRlUjhGMS15MmFaRzZnLXNzX0R4Y295YVVXNFdMOU5Sdw?oc=5\" target=\"_blank\">China’s Z.ai ‘aggressively’ using looped transformer method to improve AI models</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
    "fetched_at": "2026-11-26T13:24:28+00:00"
+  },
+  {
+   "id": "web-781-d10c6f510f",
+   "source_id": "news",
+   "source_name": "ad-hoc-news.de",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Anthropic's Model Release Timeline Emerges as the Next Test After a $119.5 Billion Listing - ad-hoc-news.de",
+   "summary": "Anthropic's Model Release Timeline Emerges as the Next Test After a $119.5 Billion Listing &nbsp;&nbsp; ad-hoc-news.de",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbkFXVklrZ25hMlJCeUo0dUZHTU4xT0x6VTZXZVIyeUJiazBSNDMzckplUE1rUkhXaHNfcmlsZFluUXJ5Q3d1UHJDYmQyczMyU3ZCdjNPazloZWtLWVBZUW5iOFlpVGc2OE56am0tQVlkSk9UMmZzZUdvMmNMa2FZbXVUSllTdS12N0xYV1c5cllJQlI4LXdRcExLR0piQjh6R25wcHVtOVpEZTBLSTgzX2hSYjVOM2xpekxidk9qSWdnc2FfU082VUdCNmVEWFZXa2t4RGN1SUM0c2haZWp4ZGtzRWU5dWJhRG8xbHo0Nk5qYjA?oc=5",
+   "published_at": "2026-11-24T15:32:05+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbkFXVklrZ25hMlJCeUo0dUZHTU4xT0x6VTZXZVIyeUJiazBSNDMzckplUE1rUkhXaHNfcmlsZFluUXJ5Q3d1UHJDYmQyczMyU3ZCdjNPazloZWtLWVBZUW5iOFlpVGc2OE56am0tQVlkSk9UMmZzZUdvMmNMa2FZbXVUSllTdS12N0xYV1c5cllJQlI4LXdRcExLR0piQjh6R25wcHVtOVpEZTBLSTgzX2hSYjVOM2xpekxidk9qSWdnc2FfU082VUdCNmVEWFZXa2t4RGN1SUM0c2haZWp4ZGtzRWU5dWJhRG8xbHo0Nk5qYjA?oc=5\" target=\"_blank\">Anthropic's Model Release Timeline Emerges as the Next Test After a $119.5 Billion Listing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ad-hoc-news.de</font>",
+   "fetched_at": "2026-11-27T13:21:12+00:00"
+  },
+  {
+   "id": "web-501-3515ce2369",
+   "source_id": "news",
+   "source_name": "The Register",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Claude Ship puts AI at the helm of pull request approvals - The Register",
+   "summary": "Claude Ship puts AI at the helm of pull request approvals &nbsp;&nbsp; The Register",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ2JhdEpBYUJIMnFiNmVNZnU3OU9UaXZrak9nbmNOcDNXaWJ0V2FWMWNRZG93Vm43c3B2RGEzenpLRnJ3YU8yZS10U3JpaDV0WURXdjU5dk9ERUpQdWFiQjZBVHJDaE1sUUlaVkY2R3J3Z3JGOEtiam1fTWxwWE5EVFVfY2xFQThWOHRBSmhmdFpsQUZXemU1Vm1rM0kxTUVCV0xLcWc4R1JlY2xRLVZMVnkzTzg?oc=5",
+   "published_at": "2026-11-24T14:29:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ2JhdEpBYUJIMnFiNmVNZnU3OU9UaXZrak9nbmNOcDNXaWJ0V2FWMWNRZG93Vm43c3B2RGEzenpLRnJ3YU8yZS10U3JpaDV0WURXdjU5dk9ERUpQdWFiQjZBVHJDaE1sUUlaVkY2R3J3Z3JGOEtiam1fTWxwWE5EVFVfY2xFQThWOHRBSmhmdFpsQUZXemU1Vm1rM0kxTUVCV0xLcWc4R1JlY2xRLVZMVnkzTzg?oc=5\" target=\"_blank\">Claude Ship puts AI at the helm of pull request approvals</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Register</font>",
+   "fetched_at": "2026-11-27T13:21:12+00:00"
+  },
+  {
+   "id": "web-716-a8974d4794",
+   "source_id": "news",
+   "source_name": "Digg",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Some OpenAI and Anthropic staff reportedly fear unreleased AI models aren't safe to ship - Digg",
+   "summary": "Some OpenAI and Anthropic staff reportedly fear unreleased AI models aren't safe to ship &nbsp;&nbsp; Digg",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE03WTd5ZV9VbGxYSTZxaGh6QXZsQTJNZC1WYTc4cjVSSnFqR1FWdmlfSmtBU3AzZ3prVUZad0JzRE5pN2NC?oc=5",
+   "published_at": "2026-11-24T10:59:55+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiREFVX3lxTE03WTd5ZV9VbGxYSTZxaGh6QXZsQTJNZC1WYTc4cjVSSnFqR1FWdmlfSmtBU3AzZ3prVUZad0JzRE5pN2NC?oc=5\" target=\"_blank\">Some OpenAI and Anthropic staff reportedly fear unreleased AI models aren't safe to ship</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Digg</font>",
+   "fetched_at": "2026-11-27T13:21:12+00:00"
+  },
+  {
+   "id": "web-804-8fc54c8c31",
+   "source_id": "news",
+   "source_name": "J.P. Morgan Private Bank",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "人工智能是否存在泡沫？通过 5个思路寻找答案| 摩根大通私人银行亚洲 - J.P. Morgan Private Bank",
+   "summary": "人工智能是否存在泡沫？通过 5个思路寻找答案| 摩根大通私人银行亚洲 &nbsp;&nbsp; J.P. Morgan Private Bank",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR2taUVBMel9CbVZmOWI5c3drU0lHdXVEZHhfSkdraTZPV0licGdabDZBWmtDUklCbXgtN2NCeFJXSU9OQ1Z6eklSV1E0cmNvaHg2MDJBbzR2Y3g2ZjJibER2c20zMmxyczJQMEdmeEhIUVpZazlfY0VnZDZJa0NOT3dBVDM3TEthb3pIcHRLeWNJelQzcVB1djRGYkwxOXdsV2lIeWU3MXhWUGF3YlJveFhzNzM3bEYwSzY1a0ZtLVh4WmhxUDNkSE9sREdQdw?oc=5",
+   "published_at": "2026-11-24T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOR2taUVBMel9CbVZmOWI5c3drU0lHdXVEZHhfSkdraTZPV0licGdabDZBWmtDUklCbXgtN2NCeFJXSU9OQ1Z6eklSV1E0cmNvaHg2MDJBbzR2Y3g2ZjJibER2c20zMmxyczJQMEdmeEhIUVpZazlfY0VnZDZJa0NOT3dBVDM3TEthb3pIcHRLeWNJelQzcVB1djRGYkwxOXdsV2lIeWU3MXhWUGF3YlJveFhzNzM3bEYwSzY1a0ZtLVh4WmhxUDNkSE9sREdQdw?oc=5\" target=\"_blank\">人工智能是否存在泡沫？通过 5个思路寻找答案| 摩根大通私人银行亚洲</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">J.P. Morgan Private Bank</font>",
+   "fetched_at": "2026-11-27T13:21:12+00:00"
+  },
+  {
+   "id": "web-864-d37fa7b0aa",
+   "source_id": "news",
+   "source_name": "J.P. Morgan Private Bank",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "人工智能新篇章：多路并进，无需取舍 | 摩根大通私人银行亚洲 - J.P. Morgan Private Bank",
+   "summary": "人工智能新篇章：多路并进，无需取舍 | 摩根大通私人银行亚洲 &nbsp;&nbsp; J.P. Morgan Private Bank",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV2pMSGlhWW1NajVKdWFiZkQ4Sjd0QnYwR2FzMUZzRDBvb01lS2g2RkZCTVpCaGc3dGRRZUVKb1h1U2lsamJFSUNqUi1YQ2NRel9aRlJidFpKRTlvdHJUTWcyUmlOdkpodHNWNENSNHlhaVpRWVNXT1ZIUkV2WkQ3dWZnTHNPdU9ldEx5RTA2OVVicHZrLXJpLWcyeV9hQW4zOS1NS1ZXRVlERlFYY2NzeQ?oc=5",
+   "published_at": "2026-11-24T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOV2pMSGlhWW1NajVKdWFiZkQ4Sjd0QnYwR2FzMUZzRDBvb01lS2g2RkZCTVpCaGc3dGRRZUVKb1h1U2lsamJFSUNqUi1YQ2NRel9aRlJidFpKRTlvdHJUTWcyUmlOdkpodHNWNENSNHlhaVpRWVNXT1ZIUkV2WkQ3dWZnTHNPdU9ldEx5RTA2OVVicHZrLXJpLWcyeV9hQW4zOS1NS1ZXRVlERlFYY2NzeQ?oc=5\" target=\"_blank\">人工智能新篇章：多路并进，无需取舍 | 摩根大通私人银行亚洲</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">J.P. Morgan Private Bank</font>",
+   "fetched_at": "2026-11-27T13:21:12+00:00"
   }
  ]
 }

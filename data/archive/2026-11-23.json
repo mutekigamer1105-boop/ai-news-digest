@@ -13468,6 +13468,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nNWNxd3JLZ3JMY2cxUjhZMnFsSjBKLWl1RXBVRWpheFRkV1oxTEZVSUJJNkZuMEpYZ1V1cFNxUmlxQ2s2dDVZdkxENTdxZXZWMmZxQjNzblJ2c0ctQk9J?oc=5\" target=\"_blank\">工业AI智能体落地实战：从产线痛点到自主决策</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
    "fetched_at": "2026-11-26T13:24:28+00:00"
+  },
+  {
+   "id": "web-229-d9c8c20e7e",
+   "source_id": "news",
+   "source_name": "China Daily Global Edition",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Chinese large language models extend API usage lead to 30th straight week - China Daily Global Edition",
+   "summary": "Chinese large language models extend API usage lead to 30th straight week &nbsp;&nbsp; China Daily Global Edition",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNM3V2S1B4OS1YUEVTV2lUMGVNVmZDdXcwWktwLTRiRFJBcExjS2lqbEVoQUo3QWtLbnlQZVJ1cGs2UHh2UlQ3R3hYeHJGMXVXWUJIYzMyWE0wb2k5WlRPTlFOMUhTSEVacUo5Z3k1V1J6aklEMHJBeldIVEtMbTlTdWN3?oc=5",
+   "published_at": "2026-11-23T15:06:53+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNM3V2S1B4OS1YUEVTV2lUMGVNVmZDdXcwWktwLTRiRFJBcExjS2lqbEVoQUo3QWtLbnlQZVJ1cGs2UHh2UlQ3R3hYeHJGMXVXWUJIYzMyWE0wb2k5WlRPTlFOMUhTSEVacUo5Z3k1V1J6aklEMHJBeldIVEtMbTlTdWN3?oc=5\" target=\"_blank\">Chinese large language models extend API usage lead to 30th straight week</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">China Daily Global Edition</font>",
+   "fetched_at": "2026-11-27T13:21:12+00:00"
   }
  ]
 }

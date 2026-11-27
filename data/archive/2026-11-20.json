@@ -13982,6 +13982,29 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1aTDV5QXRId2lZTnJOaUFFaVpvaXFERkF6bW5KcDQyN2h2ay1CSlRGTDZfb19SZzdlUGhTRUMzR20tTEFNZFJwNUk4Xzh5VHlYVW5FZE9VeTBGZnJXTlprTUtpVXNCLTRPdFVma1pLVkFyT21GcmZr?oc=5\" target=\"_blank\">苹果计划推出自主AI智能体，挑战OpenAI与Anthropic</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cryptopolitan</font>",
    "fetched_at": "2026-11-26T13:24:28+00:00"
+  },
+  {
+   "id": "web-662-c903e54ec3",
+   "source_id": "news",
+   "source_name": "AI Funding Tracker",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "The Cost of Building AI at University: GPU Infrastructure, Cloud Credits, and Startup Funding Requirements - AI Funding Tracker",
+   "summary": "The Cost of Building AI at University: GPU Infrastructure, Cloud Credits, and Startup Funding Requirements &nbsp;&nbsp; AI Funding Tracker",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xMnNHWVRCOTRKT2k5VWpRU3NFdFN2eEdfcHdIOVlFbk8yMm5ndW9NX3l0LWxCeVRvalRhNGFBeDFoRlZBN1Yxc21CYnl6dHptUWEzc1pOM2FYSHh4UmxHbVE2MHdzLWJkVUFIVDlVbmg?oc=5",
+   "published_at": "2026-11-20T16:32:15+00:00",
+   "author_handle": null,
+   "builder_id": "jensen-huang",
+   "builder_name": "Jensen Huang",
+   "tags": [
+    "AI",
+    "算力",
+    "融资"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9xMnNHWVRCOTRKT2k5VWpRU3NFdFN2eEdfcHdIOVlFbk8yMm5ndW9NX3l0LWxCeVRvalRhNGFBeDFoRlZBN1Yxc21CYnl6dHptUWEzc1pOM2FYSHh4UmxHbVE2MHdzLWJkVUFIVDlVbmg?oc=5\" target=\"_blank\">The Cost of Building AI at University: GPU Infrastructure, Cloud Credits, and Startup Funding Requirements</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AI Funding Tracker</font>",
+   "fetched_at": "2026-11-27T13:21:12+00:00"
   }
  ]
 }

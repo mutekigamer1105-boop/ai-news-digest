@@ -65,6 +65,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GLTZRV0s1Z3hKaEQ5d1dGdGVLMkRfWXMyem8xa21qdldRbEd0YkRaVHJVU3BWWmxHc3Y5UFdTMFNCRFFxYWpsVW5tRUxhV0E5QWI0aGl3?oc=5\" target=\"_blank\">中国发布全球首个地层学AI大模型 给地球建“共享数据库”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">nju.edu.cn</font>",
    "fetched_at": "2026-09-21T04:05:02+00:00"
+  },
+  {
+   "id": "web-978-92b7bc66aa",
+   "source_id": "news",
+   "source_name": "世界互联网大会",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "美团、华为同日发布开源大模型 - 世界互联网大会",
+   "summary": "美团、华为同日发布开源大模型 &nbsp;&nbsp; 世界互联网大会",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tckpYVXQ5RDNScXJ5UmlFQUJva1hpTUJkc2VxV2tfLTVwNDVlSXBfMWRnYWlKLUNISzYwQm9Vc2tiUkN1SXBwS1cta3BQcFZhN0lrc0VUNFRUQWUyODJxWDNYanlKWHF2RFE?oc=5",
+   "published_at": "2026-07-03T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1tckpYVXQ5RDNScXJ5UmlFQUJva1hpTUJkc2VxV2tfLTVwNDVlSXBfMWRnYWlKLUNISzYwQm9Vc2tiUkN1SXBwS1cta3BQcFZhN0lrc0VUNFRUQWUyODJxWDNYanlKWHF2RFE?oc=5\" target=\"_blank\">美团、华为同日发布开源大模型</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">世界互联网大会</font>",
+   "fetched_at": "2026-11-27T13:21:12+00:00"
   }
  ]
 }

@@ -1,0 +1,25 @@
+{
+ "items": [
+  {
+   "id": "web-780-d7e140e987",
+   "source_id": "news",
+   "source_name": "mistral.ai",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Mistral 7B - mistral.ai",
+   "summary": "Mistral 7B &nbsp;&nbsp; mistral.ai",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QdVVIcFZ4V2hGeWI4SHVkdXA1bHloLTdrMVExb3NvekxlQTF1Uk9TSmJqNGhsY1p6d21ETmpBeFN4b0Q1dGFzYXp2SVd1My1DaTd5X0FzYi1qdw?oc=5",
+   "published_at": "2023-09-27T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QdVVIcFZ4V2hGeWI4SHVkdXA1bHloLTdrMVExb3NvekxlQTF1Uk9TSmJqNGhsY1p6d21ETmpBeFN4b0Q1dGFzYXp2SVd1My1DaTd5X0FzYi1qdw?oc=5\" target=\"_blank\">Mistral 7B</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">mistral.ai</font>",
+   "fetched_at": "2026-11-27T13:21:12+00:00"
+  }
+ ]
+}
