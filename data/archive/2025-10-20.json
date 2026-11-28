@@ -21,6 +21,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9ISGh1UU1fNXdxNlIzZWxoaW9EcEotSXdaQWFLbzVUWmUxZHMtMnROaUtPZXJ4MlVDc2EwaXBWQTUzYUM3eGtuVWsyUHBCek5UWlo3WS15ancySU5fQnlYaFdaMDRFQVhmcW9sa3BBTklSQQ?oc=5\" target=\"_blank\">What is a large language model (LLM)?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechTarget</font>",
    "fetched_at": "2026-10-30T10:38:42+00:00"
+  },
+  {
+   "id": "web-925-a0cfa46ad7",
+   "source_id": "news",
+   "source_name": "ZTE",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "下一代AI大模型计算范式洞察 - ZTE",
+   "summary": "下一代AI大模型计算范式洞察 &nbsp;&nbsp; ZTE",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa0hGMkJzSjFYdmlOc1ZDREpkSnZyZTMtcTJlZ1BEODdnYnZxNmhteEE0QjJBWmRBbm5LZEZjeWIyQkRxSzZHaDhudS0tOThMQkxlSnJmV0I5Q0ZVVTlORnpaMEp2V2NaV3RnYjBVeUVNM3BXc0hGeWptSnFxLXlOd1FrWUNIRm9EU1Zsdi1mbTg0MXdnV2xlbGt0S0JKa2lBQ180LXpVTDFnbm1zdlJScjFzcENiNkhSaEdlbFZweGNXQ2JramtsWDc5cjBRSXhHa2RnN1k2WQ?oc=5",
+   "published_at": "2025-10-20T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa0hGMkJzSjFYdmlOc1ZDREpkSnZyZTMtcTJlZ1BEODdnYnZxNmhteEE0QjJBWmRBbm5LZEZjeWIyQkRxSzZHaDhudS0tOThMQkxlSnJmV0I5Q0ZVVTlORnpaMEp2V2NaV3RnYjBVeUVNM3BXc0hGeWptSnFxLXlOd1FrWUNIRm9EU1Zsdi1mbTg0MXdnV2xlbGt0S0JKa2lBQ180LXpVTDFnbm1zdlJScjFzcENiNkhSaEdlbFZweGNXQ2JramtsWDc5cjBRSXhHa2RnN1k2WQ?oc=5\" target=\"_blank\">下一代AI大模型计算范式洞察</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ZTE</font>",
+   "fetched_at": "2026-11-28T12:36:33+00:00"
   }
  ]
 }

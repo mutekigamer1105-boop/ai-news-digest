@@ -87,6 +87,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1tckpYVXQ5RDNScXJ5UmlFQUJva1hpTUJkc2VxV2tfLTVwNDVlSXBfMWRnYWlKLUNISzYwQm9Vc2tiUkN1SXBwS1cta3BQcFZhN0lrc0VUNFRUQWUyODJxWDNYanlKWHF2RFE?oc=5\" target=\"_blank\">美团、华为同日发布开源大模型</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">世界互联网大会</font>",
    "fetched_at": "2026-11-27T13:21:12+00:00"
+  },
+  {
+   "id": "web-234-11b4da0b57",
+   "source_id": "news",
+   "source_name": "Nature",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Fast information and slow evidence in the large language models era - npj Digital Medicine - Nature",
+   "summary": "Fast information and slow evidence in the large language models era - npj Digital Medicine &nbsp;&nbsp; Nature",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tSzhWY045THVkWWFBMGxsU0Z5a3F3UWhkdDl6UmplRHdCRXhQVkpiSkt2Y2dVRHd0bG5OU2EzZHZ1NnN5TFFIN2hPWkRhcFFUNUhjdklMNFI3MlJkUzRj?oc=5",
+   "published_at": "2026-07-03T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tSzhWY045THVkWWFBMGxsU0Z5a3F3UWhkdDl6UmplRHdCRXhQVkpiSkt2Y2dVRHd0bG5OU2EzZHZ1NnN5TFFIN2hPWkRhcFFUNUhjdklMNFI3MlJkUzRj?oc=5\" target=\"_blank\">Fast information and slow evidence in the large language models era - npj Digital Medicine</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nature</font>",
+   "fetched_at": "2026-11-28T12:36:33+00:00"
   }
  ]
 }

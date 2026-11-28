@@ -4898,6 +4898,29 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQaDA5NnZZSFVNa2MzWXBYUEd4VjR0NDlwdTFuSHJyc0JFZkxHem5yaW5pcE5FYl8teFRuSldOaU1UbzR2MEd6a28xNXMwUUpleEZTeG53cFlHSmttajMzVVZrdGdxb3NmWWplTm5vcENPdDcxVEU3a1lIVG1vMGx4aUtPYk02ZW80OEhaS1RmWQ?oc=5\" target=\"_blank\">部分AI大模型宣称经过中医类别医师资格考试测试，官方回应</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">21财经</font>",
    "fetched_at": "2026-11-25T13:45:24+00:00"
+  },
+  {
+   "id": "web-1113-f0caa15f31",
+   "source_id": "news",
+   "source_name": "blockchain.news",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI倡导困惑度作为人工智能进步与安全的关键指标 - blockchain.news",
+   "summary": "OpenAI倡导困惑度作为人工智能进步与安全的关键指标 &nbsp;&nbsp; blockchain.news",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlakY3dXF3OEtxVnRFdFVFWHNhSlFvODR5b2d1Q1M5RUZBQUxHZW4zX1JFUklScV9ac0ZpczJzbDlzSjF6TlQ3RVQyc1JOdzRYQ25JZmZvWkJOUGh6STBkMDNGRGZPLUJNcHFldUppazdGX2ZTOXJB?oc=5",
+   "published_at": "2026-11-22T07:25:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型",
+    "治理"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBlakY3dXF3OEtxVnRFdFVFWHNhSlFvODR5b2d1Q1M5RUZBQUxHZW4zX1JFUklScV9ac0ZpczJzbDlzSjF6TlQ3RVQyc1JOdzRYQ25JZmZvWkJOUGh6STBkMDNGRGZPLUJNcHFldUppazdGX2ZTOXJB?oc=5\" target=\"_blank\">OpenAI倡导困惑度作为人工智能进步与安全的关键指标</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">blockchain.news</font>",
+   "fetched_at": "2026-11-28T12:36:33+00:00"
   }
  ]
 }

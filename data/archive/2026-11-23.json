@@ -13490,6 +13490,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNM3V2S1B4OS1YUEVTV2lUMGVNVmZDdXcwWktwLTRiRFJBcExjS2lqbEVoQUo3QWtLbnlQZVJ1cGs2UHh2UlQ3R3hYeHJGMXVXWUJIYzMyWE0wb2k5WlRPTlFOMUhTSEVacUo5Z3k1V1J6aklEMHJBeldIVEtMbTlTdWN3?oc=5\" target=\"_blank\">Chinese large language models extend API usage lead to 30th straight week</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">China Daily Global Edition</font>",
    "fetched_at": "2026-11-27T13:21:12+00:00"
+  },
+  {
+   "id": "web-1034-aaed41a54f",
+   "source_id": "news",
+   "source_name": "新浪财经_金融信息服务商",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "每一度电都“有名有姓”！炼钢厂AI智能体让“人找问题”变成“问题找人” - 新浪财经_金融信息服务商",
+   "summary": "每一度电都“有名有姓”！炼钢厂AI智能体让“人找问题”变成“问题找人” &nbsp;&nbsp; 新浪财经_金融信息服务商",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNnpFTV9TVUhZTHV1RXA3cm56SDF1M2UzSUltdFRfYktpaFl6ekFqWXZnRnRabzVUY1p1TXR5S1c2UkZrR2gwNy05Tm9RUXMyTGpDVGQtUlRhN0hoOFR1SXZCNnZRNWlJNDBQWHdyRGNuSEFBVFpUZmJIY2dyNmpvMHgtc3pMVzBzSGlyUjY1bWlldw?oc=5",
+   "published_at": "2026-11-23T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNNnpFTV9TVUhZTHV1RXA3cm56SDF1M2UzSUltdFRfYktpaFl6ekFqWXZnRnRabzVUY1p1TXR5S1c2UkZrR2gwNy05Tm9RUXMyTGpDVGQtUlRhN0hoOFR1SXZCNnZRNWlJNDBQWHdyRGNuSEFBVFpUZmJIY2dyNmpvMHgtc3pMVzBzSGlyUjY1bWlldw?oc=5\" target=\"_blank\">每一度电都“有名有姓”！炼钢厂AI智能体让“人找问题”变成“问题找人”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经_金融信息服务商</font>",
+   "fetched_at": "2026-11-28T12:36:33+00:00"
   }
  ]
 }

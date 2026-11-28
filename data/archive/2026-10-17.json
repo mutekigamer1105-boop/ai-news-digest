@@ -5845,6 +5845,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE44Q1hpbUltWTVVS181Nm1wd2hqbC11WlVHU0hiU3FjZzRUUGR4eUFFajhUZDV5YmRRdEdqTUVIaWE1WEVxU3lNSE80ZDRLN1BMYW1r?oc=5\" target=\"_blank\">AI帮储户多赚钱，银行却慌了：花旗、美银、摩根大通集体对AI Agent设防</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">华尔街见闻</font>",
    "fetched_at": "2026-10-29T10:36:48+00:00"
+  },
+  {
+   "id": "web-276-47245a506b",
+   "source_id": "news",
+   "source_name": "Together AI",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "What are LLMs? How large language models actually work - Together AI",
+   "summary": "What are LLMs? How large language models actually work &nbsp;&nbsp; Together AI",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84SlhwMTFjNGI0RjUyTkpvMUhDaERXTExDX0V6UTJZZjFDYzVvdXhJemlLc1FQZmtaRmQwU1ljWDg1aTVsSi1GNVp4SGxla29NcGRjMg?oc=5",
+   "published_at": "2026-10-17T05:24:51+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE84SlhwMTFjNGI0RjUyTkpvMUhDaERXTExDX0V6UTJZZjFDYzVvdXhJemlLc1FQZmtaRmQwU1ljWDg1aTVsSi1GNVp4SGxla29NcGRjMg?oc=5\" target=\"_blank\">What are LLMs? How large language models actually work</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Together AI</font>",
+   "fetched_at": "2026-11-28T12:36:33+00:00"
   }
  ]
 }

@@ -108,6 +108,50 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xeWp4R0V4WGFsVTd2NVRhOGJaWktjMDR6NlRvUTdBLWtoY0c2blZrYnhRcldGNEROYnMzeGpYMm1walN5RjJqdmtGNmYtMGg1Mmdv?oc=5\" target=\"_blank\">OpenAI全面发布类人ChatGPT语音助手，会说中文等50多种语言</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">华尔街见闻</font>",
    "fetched_at": "2026-11-26T13:24:28+00:00"
+  },
+  {
+   "id": "web-1093-457539be01",
+   "source_id": "news",
+   "source_name": "finance.sina.com.cn",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "【深度】OpenAI类人高级AI语音助手正式上线，会说中文等50多种语言 - finance.sina.com.cn",
+   "summary": "【深度】OpenAI类人高级AI语音助手正式上线，会说中文等50多种语言 &nbsp;&nbsp; finance.sina.com.cn",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mQ2VKajE4WU45eDA3WkM4QS1mNjdxRzhESEU3WXV5UkQ2enRYaVJhbktKNDhBNmVZS29Fekloa09acmMzekpvMGQxRWszMkpWamprN3ZMdDI0a0NVbUtPb2RNNzBPU2txWXpDRTFWTUdERDBicFE?oc=5",
+   "published_at": "2024-09-25T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5mQ2VKajE4WU45eDA3WkM4QS1mNjdxRzhESEU3WXV5UkQ2enRYaVJhbktKNDhBNmVZS29Fekloa09acmMzekpvMGQxRWszMkpWamprN3ZMdDI0a0NVbUtPb2RNNzBPU2txWXpDRTFWTUdERDBicFE?oc=5\" target=\"_blank\">【深度】OpenAI类人高级AI语音助手正式上线，会说中文等50多种语言</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">finance.sina.com.cn</font>",
+   "fetched_at": "2026-11-28T12:36:33+00:00"
+  },
+  {
+   "id": "web-1133-98034c6c73",
+   "source_id": "news",
+   "source_name": "阿波罗新闻网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI发布ChatGPT语音助手 会说中文等50种语言 - 阿波罗新闻网",
+   "summary": "OpenAI发布ChatGPT语音助手 会说中文等50种语言 &nbsp;&nbsp; 阿波罗新闻网",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vSTNHNW85WWE3Yk12a29mTWhGRWI5T1lGWFp5cFdrWG9oUDZBUDR6aGkwY1NzMkZoLU9aS2dvam1uS0VmQVdlMl9COXNGTUlDblctcWVvUm83Q2tEZVE?oc=5",
+   "published_at": "2024-09-25T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vSTNHNW85WWE3Yk12a29mTWhGRWI5T1lGWFp5cFdrWG9oUDZBUDR6aGkwY1NzMkZoLU9aS2dvam1uS0VmQVdlMl9COXNGTUlDblctcWVvUm83Q2tEZVE?oc=5\" target=\"_blank\">OpenAI发布ChatGPT语音助手 会说中文等50种语言</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">阿波罗新闻网</font>",
+   "fetched_at": "2026-11-28T12:36:33+00:00"
   }
  ]
 }

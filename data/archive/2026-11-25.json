@@ -12474,6 +12474,137 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3RmF6UnMxRXlQSzFOSDJBTURtQm9lN1RKa0NzTWFRcWdRRTY5aktWUFRXaEZ5QkhZZE5IdW0xeW12OV81T2FwaTlaWU43YVVnVDhjV1ZoWnd0WUk?oc=5\" target=\"_blank\">物理AI走向完整智能体竞争，小鹏发布图灵具身智能架构</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">汽车之家</font>",
    "fetched_at": "2026-11-27T13:21:12+00:00"
+  },
+  {
+   "id": "web-198-7f79ef56f5",
+   "source_id": "news",
+   "source_name": "PYMNTS.com",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "BNY and Microsoft Let AI Agents Haggle Over Treasurys - PYMNTS.com",
+   "summary": "BNY and Microsoft Let AI Agents Haggle Over Treasurys &nbsp;&nbsp; PYMNTS.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXV6amZUeHdPN1VEYWlWSEpxV1FzNWVSMGM2eWhXVWlCSGlRSzlQTWVmMUNOQ01vYmNwY1R1RlNmLUlub0lDUUVEOVZiWHRNN2NPb24zbHJudmIxMy1WNldNWmxvOXBnVkJzTTV6ZTl5ZFlZVDBjUnVicHlWZ1B2UEtwMU5vS3JrNmJrcERzMnhQR0lMa3FtOVNyN0RzVkltVFFoZDV2WWY1VFN1SXhGQw?oc=5",
+   "published_at": "2026-11-25T21:01:04+00:00",
+   "author_handle": null,
+   "builder_id": "satya-nadella",
+   "builder_name": "Satya Nadella",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXV6amZUeHdPN1VEYWlWSEpxV1FzNWVSMGM2eWhXVWlCSGlRSzlQTWVmMUNOQ01vYmNwY1R1RlNmLUlub0lDUUVEOVZiWHRNN2NPb24zbHJudmIxMy1WNldNWmxvOXBnVkJzTTV6ZTl5ZFlZVDBjUnVicHlWZ1B2UEtwMU5vS3JrNmJrcERzMnhQR0lMa3FtOVNyN0RzVkltVFFoZDV2WWY1VFN1SXhGQw?oc=5\" target=\"_blank\">BNY and Microsoft Let AI Agents Haggle Over Treasurys</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PYMNTS.com</font>",
+   "fetched_at": "2026-11-28T12:36:33+00:00"
+  },
+  {
+   "id": "web-491-7ded8324a3",
+   "source_id": "news",
+   "source_name": "MLQ.ai",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Anthropic rewrites Claude's API in Rust, cutting CPU per request 70% - MLQ.ai",
+   "summary": "Anthropic rewrites Claude's API in Rust, cutting CPU per request 70% &nbsp;&nbsp; MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaExBWHpZNEp6Um16cmZhbGdSMWlUNUtmUGd1eE10UUJDbThUaUNtNEt2eDZ3alBJSjE1Q3o3VDhsLVNjbXdkT3lvOV9oNXZOVDRLQkNMajRPUnhNaUh1d0I3dDBQU1VIUUx3M0VSS0FvWWVZbGwxaktVNW0tVFpBRWlzYUJkV0NreGF6eXhyYw?oc=5",
+   "published_at": "2026-11-25T18:28:37+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOaExBWHpZNEp6Um16cmZhbGdSMWlUNUtmUGd1eE10UUJDbThUaUNtNEt2eDZ3alBJSjE1Q3o3VDhsLVNjbXdkT3lvOV9oNXZOVDRLQkNMajRPUnhNaUh1d0I3dDBQU1VIUUx3M0VSS0FvWWVZbGwxaktVNW0tVFpBRWlzYUJkV0NreGF6eXhyYw?oc=5\" target=\"_blank\">Anthropic rewrites Claude's API in Rust, cutting CPU per request 70%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MLQ.ai</font>",
+   "fetched_at": "2026-11-28T12:36:33+00:00"
+  },
+  {
+   "id": "web-945-8683aa7ee2",
+   "source_id": "news",
+   "source_name": "手机新浪网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "“AI+工程机械”深度融合 AI智能体、具身机器人站上宝马展C位 - 手机新浪网",
+   "summary": "“AI+工程机械”深度融合 AI智能体、具身机器人站上宝马展C位 &nbsp;&nbsp; 手机新浪网",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1THh6WlREek85MTl2RjZYcXlpblVUWE11ZmpsY3Z2dWduQlFTdjk4WF9NVEhUeEZPUHVCN2JUR1pXMWx1YVBPeUlOWnZwcG5RdDRZTUVtSGI1UXhxMnlXRHlfckhLWTlPUE1ZanlJUF9VUQ?oc=5",
+   "published_at": "2026-11-25T16:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFB1THh6WlREek85MTl2RjZYcXlpblVUWE11ZmpsY3Z2dWduQlFTdjk4WF9NVEhUeEZPUHVCN2JUR1pXMWx1YVBPeUlOWnZwcG5RdDRZTUVtSGI1UXhxMnlXRHlfckhLWTlPUE1ZanlJUF9VUQ?oc=5\" target=\"_blank\">“AI+工程机械”深度融合 AI智能体、具身机器人站上宝马展C位</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">手机新浪网</font>",
+   "fetched_at": "2026-11-28T12:36:33+00:00"
+  },
+  {
+   "id": "web-597-108c51122f",
+   "source_id": "news",
+   "source_name": "CNN",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Tech stocks are volatile as AI fears overshadow Huang’s Nvidia return - CNN",
+   "summary": "Tech stocks are volatile as AI fears overshadow Huang’s Nvidia return &nbsp;&nbsp; CNN",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMXQ2NDBKdFVxNFVRMEk3bTdlaHNlalZzcGVHb2ZOeURvZTdpeWRuVHp4UGxpLW1PUVluOW5tRmZ0dXJmb2pBRHNJYTk5TWczbTkzT19Cc3ZVdHlFU0VpWmE4bUtTbEJWZ3RpdUtsUjhOMWQzMlNBM0lsTE90Vng3cTRLazN3aWZkVnhJ?oc=5",
+   "published_at": "2026-11-25T14:02:34+00:00",
+   "author_handle": null,
+   "builder_id": "jensen-huang",
+   "builder_name": "Jensen Huang",
+   "tags": [
+    "AI",
+    "算力"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMXQ2NDBKdFVxNFVRMEk3bTdlaHNlalZzcGVHb2ZOeURvZTdpeWRuVHp4UGxpLW1PUVluOW5tRmZ0dXJmb2pBRHNJYTk5TWczbTkzT19Cc3ZVdHlFU0VpWmE4bUtTbEJWZ3RpdUtsUjhOMWQzMlNBM0lsTE90Vng3cTRLazN3aWZkVnhJ?oc=5\" target=\"_blank\">Tech stocks are volatile as AI fears overshadow Huang’s Nvidia return</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNN</font>",
+   "fetched_at": "2026-11-28T12:36:33+00:00"
+  },
+  {
+   "id": "web-700-8100677596",
+   "source_id": "news",
+   "source_name": "https://ascendants.in/",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Lakshya Aerotech Raises Rs 2.5 Crore Seed Funding to Turn Physical AI Research Into Market-Ready Products - https://ascendants.in/",
+   "summary": "Lakshya Aerotech Raises Rs 2.5 Crore Seed Funding to Turn Physical AI Research Into Market-Ready Products &nbsp;&nbsp; https://ascendants.in/",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcE80V2dKcVZ2VDNRRThQZmQ0Nkw4QmdXYjJ4STAxR0Z4OEJUYjlaRURUN1lTYXFnVkRhTFFENDQ2bnNyQ0FNd0tpYVN2YkJ3V1lhSDRrcG1TMzFlLWI0T2ppeU9mOHQ0M2hHQkllN2hyMzRyNjRBam5fWGZZZ0ZNeThPekhiNjA2UUJqX0RVNk5UQ2tseEMyMmVWREdTdWc?oc=5",
+   "published_at": "2026-11-25T10:11:51+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "融资"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPcE80V2dKcVZ2VDNRRThQZmQ0Nkw4QmdXYjJ4STAxR0Z4OEJUYjlaRURUN1lTYXFnVkRhTFFENDQ2bnNyQ0FNd0tpYVN2YkJ3V1lhSDRrcG1TMzFlLWI0T2ppeU9mOHQ0M2hHQkllN2hyMzRyNjRBam5fWGZZZ0ZNeThPekhiNjA2UUJqX0RVNk5UQ2tseEMyMmVWREdTdWc?oc=5\" target=\"_blank\">Lakshya Aerotech Raises Rs 2.5 Crore Seed Funding to Turn Physical AI Research Into Market-Ready Products</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://ascendants.in/</font>",
+   "fetched_at": "2026-11-28T12:36:33+00:00"
+  },
+  {
+   "id": "web-951-c842ea6881",
+   "source_id": "news",
+   "source_name": "IBM",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "今年黑色星期五，AI 智能体走向结账台 - IBM",
+   "summary": "今年黑色星期五，AI 智能体走向结账台 &nbsp;&nbsp; IBM",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUHJ1aC1JaEd3Z1BUNzFQdkhDT3RfVmxvNmpIeFhfYnNQcW5iZWN0ZzNYc0p2Qm5HUkJkaXV4TDQxeWJIVDVLV1VvVzlWeVdOUDV5VXcyNng3M1hjNlZvZFh0U2llTHhQWmcxY2JqX3hpdzJOUGhIQ25aOHBNX3JXVQ?oc=5",
+   "published_at": "2026-11-25T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPUHJ1aC1JaEd3Z1BUNzFQdkhDT3RfVmxvNmpIeFhfYnNQcW5iZWN0ZzNYc0p2Qm5HUkJkaXV4TDQxeWJIVDVLV1VvVzlWeVdOUDV5VXcyNng3M1hjNlZvZFh0U2llTHhQWmcxY2JqX3hpdzJOUGhIQ25aOHBNX3JXVQ?oc=5\" target=\"_blank\">今年黑色星期五，AI 智能体走向结账台</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IBM</font>",
+   "fetched_at": "2026-11-28T12:36:33+00:00"
   }
  ]
 }

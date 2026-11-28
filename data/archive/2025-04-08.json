@@ -1,0 +1,26 @@
+{
+ "items": [
+  {
+   "id": "web-919-3f4d06436d",
+   "source_id": "news",
+   "source_name": "新华网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "“本源悟空”全球首次运行十亿AI大模型微调任务 - 新华网",
+   "summary": "“本源悟空”全球首次运行十亿AI大模型微调任务 &nbsp;&nbsp; 新华网",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS0hhYi1NMlcwUWpYVEhfVXNuQ2Y2RTRZQndaY0RLUU1nQm8xWkp4OWUwNHhJUzVKR3BtVjdWZGZOOEFaVjB4cnNHOU1iZ1haWUwxSnZ6WG9uUlpNbGp3MzZwVUFqMTNHRndxQmF5aGRhVEVaQ3Q2SFJOLXo0VEVyag?oc=5",
+   "published_at": "2025-04-08T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOS0hhYi1NMlcwUWpYVEhfVXNuQ2Y2RTRZQndaY0RLUU1nQm8xWkp4OWUwNHhJUzVKR3BtVjdWZGZOOEFaVjB4cnNHOU1iZ1haWUwxSnZ6WG9uUlpNbGp3MzZwVUFqMTNHRndxQmF5aGRhVEVaQ3Q2SFJOLXo0VEVyag?oc=5\" target=\"_blank\">“本源悟空”全球首次运行十亿AI大模型微调任务</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新华网</font>",
+   "fetched_at": "2026-11-28T12:36:33+00:00"
+  }
+ ]
+}

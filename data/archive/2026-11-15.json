@@ -5384,6 +5384,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOMTJRS2MwQWM1RTBzdUFpMjlHQUpEZk9SeXRDUXdQV3JoZEQ2WjNCaDdQQjdxUUtfWlp0ZTZJSnhKZWNKVUVMbUZjR0xCUFMxcEtLaml3VVNDNGJWSHBDQW1nbmp6UnNzNTM2M1VHWmVxcDRuWGwtM0o5MkhfTU5LYy1TbGNEelZtMUFxYk80S2IxQQ?oc=5\" target=\"_blank\">特朗普政府拟将英伟达、OpenAI和Anthropic列为AI“国家冠军”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cryptopolitan</font>",
    "fetched_at": "2026-11-26T13:24:28+00:00"
+  },
+  {
+   "id": "web-1028-aa61b3c986",
+   "source_id": "news",
+   "source_name": "CSDN",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI智能体怎么选？四大硬标准帮你避开选型坑 - CSDN",
+   "summary": "AI智能体怎么选？四大硬标准帮你避开选型坑 &nbsp;&nbsp; CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZUU4yZmVWMUU1M3VIRkY4VUswUENjUnc1OGU1S00wSXVvZlRjSTZMWlg1WjdPcWw5MlphUkl0cUlIS0EyaElHUmFXOHdqLXpMaTlPR1RMdkxZOUxxMTBR?oc=5",
+   "published_at": "2026-11-15T22:28:35+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZUU4yZmVWMUU1M3VIRkY4VUswUENjUnc1OGU1S00wSXVvZlRjSTZMWlg1WjdPcWw5MlphUkl0cUlIS0EyaElHUmFXOHdqLXpMaTlPR1RMdkxZOUxxMTBR?oc=5\" target=\"_blank\">AI智能体怎么选？四大硬标准帮你避开选型坑</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
+   "fetched_at": "2026-11-28T12:36:33+00:00"
   }
  ]
 }
