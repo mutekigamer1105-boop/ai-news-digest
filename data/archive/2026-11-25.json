@@ -12605,6 +12605,71 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPUHJ1aC1JaEd3Z1BUNzFQdkhDT3RfVmxvNmpIeFhfYnNQcW5iZWN0ZzNYc0p2Qm5HUkJkaXV4TDQxeWJIVDVLV1VvVzlWeVdOUDV5VXcyNng3M1hjNlZvZFh0U2llTHhQWmcxY2JqX3hpdzJOUGhIQ25aOHBNX3JXVQ?oc=5\" target=\"_blank\">今年黑色星期五，AI 智能体走向结账台</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IBM</font>",
    "fetched_at": "2026-11-28T12:36:33+00:00"
+  },
+  {
+   "id": "web-608-cef1082666",
+   "source_id": "news",
+   "source_name": "Startup Fortune",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "EU's €50 Billion AI and Quantum Fund Is Still a Target With No Fixed Budget - Startup Fortune",
+   "summary": "EU's €50 Billion AI and Quantum Fund Is Still a Target With No Fixed Budget &nbsp;&nbsp; Startup Fortune",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPczFFV0pyOHBEUVpmdzgyNWZzdlpmeFJQNnZ6OUQwaUNta0MtSmdKZWVfTGllcHAwVWp1dlE4Rk40VnA5QjlWVVVLaHNsNkJ4SGd4SVJDSFlfSnpBdVhEcjRDOGhFMUdaMTNLTENiQVFOeEw2WHZoVzVURWJGaGtOamNMZWM0UHRlcTh0TnBqNmt4dmlUMGJFbmJ1UG9BTkdOdGxF?oc=5",
+   "published_at": "2026-11-25T17:08:06+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "融资"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPczFFV0pyOHBEUVpmdzgyNWZzdlpmeFJQNnZ6OUQwaUNta0MtSmdKZWVfTGllcHAwVWp1dlE4Rk40VnA5QjlWVVVLaHNsNkJ4SGd4SVJDSFlfSnpBdVhEcjRDOGhFMUdaMTNLTENiQVFOeEw2WHZoVzVURWJGaGtOamNMZWM0UHRlcTh0TnBqNmt4dmlUMGJFbmJ1UG9BTkdOdGxF?oc=5\" target=\"_blank\">EU's €50 Billion AI and Quantum Fund Is Still a Target With No Fixed Budget</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Startup Fortune</font>",
+   "fetched_at": "2026-11-29T12:49:41+00:00"
+  },
+  {
+   "id": "web-498-56f14548d8",
+   "source_id": "news",
+   "source_name": "CNN",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Tech stocks are volatile as AI fears overshadow Huang’s Nvidia return - CNN",
+   "summary": "Tech stocks are volatile as AI fears overshadow Huang’s Nvidia return &nbsp;&nbsp; CNN",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ1FuS01WaVlhenhqc2I2M2hUckJlTm9fUjZ3N2ZjSmtTM3pCSkktYzlUM094TkV2NFROMjBseXlla2R3US1xRjh1QktLalI3dmVHZ2dpWGY4UEVXa2lKemFvX2doTXZ3d0FOTkV3NW5aYlZBWk9HZzhUa19aZW1GbWVmWFlvQQ?oc=5",
+   "published_at": "2026-11-25T14:02:14+00:00",
+   "author_handle": null,
+   "builder_id": "jensen-huang",
+   "builder_name": "Jensen Huang",
+   "tags": [
+    "AI",
+    "算力"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ1FuS01WaVlhenhqc2I2M2hUckJlTm9fUjZ3N2ZjSmtTM3pCSkktYzlUM094TkV2NFROMjBseXlla2R3US1xRjh1QktLalI3dmVHZ2dpWGY4UEVXa2lKemFvX2doTXZ3d0FOTkV3NW5aYlZBWk9HZzhUa19aZW1GbWVmWFlvQQ?oc=5\" target=\"_blank\">Tech stocks are volatile as AI fears overshadow Huang’s Nvidia return</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNN</font>",
+   "fetched_at": "2026-11-29T12:49:41+00:00"
+  },
+  {
+   "id": "web-442-b799562bca",
+   "source_id": "news",
+   "source_name": "Yahoo Finance",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Anthropic launches Claude Ship beta to support developer workflows - Yahoo Finance",
+   "summary": "Anthropic launches Claude Ship beta to support developer workflows &nbsp;&nbsp; Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRXZsY0padVBsMEtYTElMVkJaSUVlVk9OWEZRWnhDdENzeW9OdjB3TWNWeElFbmtyTHgtc28yblpmRlY0YjE4M1NiQzFQc0xIN1NHT1JlaEdGM19UM3VUNjk5cjlWdmw0aks4b2tma3RmcGtlcVpldzJIRE5zRHdUWDR0cnM0dVp2?oc=5",
+   "published_at": "2026-11-25T10:28:50+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRXZsY0padVBsMEtYTElMVkJaSUVlVk9OWEZRWnhDdENzeW9OdjB3TWNWeElFbmtyTHgtc28yblpmRlY0YjE4M1NiQzFQc0xIN1NHT1JlaEdGM19UM3VUNjk5cjlWdmw0aks4b2tma3RmcGtlcVpldzJIRE5zRHdUWDR0cnM0dVp2?oc=5\" target=\"_blank\">Anthropic launches Claude Ship beta to support developer workflows</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+   "fetched_at": "2026-11-29T12:49:41+00:00"
   }
  ]
 }

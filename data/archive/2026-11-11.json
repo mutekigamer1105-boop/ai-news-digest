@@ -11709,6 +11709,29 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTFBMUnZSR2lxUTA5Qnh3NDNqNEJoa2V3b2ZjeGItdDV0NDFBUkE4MnphZmFpWE81dVRaYVEyeXBTbzRwWG8xZFJrWg?oc=5\" target=\"_blank\">19:26:53【国产AI大模型密集迭代，科创创业人工智能ETF易方达（159140）标的指数涨超4%、实现三连涨】</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">财联社</font>",
    "fetched_at": "2026-11-24T14:26:52+00:00"
+  },
+  {
+   "id": "web-1062-33d2f15162",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "zh",
+   "source_credibility": 1.0,
+   "title": "Choco 利用 AI 智能体实现食品分销自动化 - OpenAI",
+   "summary": "Choco 利用 AI 智能体实现食品分销自动化 &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZbDdMTHdXQm5mV3gwTF82T1NPLVBZLWxBX0lfT29VdU5pTmtOdjR0aUNjVEtRd2Nvb0dBeFhaNEl1RFRjZEpPYjFuWlBaYnpoTFVuXw?oc=5",
+   "published_at": "2026-11-11T00:57:09+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZbDdMTHdXQm5mV3gwTF82T1NPLVBZLWxBX0lfT29VdU5pTmtOdjR0aUNjVEtRd2Nvb0dBeFhaNEl1RFRjZEpPYjFuWlBaYnpoTFVuXw?oc=5\" target=\"_blank\">Choco 利用 AI 智能体实现食品分销自动化</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2026-11-29T12:49:41+00:00"
   }
  ]
 }

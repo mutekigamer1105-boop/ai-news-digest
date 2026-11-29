@@ -13713,6 +13713,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOYkdOcloxbGFXcVFROERUNGlURlpKMmctM2U1eDNQUkRiZ0hld1I0dnFkdUFQMVBNYmFUZjJXSW5XX0hhaVBqb3Q4R200RVZDUzZpNjBYa0JKc3BWeEF6NnFQal9CcDFXa2oteWt3Q0c5NVg5OVNoMDl3ME5yT29pUnNxRlJQd0FtNUhLVlVZUQ?oc=5\" target=\"_blank\">从“手搓”AI到“AI造AI” 大模型自进化驶入快车道</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">21财经</font>",
    "fetched_at": "2026-11-24T14:26:52+00:00"
+  },
+  {
+   "id": "web-928-3ee8e2f3c5",
+   "source_id": "news",
+   "source_name": "京报网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "从“手搓”AI到“AI造AI”，大模型自进化驶入快车道 - 京报网",
+   "summary": "从“手搓”AI到“AI造AI”，大模型自进化驶入快车道 &nbsp;&nbsp; 京报网",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42YlV4M0wtdW1rS0pzUGk0YWRUeFRCcWNQNDYtWXlRcEpUMVNnMmUyS0c0V3BNdTRTcEtKWHAwM2hVZjBKWDFLdU1lempsX083dHp1WWk3Qm5ydUlsb1dKVm5YVWU3TjNOOC00OWE3UnVxUQ?oc=5",
+   "published_at": "2026-11-05T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE42YlV4M0wtdW1rS0pzUGk0YWRUeFRCcWNQNDYtWXlRcEpUMVNnMmUyS0c0V3BNdTRTcEtKWHAwM2hVZjBKWDFLdU1lempsX083dHp1WWk3Qm5ydUlsb1dKVm5YVWU3TjNOOC00OWE3UnVxUQ?oc=5\" target=\"_blank\">从“手搓”AI到“AI造AI”，大模型自进化驶入快车道</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">京报网</font>",
+   "fetched_at": "2026-11-29T12:49:41+00:00"
   }
  ]
 }

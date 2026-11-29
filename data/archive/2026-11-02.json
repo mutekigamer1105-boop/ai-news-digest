@@ -12320,6 +12320,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNSmpWZklPU05jT0RrRVNDVV9nemtLNl9xcnZfZG0tSVNTMUNxOElrdHlrOVRCT211blppQ213N1p6ZV9HTXVadE9rcXhYQm1tOWhKYlhaU0NRbDNlXzRRclVTVHplQUVBOVFWeS1ONGJsV3JyQlJvd2V1WGFnX0dSbVVWay0xSFhWY1h6V0ROYmhjTzllRHV0XzR1dTVZcERYR2Fyajd3RzI5b0x1bHg2U1dXYUFnNm9ZNVZ1TjBHZXJQOGctMXYtY3VPUQ?oc=5\" target=\"_blank\">IBM 被评为 2026 年 Gartner Magic Quadrant AI 智能体管理平台领导者</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IBM</font>",
    "fetched_at": "2026-11-23T13:54:20+00:00"
+  },
+  {
+   "id": "web-666-76c2693b11",
+   "source_id": "techcrunch",
+   "source_name": "TechCrunch",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.95,
+   "title": "Trajectory raises $45M to make AI model training accessible to nontechnical experts - TechCrunch",
+   "summary": "Trajectory raises $45M to make AI model training accessible to nontechnical experts &nbsp;&nbsp; TechCrunch",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXBXcWVNSnF4bHF6YndHbU1BVnlvVDZzVTNLZFZyTHZGSVZkRGNKVWxHaUc2UjUzODlmNVV6cHpwSUl6bGJKOFowd0dDZmZMUjdRWFBWb2hGcnZIR0tycGFkSTZrT0M0ZnNJN2RyVmc5ckNfc2c5eldTd3hFbGs2ZmFjOUpxSnBYaDVHSnlueHkzc2NNRW1ZdkFLMlloQ2ZTaGgxSWY4NU9NV1RPenl3UWhZem9QREZG?oc=5",
+   "published_at": "2026-11-02T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXBXcWVNSnF4bHF6YndHbU1BVnlvVDZzVTNLZFZyTHZGSVZkRGNKVWxHaUc2UjUzODlmNVV6cHpwSUl6bGJKOFowd0dDZmZMUjdRWFBWb2hGcnZIR0tycGFkSTZrT0M0ZnNJN2RyVmc5ckNfc2c5eldTd3hFbGs2ZmFjOUpxSnBYaDVHSnlueHkzc2NNRW1ZdkFLMlloQ2ZTaGgxSWY4NU9NV1RPenl3UWhZem9QREZG?oc=5\" target=\"_blank\">Trajectory raises $45M to make AI model training accessible to nontechnical experts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
+   "fetched_at": "2026-11-29T12:49:41+00:00"
   }
  ]
 }

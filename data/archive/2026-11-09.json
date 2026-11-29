@@ -13153,6 +13153,50 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE55eDRhaGRZeTFYT21mNFZ6blFKNGJLY1RlTmg0bWJHenluZFJoS1ktYmktZ0JYS1BzREZaTWNJWHNxVFJjZ0JPdXlzYVc0djd5bTNPQkRNLUlBY1Vva213dg?oc=5\" target=\"_blank\">快手：持续利用AI大模型等风控技术强化巡查处置力度，对相关违规账号采取禁言、封禁等处罚措施</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ThePaper.cn</font>",
    "fetched_at": "2026-11-27T13:21:12+00:00"
+  },
+  {
+   "id": "web-335-74c5e377ac",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "en",
+   "source_credibility": 1.0,
+   "title": "Control Room: A central system to track and stop model workloads across our research infrastructure - OpenAI",
+   "summary": "Control Room: A central system to track and stop model workloads across our research infrastructure &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjWGxxM05yXzBlNnVXRmxCRkluR252OUdacHlwLVdhTUdPOHFRNFl3eDFKNnlaUWEtSHJCU012R0lnR3lWUTFxd0hGR2FXQms?oc=5",
+   "published_at": "2026-11-09T21:56:02+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjWGxxM05yXzBlNnVXRmxCRkluR252OUdacHlwLVdhTUdPOHFRNFl3eDFKNnlaUWEtSHJCU012R0lnR3lWUTFxd0hGR2FXQms?oc=5\" target=\"_blank\">Control Room: A central system to track and stop model workloads across our research infrastructure</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2026-11-29T12:49:41+00:00"
+  },
+  {
+   "id": "web-913-9cddbd7bd2",
+   "source_id": "news",
+   "source_name": "东方财富",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "210万亿Token！全球AI大模型周调用量榜单出炉 中国产品拿下前五中四席 - 东方财富",
+   "summary": "210万亿Token！全球AI大模型周调用量榜单出炉 中国产品拿下前五中四席 &nbsp;&nbsp; 东方财富",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53SUpjWTBJdkxKQjFEN3hmYzBOSWhPLUwxbEJpdTdaTUphd21WU0tid0w5SXd1VTFSS2F2OHUxWWNPRjA5MUJuV2xTeUM0WFZOR2h4RUJXcUZyRHZEZ09CNg?oc=5",
+   "published_at": "2026-11-09T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE53SUpjWTBJdkxKQjFEN3hmYzBOSWhPLUwxbEJpdTdaTUphd21WU0tid0w5SXd1VTFSS2F2OHUxWWNPRjA5MUJuV2xTeUM0WFZOR2h4RUJXcUZyRHZEZ09CNg?oc=5\" target=\"_blank\">210万亿Token！全球AI大模型周调用量榜单出炉 中国产品拿下前五中四席</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+   "fetched_at": "2026-11-29T12:49:41+00:00"
   }
  ]
 }

@@ -13909,6 +13909,93 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOV2pMSGlhWW1NajVKdWFiZkQ4Sjd0QnYwR2FzMUZzRDBvb01lS2g2RkZCTVpCaGc3dGRRZUVKb1h1U2lsamJFSUNqUi1YQ2NRel9aRlJidFpKRTlvdHJUTWcyUmlOdkpodHNWNENSNHlhaVpRWVNXT1ZIUkV2WkQ3dWZnTHNPdU9ldEx5RTA2OVVicHZrLXJpLWcyeV9hQW4zOS1NS1ZXRVlERlFYY2NzeQ?oc=5\" target=\"_blank\">人工智能新篇章：多路并进，无需取舍 | 摩根大通私人银行亚洲</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">J.P. Morgan Private Bank</font>",
    "fetched_at": "2026-11-27T13:21:12+00:00"
+  },
+  {
+   "id": "web-399-0946eb0301",
+   "source_id": "news",
+   "source_name": "Britannica",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Anthropic | History, Controversies, & Claude AI - Britannica",
+   "summary": "Anthropic | History, Controversies, & Claude AI &nbsp;&nbsp; Britannica",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41Q1h2QkF0SGRpMFZSMVN5al9RNkhQLTR4MDc0cHJNbndmdndTbHE5cGswRFk4SS1JbVhmXzdWNm5KRDlJa3FiUkt6T01MZUNiTjhON2R6cFJtQQ?oc=5",
+   "published_at": "2026-11-24T21:16:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE41Q1h2QkF0SGRpMFZSMVN5al9RNkhQLTR4MDc0cHJNbndmdndTbHE5cGswRFk4SS1JbVhmXzdWNm5KRDlJa3FiUkt6T01MZUNiTjhON2R6cFJtQQ?oc=5\" target=\"_blank\">Anthropic | History, Controversies, & Claude AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Britannica</font>",
+   "fetched_at": "2026-11-29T12:49:41+00:00"
+  },
+  {
+   "id": "web-582-85faff46b5",
+   "source_id": "news",
+   "source_name": "Yahoo Finance",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "3 Stocks Linked To Rising Trading Volume After The Nvidia AI Shock - Yahoo Finance",
+   "summary": "3 Stocks Linked To Rising Trading Volume After The Nvidia AI Shock &nbsp;&nbsp; Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdzBkbElmUUpqZHV0Q1MwaHJqZm5kNi0wc1NVVWFEVHFPMVhJWDBpNm9VSzhHVFFRdmJuZ3UzaWVYSG53am5kRFFma1Y1Z2N1ZWp0UW01ZW1xTzh4X3FlbzlxMlM1anptenlReW1vWUk5ajlORHY4RHp0U1dteVU1a3V0QnBvczBBeVlKdXkzQklEcGNubXNfNzN6OA?oc=5",
+   "published_at": "2026-11-24T16:10:17+00:00",
+   "author_handle": null,
+   "builder_id": "jensen-huang",
+   "builder_name": "Jensen Huang",
+   "tags": [
+    "AI",
+    "算力"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPdzBkbElmUUpqZHV0Q1MwaHJqZm5kNi0wc1NVVWFEVHFPMVhJWDBpNm9VSzhHVFFRdmJuZ3UzaWVYSG53am5kRFFma1Y1Z2N1ZWp0UW01ZW1xTzh4X3FlbzlxMlM1anptenlReW1vWUk5ajlORHY4RHp0U1dteVU1a3V0QnBvczBBeVlKdXkzQklEcGNubXNfNzN6OA?oc=5\" target=\"_blank\">3 Stocks Linked To Rising Trading Volume After The Nvidia AI Shock</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+   "fetched_at": "2026-11-29T12:49:41+00:00"
+  },
+  {
+   "id": "web-618-dd2ae72f31",
+   "source_id": "news",
+   "source_name": "Ynetnews",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Israeli AI startup Zipher raises $53 million to automate enterprise data infrastructure - Ynetnews",
+   "summary": "Israeli AI startup Zipher raises $53 million to automate enterprise data infrastructure &nbsp;&nbsp; Ynetnews",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9WSG4td0R6WlB1YnA0MHFhU2hkY21HajVCazVySzFMci1EMWliSnNQdGdCSWJsWGVqYkRGZ1hWem5TMnplSENqUk1xRUNBR1d3eUwwcy0za3F3Y21nNmkza1h3?oc=5",
+   "published_at": "2026-11-24T14:28:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "融资"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9WSG4td0R6WlB1YnA0MHFhU2hkY21HajVCazVySzFMci1EMWliSnNQdGdCSWJsWGVqYkRGZ1hWem5TMnplSENqUk1xRUNBR1d3eUwwcy0za3F3Y21nNmkza1h3?oc=5\" target=\"_blank\">Israeli AI startup Zipher raises $53 million to automate enterprise data infrastructure</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ynetnews</font>",
+   "fetched_at": "2026-11-29T12:49:41+00:00"
+  },
+  {
+   "id": "web-589-3af353a8ac",
+   "source_id": "news",
+   "source_name": "Bloomberg.com",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Kaszek Raises $650 Million Fund for Latin America’s AI Startups - Bloomberg.com",
+   "summary": "Kaszek Raises $650 Million Fund for Latin America’s AI Startups &nbsp;&nbsp; Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd3NNYlMxYzRneHlCRDZmYUh4bjVmOVgxT0dTNnVlbGVCaEZOLXBQbDdfQmZRN1Qtams2YnRNOEVoNGhrdnNROURDUzFnM1Jxd19sLWw2VTg2Xzl6dVp0RzZNdk45YVdoUkdSVzBZa1hGajZqbHRVbDRDLXM4NldDT1pfZkpqR3REQ0V4QUg3UkxGV2p0SzkxMUY5eXluSVBnZWxmZFdSQTZZOUxCMFpmN2Z5QQ?oc=5",
+   "published_at": "2026-11-24T14:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "融资"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOd3NNYlMxYzRneHlCRDZmYUh4bjVmOVgxT0dTNnVlbGVCaEZOLXBQbDdfQmZRN1Qtams2YnRNOEVoNGhrdnNROURDUzFnM1Jxd19sLWw2VTg2Xzl6dVp0RzZNdk45YVdoUkdSVzBZa1hGajZqbHRVbDRDLXM4NldDT1pfZkpqR3REQ0V4QUg3UkxGV2p0SzkxMUY5eXluSVBnZWxmZFdSQTZZOUxCMFpmN2Z5QQ?oc=5\" target=\"_blank\">Kaszek Raises $650 Million Fund for Latin America’s AI Startups</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
+   "fetched_at": "2026-11-29T12:49:41+00:00"
   }
  ]
 }
