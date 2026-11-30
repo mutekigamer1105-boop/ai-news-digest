@@ -175,6 +175,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQempzVHpGakNndDQtVHVKbUhnbWJZTFVyaTJYRXc4dEFrbVVVVG91aWVPWmlabXJyNWpiQjZWdFdzbkl0a0JrR25SYjIzM2dlNDhZU3NQN3djZ0txSGp4NVBTTmZfNjVzdHNralJwc2VMRTlxd0FFcmNJU1YxTHY2d0Z1TnpGeDQ?oc=5\" target=\"_blank\">Chinese AI models are gaining ground with U.S. companies as OpenAI, Anthropic costs surge</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
    "fetched_at": "2026-11-12T12:00:17+00:00"
+  },
+  {
+   "id": "web-245-75383d5c7b",
+   "source_id": "news",
+   "source_name": "Communications of the ACM",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Can We Understand How Large Language Models Reason? - Communications of the ACM",
+   "summary": "Can We Understand How Large Language Models Reason? &nbsp;&nbsp; Communications of the ACM",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSUM3bHZ2T3J1Y0hOUDBwM0x1QnRTT2VGWk40R3pkajRzd3Y3dmtnNG01NjhmMXNoQXJVRWxkbEtPajNxY215Ql9CUTVMMVY2R21tLThyQ08zNDI1Rzh0eWVqR2Z5QUF0OUN0TnlPbFFKVW5FTkpVMExZMkJNZEZrT3lJVHNUZDQ?oc=5",
+   "published_at": "2026-07-07T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQSUM3bHZ2T3J1Y0hOUDBwM0x1QnRTT2VGWk40R3pkajRzd3Y3dmtnNG01NjhmMXNoQXJVRWxkbEtPajNxY215Ql9CUTVMMVY2R21tLThyQ08zNDI1Rzh0eWVqR2Z5QUF0OUN0TnlPbFFKVW5FTkpVMExZMkJNZEZrT3lJVHNUZDQ?oc=5\" target=\"_blank\">Can We Understand How Large Language Models Reason?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Communications of the ACM</font>",
+   "fetched_at": "2026-11-30T14:45:19+00:00"
   }
  ]
 }

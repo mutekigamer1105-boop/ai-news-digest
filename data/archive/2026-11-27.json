@@ -12182,6 +12182,71 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTdjloOEpVWE1pa0VMWFhIM2ZxUjhoNzNQdVZaZk9kcGxaZ1VvVUhrVTVYczQxdndzdGZua1hhWVFENmVzaFlMemNrbzNKeUFfenZpOGRlWFdvV1BFRl9Z?oc=5\" target=\"_blank\">Java+Python构建企业级AI智能体的工程实践</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
    "fetched_at": "2026-11-29T12:49:41+00:00"
+  },
+  {
+   "id": "web-352-87d3bf4872",
+   "source_id": "news",
+   "source_name": "CNN",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "OpenAI countersues Apple in ongoing trade secrets fight - CNN",
+   "summary": "OpenAI countersues Apple in ongoing trade secrets fight &nbsp;&nbsp; CNN",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfdE02Z0NlMGNqS3VHVVF1N0JrUHhmRy0yay1wNDhhamdXdF95UkVndjh0akw4cF9uUU15TmVNd3NVdGU3UlpXNnFfUm83dkhPbWM4eEpEcTJOS3p1U2swandyMGtDMWRWc0FXWHZVQjc1dw?oc=5",
+   "published_at": "2026-11-27T19:58:31+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBfdE02Z0NlMGNqS3VHVVF1N0JrUHhmRy0yay1wNDhhamdXdF95UkVndjh0akw4cF9uUU15TmVNd3NVdGU3UlpXNnFfUm83dkhPbWM4eEpEcTJOS3p1U2swandyMGtDMWRWc0FXWHZVQjc1dw?oc=5\" target=\"_blank\">OpenAI countersues Apple in ongoing trade secrets fight</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNN</font>",
+   "fetched_at": "2026-11-30T14:45:19+00:00"
+  },
+  {
+   "id": "web-494-780629f4c4",
+   "source_id": "news",
+   "source_name": "shattered.io",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Claude vs Gemini vs ChatGPT for Coding: $3 vs $8 Input - shattered.io",
+   "summary": "Claude vs Gemini vs ChatGPT for Coding: $3 vs $8 Input &nbsp;&nbsp; shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdjZVb2RoUGFreDRlYTNZTG16bWVuZ09SNlhtU1NsVWdwSURURW1WRlhzTFhqLWJjOWN3eWRST0JMRFhDQzAtN3FQX0NIMWJ0QlBwR004TElRdDVHWGlxSjN1cVYxNS1SM2dDUGJIdk5zS0FBWl9OVlFMLW1KM2w2QjVsOWRhZW1Ycy1JZkdjRlJGU3dJNURVVk9xVk0?oc=5",
+   "published_at": "2026-11-27T17:36:07+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPdjZVb2RoUGFreDRlYTNZTG16bWVuZ09SNlhtU1NsVWdwSURURW1WRlhzTFhqLWJjOWN3eWRST0JMRFhDQzAtN3FQX0NIMWJ0QlBwR004TElRdDVHWGlxSjN1cVYxNS1SM2dDUGJIdk5zS0FBWl9OVlFMLW1KM2w2QjVsOWRhZW1Ycy1JZkdjRlJGU3dJNURVVk9xVk0?oc=5\" target=\"_blank\">Claude vs Gemini vs ChatGPT for Coding: $3 vs $8 Input</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">shattered.io</font>",
+   "fetched_at": "2026-11-30T14:45:19+00:00"
+  },
+  {
+   "id": "web-578-fccf861b13",
+   "source_id": "news",
+   "source_name": "Yahoo Finance",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "NVIDIA's AI Cloud Revenues Nearly Triple: Can NVDA Keep the Pace Ahead? - Yahoo Finance",
+   "summary": "NVIDIA's AI Cloud Revenues Nearly Triple: Can NVDA Keep the Pace Ahead? &nbsp;&nbsp; Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ01mbUJWQVhaX0FqR29rYUc3a2ZYNGM2bUsyQWJjd3NiLW83Q3ZEUDhyYjA1MzNTdWNXSDR5Z0I1ZG5ibkl4RlJTZ283dElHTWd3eXBoVWdHYWkzMUQxSG8yeDZWY2hWbTU3WkV2eDRuS05hS2Z1YS04NzcwckhiN0JueUlrRjhXbFZ0SlhXQnM0cjE1MEIwVS1YZzA?oc=5",
+   "published_at": "2026-11-27T10:53:00+00:00",
+   "author_handle": null,
+   "builder_id": "jensen-huang",
+   "builder_name": "Jensen Huang",
+   "tags": [
+    "AI",
+    "算力"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ01mbUJWQVhaX0FqR29rYUc3a2ZYNGM2bUsyQWJjd3NiLW83Q3ZEUDhyYjA1MzNTdWNXSDR5Z0I1ZG5ibkl4RlJTZ283dElHTWd3eXBoVWdHYWkzMUQxSG8yeDZWY2hWbTU3WkV2eDRuS05hS2Z1YS04NzcwckhiN0JueUlrRjhXbFZ0SlhXQnM0cjE1MEIwVS1YZzA?oc=5\" target=\"_blank\">NVIDIA's AI Cloud Revenues Nearly Triple: Can NVDA Keep the Pace Ahead?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+   "fetched_at": "2026-11-30T14:45:19+00:00"
   }
  ]
 }

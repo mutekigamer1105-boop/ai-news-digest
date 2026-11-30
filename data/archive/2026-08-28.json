@@ -390,6 +390,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOUmJEZExrMFZNa00xalJFUlJqWEJRMFMtbnd4b1RBS1ZvT1pBb2w2Q2xwZTU2Z1VNNW1uNFBBV0xaaGRoUXE2MkdGSmVDVTdwTGJncXRsLUJaWWdPeURsUnpTS3FBSGVfal9UOXdsSEprRzQ0M3FNbVByQkhTektNQTRzVm9nOUowTjlTYzJ4bUJpVDhrZFI4MlhUdGlkNy1LTVE?oc=5\" target=\"_blank\">EduFairBench: reproducible evaluation of large language models for educational assessment</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Frontiers</font>",
    "fetched_at": "2026-10-25T08:51:01+00:00"
+  },
+  {
+   "id": "web-273-594b53ccb0",
+   "source_id": "news",
+   "source_name": "Cureus",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Embracing Large Language Models for Medical Applications, Part II: Building a Framework for Clinical Stewardship - Cureus",
+   "summary": "Embracing Large Language Models for Medical Applications, Part II: Building a Framework for Clinical Stewardship &nbsp;&nbsp; Cureus",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZGZ2T2NsQllpMFp1Z0lfRDJGcnhiRHdiZHRCLWJsSEZuWGFpSU8wdGJpblBnTENFM25aNjFQc1pMeElhOHY4N1UxLURkM0xlSWZSTmRUa2dGcUs4cU45b2V3TnNFSHpxbHlxV1dJSmhUMUc3cFZhSDhVU0ZQZkVKWkwyZVVPeV8yV2kxM2hwdEswUG9fdjJ5RnFDRm9XREV3UGlvR2FYQldqVE1MT0FveV92eHA1YmdZSnVES25VMi1CMkt0N08tLTlWWk9NWXNHYUVvQnpFRXA1TjROYkdfQXNfMA?oc=5",
+   "published_at": "2026-08-28T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZGZ2T2NsQllpMFp1Z0lfRDJGcnhiRHdiZHRCLWJsSEZuWGFpSU8wdGJpblBnTENFM25aNjFQc1pMeElhOHY4N1UxLURkM0xlSWZSTmRUa2dGcUs4cU45b2V3TnNFSHpxbHlxV1dJSmhUMUc3cFZhSDhVU0ZQZkVKWkwyZVVPeV8yV2kxM2hwdEswUG9fdjJ5RnFDRm9XREV3UGlvR2FYQldqVE1MT0FveV92eHA1YmdZSnVES25VMi1CMkt0N08tLTlWWk9NWXNHYUVvQnpFRXA1TjROYkdfQXNfMA?oc=5\" target=\"_blank\">Embracing Large Language Models for Medical Applications, Part II: Building a Framework for Clinical Stewardship</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cureus</font>",
+   "fetched_at": "2026-11-30T14:45:19+00:00"
   }
  ]
 }

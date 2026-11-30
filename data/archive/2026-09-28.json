@@ -11898,6 +11898,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFA5cm5nT3BoSU9lR283QzQzbGlfQ1FSUGhobEFLc2E4YkxaMEZLb1N6LWlWeG5VYUE5azlyWFZuM1lGdUVaNnRKNjBJUlNYdGIwUGNCMmg5U29IRkZoSjRiUVdVSUo3MThsUUhXM2llaGd5UkMyYlhqNHBydw?oc=5\" target=\"_blank\">Towards safety cases for frontier AI training</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
    "fetched_at": "2026-10-19T09:28:16+00:00"
+  },
+  {
+   "id": "web-290-7020513120",
+   "source_id": "news",
+   "source_name": "Frontiers",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Leveraging large language models to generate multiple-choice questions for epilepsy education - Frontiers",
+   "summary": "Leveraging large language models to generate multiple-choice questions for epilepsy education &nbsp;&nbsp; Frontiers",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQmtCV3RFSWxscThiano3cnNsZkx2M0l5UU03d3pLX1FodGloaHZOWTZqSXUzclE0bjI5bG5DalItdUxSdHpuYlhxcDUtM09lU1lyNmI0dWxERVZhOE5CcDNzVjVJQmJ2ZlhWcS1IbzZVTFloQzNVVjJTUk9INWJnajdtWUZEdTBFUElHR3VR?oc=5",
+   "published_at": "2026-09-28T13:52:21+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOQmtCV3RFSWxscThiano3cnNsZkx2M0l5UU03d3pLX1FodGloaHZOWTZqSXUzclE0bjI5bG5DalItdUxSdHpuYlhxcDUtM09lU1lyNmI0dWxERVZhOE5CcDNzVjVJQmJ2ZlhWcS1IbzZVTFloQzNVVjJTUk9INWJnajdtWUZEdTBFUElHR3VR?oc=5\" target=\"_blank\">Leveraging large language models to generate multiple-choice questions for epilepsy education</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Frontiers</font>",
+   "fetched_at": "2026-11-30T14:45:19+00:00"
   }
  ]
 }

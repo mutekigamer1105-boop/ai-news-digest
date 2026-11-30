@@ -9079,6 +9079,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNR2FNdU1RN2pQSV83Yzdwbmt2OGt4azBOTHlBclJ4ZkRsaWhFaE9WOHpwMEo2SXI2YThZM0dKdUtKcEtkYmp2dTFiY1cxYTAtbVFfZ1ZTdjA1Sml3UXBDZU5fbVNqdWp6eDRJVGtWOWVnempoSGVrT0JpbG9UeWRmNlU1MGZJZ0IzZUFMcllLZ1pESGdVSVhTcUpqTW41dGdGdDBR?oc=5\" target=\"_blank\">Robotics AI developer FieldAI reportedly raising $700M in funding</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SiliconANGLE</font>",
    "fetched_at": "2026-11-25T13:45:24+00:00"
+  },
+  {
+   "id": "web-296-ddc16db4ec",
+   "source_id": "news",
+   "source_name": "Frontiers",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Toward trustworthy diagnostic AI: debiasing and grounding large language models for seizure semiology interpretation - Frontiers",
+   "summary": "Toward trustworthy diagnostic AI: debiasing and grounding large language models for seizure semiology interpretation &nbsp;&nbsp; Frontiers",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSm81UVFiOVRWM1dubldBWnV4U3F5b2o1d1J6RFluUlNUeVpGRTVtT1hkTlZKVlc1VmsySUdDU3JTRWJpS05oOG9udFByT2ZQTGoxejEtdE01ZXpYZnR2aUFjUjJZX1RwQk1iVnNKb0c5OXRoWTBDNUtuQnZtWUxSYjBVRURBaXM0T2NjYktGRUU?oc=5",
+   "published_at": "2026-10-02T17:03:29+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOSm81UVFiOVRWM1dubldBWnV4U3F5b2o1d1J6RFluUlNUeVpGRTVtT1hkTlZKVlc1VmsySUdDU3JTRWJpS05oOG9udFByT2ZQTGoxejEtdE01ZXpYZnR2aUFjUjJZX1RwQk1iVnNKb0c5OXRoWTBDNUtuQnZtWUxSYjBVRURBaXM0T2NjYktGRUU?oc=5\" target=\"_blank\">Toward trustworthy diagnostic AI: debiasing and grounding large language models for seizure semiology interpretation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Frontiers</font>",
+   "fetched_at": "2026-11-30T14:45:19+00:00"
   }
  ]
 }
