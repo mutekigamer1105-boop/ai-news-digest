@@ -21,6 +21,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOSV8xN3E3NzN4OTVxdUY2VmhHU2hvYTl2SU5mM0hFS1IyZUkxaC1wU2xzN2drNnpIM1dROG5OYVEtWnIzRS0wQU5RTktyZm5iaHhLZWhRdVVzMDBVSFlyYWNhSnlkRlVSVlRBaVNYdWlyN0lzWk9iWlVyUHFkWWkwcWJmVEZtVHpkR0E?oc=5\" target=\"_blank\">Large Language Models in Software Security Analysis</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Communications of the ACM</font>",
    "fetched_at": "2026-09-03T18:46:51+00:00"
+  },
+  {
+   "id": "web-276-1c2af09c17",
+   "source_id": "news",
+   "source_name": "PubsOnLine",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Teaching Applied Optimization with Large Language Models - PubsOnLine",
+   "summary": "Teaching Applied Optimization with Large Language Models &nbsp;&nbsp; PubsOnLine",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90Qmlha3lOQkM1M0F4X3BleFlKREprVDl5YVBmalBxbmpNRmJXUDRwN3VQNmlCemZXWjF4ZWZzeV9JWC1pSzJKblZWaFN2c1hXdVJaemxrdXRZdnZncGhrQ0VLcmN5b3Jm?oc=5",
+   "published_at": "2026-05-12T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE90Qmlha3lOQkM1M0F4X3BleFlKREprVDl5YVBmalBxbmpNRmJXUDRwN3VQNmlCemZXWjF4ZWZzeV9JWC1pSzJKblZWaFN2c1hXdVJaemxrdXRZdnZncGhrQ0VLcmN5b3Jm?oc=5\" target=\"_blank\">Teaching Applied Optimization with Large Language Models</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PubsOnLine</font>",
+   "fetched_at": "2026-12-01T22:06:41+00:00"
   }
  ]
 }

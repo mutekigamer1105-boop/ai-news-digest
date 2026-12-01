@@ -193,6 +193,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5RLUxzUVVkdlFIZF9CNk81NDQwUV9RWG1QOS1NRGhiaGc2ZEZFVjdrWFZibHZxdFNYR1RCQ3N1cGwyOUxhOHFhZnU3QmRDVzBNbEdFcnhKdE5teVZhQ1JCTG1pdjFJX01jaXlWaEhsZVY?oc=5\" target=\"_blank\">正听 | 听说中国开源大模型或遭限制，美国企业为何急了？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中国科技网</font>",
    "fetched_at": "2026-10-05T11:02:37+00:00"
+  },
+  {
+   "id": "web-272-b6b863becf",
+   "source_id": "news",
+   "source_name": "Nature",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "The self-positivity bias of large language models - Nature",
+   "summary": "The self-positivity bias of large language models &nbsp;&nbsp; Nature",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTa0d0ZVd2Uzh5alFkMlBJR045UXYwMGdkYWs3WEFjN3ktOGdxSURoeG5DaFRjbHZIUFQ2NHJmbWRnNVM1ODZPQ2pyMW8zc1dLUnNHM1J1NWZ5eTJWNTJn?oc=5",
+   "published_at": "2026-08-04T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTa0d0ZVd2Uzh5alFkMlBJR045UXYwMGdkYWs3WEFjN3ktOGdxSURoeG5DaFRjbHZIUFQ2NHJmbWRnNVM1ODZPQ2pyMW8zc1dLUnNHM1J1NWZ5eTJWNTJn?oc=5\" target=\"_blank\">The self-positivity bias of large language models</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nature</font>",
+   "fetched_at": "2026-12-01T22:06:41+00:00"
   }
  ]
 }

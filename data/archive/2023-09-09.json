@@ -1,0 +1,26 @@
+{
+ "items": [
+  {
+   "id": "web-1168-30e34698ce",
+   "source_id": "news",
+   "source_name": "腾讯云",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "智源开源最强语义向量模型BGE！中英文测评全面超过OpenAI、Meta - 腾讯云",
+   "summary": "智源开源最强语义向量模型BGE！中英文测评全面超过OpenAI、Meta &nbsp;&nbsp; 腾讯云",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KR2tueWVkQ3NTR2Rvblo2c2VKSC1hNGRxTG5JWjFxSWdNVnBCTDhqa3BKRW9MdXltWjZVYnNuZTMxU1BZMFVGM1c5WWRzNVhEYjEwQkx2UHg2ZWl3U2JSVw?oc=5",
+   "published_at": "2023-09-09T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KR2tueWVkQ3NTR2Rvblo2c2VKSC1hNGRxTG5JWjFxSWdNVnBCTDhqa3BKRW9MdXltWjZVYnNuZTMxU1BZMFVGM1c5WWRzNVhEYjEwQkx2UHg2ZWl3U2JSVw?oc=5\" target=\"_blank\">智源开源最强语义向量模型BGE！中英文测评全面超过OpenAI、Meta</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">腾讯云</font>",
+   "fetched_at": "2026-12-01T22:06:41+00:00"
+  }
+ ]
+}

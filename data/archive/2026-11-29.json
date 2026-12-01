@@ -6576,6 +6576,159 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPSHFlV05aNlRKZW9IUS1tRHJ4X0tfbVpVQWRqMlBhNGp1UWlzY0l4RUxfWGJtYzBncFNmRF9KN3NoS0tGdGZ0RWhkcXhhSXY4S2tsazl3TTRjY0FEN2RuY2o2amp2aEtFbzlSclBTLUQ2Z1BIcnBOWThUNUttV1ZrZzI2NlFpeTJrMlNUcFFvQXcycUU?oc=5\" target=\"_blank\">OpenAI Countersues Apple, Accusing iPhone Maker of Stealing AI Hardware Trade Secrets</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Law Commentary</font>",
    "fetched_at": "2026-11-30T14:45:19+00:00"
+  },
+  {
+   "id": "web-421-b844a16956",
+   "source_id": "news",
+   "source_name": "Mashable",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Claude users claim the AI chatbot is sabotaging their work - Mashable",
+   "summary": "Claude users claim the AI chatbot is sabotaging their work &nbsp;&nbsp; Mashable",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjN2Q2U0ZmdQa3B2d3VJS2lNSTJTQ0VJWmYyWXMwM0c5SldfX0lwYzRSQ0M1QUFuSTB1QllMd3JmV1VCRVB0V1VfbmZKV0U2SXdSZWRwNVRaVThFdUdDbjE5ZXpfQWFrMTkxSDJ1cXN4cUhoQWI2eFhaRWZtUFZ3SWlnVWg0aFFFc0E4TUp3QU92WWRncmpaWGtB?oc=5",
+   "published_at": "2026-11-29T19:45:03+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjN2Q2U0ZmdQa3B2d3VJS2lNSTJTQ0VJWmYyWXMwM0c5SldfX0lwYzRSQ0M1QUFuSTB1QllMd3JmV1VCRVB0V1VfbmZKV0U2SXdSZWRwNVRaVThFdUdDbjE5ZXpfQWFrMTkxSDJ1cXN4cUhoQWI2eFhaRWZtUFZ3SWlnVWg0aFFFc0E4TUp3QU92WWRncmpaWGtB?oc=5\" target=\"_blank\">Claude users claim the AI chatbot is sabotaging their work</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mashable</font>",
+   "fetched_at": "2026-12-01T22:06:41+00:00"
+  },
+  {
+   "id": "web-928-1309f56d4f",
+   "source_id": "news",
+   "source_name": "SEMI大半导体产业网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "优必选斩获AI大模型公司超0.5亿人形机器人订单 - SEMI大半导体产业网",
+   "summary": "优必选斩获AI大模型公司超0.5亿人形机器人订单 &nbsp;&nbsp; SEMI大半导体产业网",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DTV9lOHJMdF9yUVFBLW9qZ296TDZaNkVvUERBcmNYMnN4MDJIRXl5VHNDejB2eEgtZUd4SFlIcnJFQy1EdXM3XzVfN1RsUFBYamRmYml0cy1aNWQ5clE?oc=5",
+   "published_at": "2026-11-29T12:22:50+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DTV9lOHJMdF9yUVFBLW9qZ296TDZaNkVvUERBcmNYMnN4MDJIRXl5VHNDejB2eEgtZUd4SFlIcnJFQy1EdXM3XzVfN1RsUFBYamRmYml0cy1aNWQ5clE?oc=5\" target=\"_blank\">优必选斩获AI大模型公司超0.5亿人形机器人订单</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SEMI大半导体产业网</font>",
+   "fetched_at": "2026-12-01T22:06:41+00:00"
+  },
+  {
+   "id": "web-901-4441a4f4c9",
+   "source_id": "news",
+   "source_name": "zqrb.cn",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "鸿蒙7首次推出性能AI大模型 目前已训练超30亿个场景 - zqrb.cn",
+   "summary": "鸿蒙7首次推出性能AI大模型 目前已训练超30亿个场景 &nbsp;&nbsp; zqrb.cn",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84a0F1eFpZcC1Vd3Y3RkNXNXpIYVp0Y05Gd2hTMGRDRlZpdVktYlBVX28wazNJc3ZaVGdvVlFGR3U1M2RScU1Rc3NUckZ2Z1JFQnhVY21BNXRSakdjTVZRLVN1UmM1cHBvN3FPWmRn?oc=5",
+   "published_at": "2026-11-29T11:19:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE84a0F1eFpZcC1Vd3Y3RkNXNXpIYVp0Y05Gd2hTMGRDRlZpdVktYlBVX28wazNJc3ZaVGdvVlFGR3U1M2RScU1Rc3NUckZ2Z1JFQnhVY21BNXRSakdjTVZRLVN1UmM1cHBvN3FPWmRn?oc=5\" target=\"_blank\">鸿蒙7首次推出性能AI大模型 目前已训练超30亿个场景</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">zqrb.cn</font>",
+   "fetched_at": "2026-12-01T22:06:41+00:00"
+  },
+  {
+   "id": "web-104-7f6713f430",
+   "source_id": "news",
+   "source_name": "MLQ.ai",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Meta's Muse places 53% of AI agent orders as Grok edges ChatGPT - MLQ.ai",
+   "summary": "Meta's Muse places 53% of AI agent orders as Grok edges ChatGPT &nbsp;&nbsp; MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQm5ackJHb3NOT3NETFZNRXdTZm1OUnliYjFfaUFVQUwtWF9XeUtWYnRoQkVJVmFjdXFvTGhEUlpHbkZZQ2pwcHd5NUdudGNtSDNqOGdnRlBfSzFJOU1XRDNDSGREOVRmTDFxVFBZNnpKUk5QemxMQW00ZGN0bDNaXzU2OEZrTTlSQ0E?oc=5",
+   "published_at": "2026-11-29T11:06:25+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "算力",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPQm5ackJHb3NOT3NETFZNRXdTZm1OUnliYjFfaUFVQUwtWF9XeUtWYnRoQkVJVmFjdXFvTGhEUlpHbkZZQ2pwcHd5NUdudGNtSDNqOGdnRlBfSzFJOU1XRDNDSGREOVRmTDFxVFBZNnpKUk5QemxMQW00ZGN0bDNaXzU2OEZrTTlSQ0E?oc=5\" target=\"_blank\">Meta's Muse places 53% of AI agent orders as Grok edges ChatGPT</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MLQ.ai</font>",
+   "fetched_at": "2026-12-01T22:06:41+00:00"
+  },
+  {
+   "id": "web-938-0496f4058b",
+   "source_id": "news",
+   "source_name": "新浪网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI让收费软件、游戏没有秘密 国产大模型已可反编译90%功能 - 新浪网",
+   "summary": "AI让收费软件、游戏没有秘密 国产大模型已可反编译90%功能 &nbsp;&nbsp; 新浪网",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNzJ0M1lqbUlhSUU3Qlk0WlEwMlNLMG5rUDk5bzFNRW9OUkpkY2ZoNmxETjFGaVZSVGJKZWhNbXZid2VlRl9ESEVTbnBSMWdZNjJpaUdPR2IyZ01yNGxPWWxBRU1YODNhZlhfS3UtOHM5Y1hELWI0cGJTdTRPSDlKM0xCMXY1QnRqQ1BrLThtR3pZVnBn?oc=5",
+   "published_at": "2026-11-29T11:01:42+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPNzJ0M1lqbUlhSUU3Qlk0WlEwMlNLMG5rUDk5bzFNRW9OUkpkY2ZoNmxETjFGaVZSVGJKZWhNbXZid2VlRl9ESEVTbnBSMWdZNjJpaUdPR2IyZ01yNGxPWWxBRU1YODNhZlhfS3UtOHM5Y1hELWI0cGJTdTRPSDlKM0xCMXY1QnRqQ1BrLThtR3pZVnBn?oc=5\" target=\"_blank\">AI让收费软件、游戏没有秘密 国产大模型已可反编译90%功能</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪网</font>",
+   "fetched_at": "2026-12-01T22:06:41+00:00"
+  },
+  {
+   "id": "web-816-8fc54c8c31",
+   "source_id": "news",
+   "source_name": "J.P. Morgan Private Bank",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "人工智能是否存在泡沫？通过 5个思路寻找答案| 摩根大通私人银行亚洲 - J.P. Morgan Private Bank",
+   "summary": "人工智能是否存在泡沫？通过 5个思路寻找答案| 摩根大通私人银行亚洲 &nbsp;&nbsp; J.P. Morgan Private Bank",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR2taUVBMel9CbVZmOWI5c3drU0lHdXVEZHhfSkdraTZPV0licGdabDZBWmtDUklCbXgtN2NCeFJXSU9OQ1Z6eklSV1E0cmNvaHg2MDJBbzR2Y3g2ZjJibER2c20zMmxyczJQMEdmeEhIUVpZazlfY0VnZDZJa0NOT3dBVDM3TEthb3pIcHRLeWNJelQzcVB1djRGYkwxOXdsV2lIeWU3MXhWUGF3YlJveFhzNzM3bEYwSzY1a0ZtLVh4WmhxUDNkSE9sREdQdw?oc=5",
+   "published_at": "2026-11-29T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOR2taUVBMel9CbVZmOWI5c3drU0lHdXVEZHhfSkdraTZPV0licGdabDZBWmtDUklCbXgtN2NCeFJXSU9OQ1Z6eklSV1E0cmNvaHg2MDJBbzR2Y3g2ZjJibER2c20zMmxyczJQMEdmeEhIUVpZazlfY0VnZDZJa0NOT3dBVDM3TEthb3pIcHRLeWNJelQzcVB1djRGYkwxOXdsV2lIeWU3MXhWUGF3YlJveFhzNzM3bEYwSzY1a0ZtLVh4WmhxUDNkSE9sREdQdw?oc=5\" target=\"_blank\">人工智能是否存在泡沫？通过 5个思路寻找答案| 摩根大通私人银行亚洲</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">J.P. Morgan Private Bank</font>",
+   "fetched_at": "2026-12-01T22:06:41+00:00"
+  },
+  {
+   "id": "web-620-daaccceb60",
+   "source_id": "news",
+   "source_name": "AI Funding Tracker",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "AI startup founder statistics: Solo Founders Started 36.3% of New US Startups - AI Funding Tracker",
+   "summary": "AI startup founder statistics: Solo Founders Started 36.3% of New US Startups &nbsp;&nbsp; AI Funding Tracker",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pQ3hPR1lsdEVieFhJdWdpcmEtSXBEakR6MWdMc0hla0dDMVpsSjNpZHZvY0J5cVU0YUhQX1RjWnpQUjJLOW5BV2xUNlg4TWQ3RlFOV0hGaklLMmVxbG5SNHV1VEJqdTJzMUc0?oc=5",
+   "published_at": "2026-11-29T04:30:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "融资"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5pQ3hPR1lsdEVieFhJdWdpcmEtSXBEakR6MWdMc0hla0dDMVpsSjNpZHZvY0J5cVU0YUhQX1RjWnpQUjJLOW5BV2xUNlg4TWQ3RlFOV0hGaklLMmVxbG5SNHV1VEJqdTJzMUc0?oc=5\" target=\"_blank\">AI startup founder statistics: Solo Founders Started 36.3% of New US Startups</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AI Funding Tracker</font>",
+   "fetched_at": "2026-12-01T22:06:41+00:00"
   }
  ]
 }

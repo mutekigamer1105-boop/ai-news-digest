@@ -6766,6 +6766,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQekljc0V2ZFRaNURZbWhiZXZOczNGM0RxcG8tdWNpcmdJU3BMV0NoNUJHZllaWlpsTktxRGpFb0xaT1pJQnd0RDFKWU5GcWJDZjFscXlrSDRaUGd2eXd1TzZwQjFIaC1kRHVtMzBWRUxNVEdBaXhPLWtwTG5tZUttQ1A0WXhlYnA5d1NrQ2E3OW85Zw?oc=5\" target=\"_blank\">From Finnable To M — Indian Startups Raised About $147 Mn This Week</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Inc42</font>",
    "fetched_at": "2026-11-30T14:45:19+00:00"
+  },
+  {
+   "id": "web-1174-39a9ff31a6",
+   "source_id": "news",
+   "source_name": "Cryptopolitan",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI反诉苹果，AI硬件供应商之争升级 - Cryptopolitan",
+   "summary": "OpenAI反诉苹果，AI硬件供应商之争升级 &nbsp;&nbsp; Cryptopolitan",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdEIzT1BZTEg0OHY1LWtIamp2Y0R0ZGlUTk1mb0QwcnhJeFdidXZBdWVWdnJfUTJJMmdSOE5wdm11dndDMDlNMXU2M29CUXBvLVNHR0d0VUhlSnUyTS1pbU1SRkZoYkc0WWl4TkhZVFU1blVscXo1MEZBdWl4cnR5LU1XZUFOQQ?oc=5",
+   "published_at": "2026-11-28T02:41:41+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPdEIzT1BZTEg0OHY1LWtIamp2Y0R0ZGlUTk1mb0QwcnhJeFdidXZBdWVWdnJfUTJJMmdSOE5wdm11dndDMDlNMXU2M29CUXBvLVNHR0d0VUhlSnUyTS1pbU1SRkZoYkc0WWl4TkhZVFU1blVscXo1MEZBdWl4cnR5LU1XZUFOQQ?oc=5\" target=\"_blank\">OpenAI反诉苹果，AI硬件供应商之争升级</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cryptopolitan</font>",
+   "fetched_at": "2026-12-01T22:06:41+00:00"
   }
  ]
 }

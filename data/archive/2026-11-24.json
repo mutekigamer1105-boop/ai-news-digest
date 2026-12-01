@@ -13996,6 +13996,50 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOd3NNYlMxYzRneHlCRDZmYUh4bjVmOVgxT0dTNnVlbGVCaEZOLXBQbDdfQmZRN1Qtams2YnRNOEVoNGhrdnNROURDUzFnM1Jxd19sLWw2VTg2Xzl6dVp0RzZNdk45YVdoUkdSVzBZa1hGajZqbHRVbDRDLXM4NldDT1pfZkpqR3REQ0V4QUg3UkxGV2p0SzkxMUY5eXluSVBnZWxmZFdSQTZZOUxCMFpmN2Z5QQ?oc=5\" target=\"_blank\">Kaszek Raises $650 Million Fund for Latin America’s AI Startups</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
    "fetched_at": "2026-11-29T12:49:41+00:00"
+  },
+  {
+   "id": "web-702-f248d8b082",
+   "source_id": "news",
+   "source_name": "Yahoo Tech",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Scoop: Anthropic and OpenAI employees fear unreleased AI models are too unsafe to release - Yahoo Tech",
+   "summary": "Scoop: Anthropic and OpenAI employees fear unreleased AI models are too unsafe to release &nbsp;&nbsp; Yahoo Tech",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNGpSZlAweVFqNzNxRXZtZGpEUW5obEpRZ2pMaGluSU9mZUp1cXdtOW96SjNzQTdJanNlazlnZVd6V25JUFl5bUpNTWxyazhXQ2VLOV8xRE01akQxOHg3UE1ickNhNjhOd0xNdGpLOE5TRjBOSVBXN193WHc1X3E3aGdMS1Y0UEVZTE9ZTTlwYnVKT0xEUzRjWnp3?oc=5",
+   "published_at": "2026-11-24T10:45:05+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPNGpSZlAweVFqNzNxRXZtZGpEUW5obEpRZ2pMaGluSU9mZUp1cXdtOW96SjNzQTdJanNlazlnZVd6V25JUFl5bUpNTWxyazhXQ2VLOV8xRE01akQxOHg3UE1ickNhNjhOd0xNdGpLOE5TRjBOSVBXN193WHc1X3E3aGdMS1Y0UEVZTE9ZTTlwYnVKT0xEUzRjWnp3?oc=5\" target=\"_blank\">Scoop: Anthropic and OpenAI employees fear unreleased AI models are too unsafe to release</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Tech</font>",
+   "fetched_at": "2026-12-01T22:06:41+00:00"
+  },
+  {
+   "id": "web-773-04775a0be1",
+   "source_id": "news",
+   "source_name": "Fello AI",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Best Free AI Models 2026: What's Free and Where to Use It - Fello AI",
+   "summary": "Best Free AI Models 2026: What's Free and Where to Use It &nbsp;&nbsp; Fello AI",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FSGoyTkZPOWtOb0xLUld6QTBoamp3MGg0b2pjcURBaXk2dllWN3B6SlNvYUMxZzdIUnM2UG5JRlVvcDhoY1QxcVlBVQ?oc=5",
+   "published_at": "2026-11-24T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FSGoyTkZPOWtOb0xLUld6QTBoamp3MGg0b2pjcURBaXk2dllWN3B6SlNvYUMxZzdIUnM2UG5JRlVvcDhoY1QxcVlBVQ?oc=5\" target=\"_blank\">Best Free AI Models 2026: What's Free and Where to Use It</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fello AI</font>",
+   "fetched_at": "2026-12-01T22:06:41+00:00"
   }
  ]
 }

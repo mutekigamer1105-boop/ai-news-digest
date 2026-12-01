@@ -12247,6 +12247,73 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ01mbUJWQVhaX0FqR29rYUc3a2ZYNGM2bUsyQWJjd3NiLW83Q3ZEUDhyYjA1MzNTdWNXSDR5Z0I1ZG5ibkl4RlJTZ283dElHTWd3eXBoVWdHYWkzMUQxSG8yeDZWY2hWbTU3WkV2eDRuS05hS2Z1YS04NzcwckhiN0JueUlrRjhXbFZ0SlhXQnM0cjE1MEIwVS1YZzA?oc=5\" target=\"_blank\">NVIDIA's AI Cloud Revenues Nearly Triple: Can NVDA Keep the Pace Ahead?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
    "fetched_at": "2026-11-30T14:45:19+00:00"
+  },
+  {
+   "id": "web-638-cac8e1484f",
+   "source_id": "news",
+   "source_name": "Tech In Africa",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Egyptian AI Startup Chipverse Secures Pre-Seed Funding to Expand GPU Infrastructure and Launch AI Tools - Tech In Africa",
+   "summary": "Egyptian AI Startup Chipverse Secures Pre-Seed Funding to Expand GPU Infrastructure and Launch AI Tools &nbsp;&nbsp; Tech In Africa",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYzFzMDRKVVJDQUFVX1c4bGtORGNlanpOWXo0UlE2eGVFZ0NXTC1SY0JRdFZkem05SXRxUDBMQ2s1MUd5d20tUzdjeWRaWnh4LXFfdGQ4NlNzUTZhM2Vjbmdxc3F3ZnY0QW8yaU5nV0RCaUw2dFJiS1ZXY3RHY2hqUEJ1b0FNby1SZnk2WDFWS2lINjUtUERlRVRoTWJwTXg0TEdBMHk3V1l3dFo5LXFmNWZmdWp5QW9KTUwzZThCMjRnTkdQdHFieHRQeG9vQQ?oc=5",
+   "published_at": "2026-11-27T17:50:21+00:00",
+   "author_handle": null,
+   "builder_id": "jensen-huang",
+   "builder_name": "Jensen Huang",
+   "tags": [
+    "AI",
+    "算力",
+    "融资"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxPYzFzMDRKVVJDQUFVX1c4bGtORGNlanpOWXo0UlE2eGVFZ0NXTC1SY0JRdFZkem05SXRxUDBMQ2s1MUd5d20tUzdjeWRaWnh4LXFfdGQ4NlNzUTZhM2Vjbmdxc3F3ZnY0QW8yaU5nV0RCaUw2dFJiS1ZXY3RHY2hqUEJ1b0FNby1SZnk2WDFWS2lINjUtUERlRVRoTWJwTXg0TEdBMHk3V1l3dFo5LXFmNWZmdWp5QW9KTUwzZThCMjRnTkdQdHFieHRQeG9vQQ?oc=5\" target=\"_blank\">Egyptian AI Startup Chipverse Secures Pre-Seed Funding to Expand GPU Infrastructure and Launch AI Tools</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tech In Africa</font>",
+   "fetched_at": "2026-12-01T22:06:41+00:00"
+  },
+  {
+   "id": "web-908-f573ed67a6",
+   "source_id": "news",
+   "source_name": "上观新闻",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "医学AI大模型逐步建成，“下一程”该怎样走向实践价值 - 上观新闻",
+   "summary": "医学AI大模型逐步建成，“下一程”该怎样走向实践价值 &nbsp;&nbsp; 上观新闻",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFByVFg2TkxmSktnbFEtSWI1NVpOVzc0a2M2M05kREhKZ2pRVEdtM0FfRGh6aHlRSmtQV1hVYWc3a0tvTl9lX0FNUjJQSldIZkFLMUlMdFNnSkFCQ0JTV2c?oc=5",
+   "published_at": "2026-11-27T08:49:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFByVFg2TkxmSktnbFEtSWI1NVpOVzc0a2M2M05kREhKZ2pRVEdtM0FfRGh6aHlRSmtQV1hVYWc3a0tvTl9lX0FNUjJQSldIZkFLMUlMdFNnSkFCQ0JTV2c?oc=5\" target=\"_blank\">医学AI大模型逐步建成，“下一程”该怎样走向实践价值</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">上观新闻</font>",
+   "fetched_at": "2026-12-01T22:06:41+00:00"
+  },
+  {
+   "id": "web-779-cf15c971eb",
+   "source_id": "news",
+   "source_name": "Fello AI",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "DeepSeek V5 Release Date: What We Know So Far - Fello AI",
+   "summary": "DeepSeek V5 Release Date: What We Know So Far &nbsp;&nbsp; Fello AI",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9MZDQ0aF91RzQ2OV8zOWlpcWt5QzItZXgxeGpRTk8wWGZNZmRJX29DUE5nT0VaNEI5cXFkM2ZfSHcyNElHNEhB?oc=5",
+   "published_at": "2026-11-27T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE9MZDQ0aF91RzQ2OV8zOWlpcWt5QzItZXgxeGpRTk8wWGZNZmRJX29DUE5nT0VaNEI5cXFkM2ZfSHcyNElHNEhB?oc=5\" target=\"_blank\">DeepSeek V5 Release Date: What We Know So Far</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fello AI</font>",
+   "fetched_at": "2026-12-01T22:06:41+00:00"
   }
  ]
 }
