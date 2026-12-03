@@ -307,6 +307,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LVTZPTllmQUUwMy1uSFhhSDlpUmlzakpwdTM5Y05FREdHS1N1YjhmWG5yT051WmZ6M3pPdEJqU3JOMVRoSGNhdWg2Z0p0bl84bEc5TU1LdHlpVFlUM1E?oc=5\" target=\"_blank\">上海发布全球首个AI智能体原生系统，大模型手机也来了，美团、百度率先接入</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">shobserver.com</font>",
    "fetched_at": "2026-10-05T11:02:37+00:00"
+  },
+  {
+   "id": "web-275-2798ed222d",
+   "source_id": "news",
+   "source_name": "medRxiv",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Conversational trajectory degrades large language model detection of suicidal ideation relative to clinicians: a preregistered study - medRxiv",
+   "summary": "Conversational trajectory degrades large language model detection of suicidal ideation relative to clinicians: a preregistered study &nbsp;&nbsp; medRxiv",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vSGpDU0FudW55ekFUWUhjaENsa3lrd0JSRjNWUWNWTlViUzNtVkcyWVlVdlpjM0JQZlA1MEJXMS1tRjNZS2E4RXNIMm5ScVpnaTM1bnYwQ2dKS08xdGg3QlNWczNSWnN1Q3FkS3UtX3lGcjg4eFRIQUtYUVU?oc=5",
+   "published_at": "2026-07-14T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE5vSGpDU0FudW55ekFUWUhjaENsa3lrd0JSRjNWUWNWTlViUzNtVkcyWVlVdlpjM0JQZlA1MEJXMS1tRjNZS2E4RXNIMm5ScVpnaTM1bnYwQ2dKS08xdGg3QlNWczNSWnN1Q3FkS3UtX3lGcjg4eFRIQUtYUVU?oc=5\" target=\"_blank\">Conversational trajectory degrades large language model detection of suicidal ideation relative to clinicians: a preregistered study</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">medRxiv</font>",
+   "fetched_at": "2026-12-03T03:20:13+00:00"
   }
  ]
 }

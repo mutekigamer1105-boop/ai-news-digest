@@ -11757,6 +11757,27 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTFB0QUthUGxRR2FDdmoxRVQzZnhEdlZDcjlVUHpXSGl1bm1pb1FnOXdBZElpZ0h4cUdSbXVEcTUwMzVacnRCcGc?oc=5\" target=\"_blank\">DeepSeek开始“算细账”：AI大模型免费换流量的时代正在收尾</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">财联社电报</font>",
    "fetched_at": "2026-12-01T22:06:41+00:00"
+  },
+  {
+   "id": "web-205-a0a89912e0",
+   "source_id": "news",
+   "source_name": "alphaXiv",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Universal scaling law - alphaXiv",
+   "summary": "Universal scaling law &nbsp;&nbsp; alphaXiv",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1OTVJBTEtQWFkyS294al9nTndGaXZVanJ0Q05BcWdzMG9oZk1XSDJBVzVzYk53bGFyRE5CQ3pXcFY3UUpVTE1MNmdfN0djZnln?oc=5",
+   "published_at": "2026-11-26T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1OTVJBTEtQWFkyS294al9nTndGaXZVanJ0Q05BcWdzMG9oZk1XSDJBVzVzYk53bGFyRE5CQ3pXcFY3UUpVTE1MNmdfN0djZnln?oc=5\" target=\"_blank\">Universal scaling law</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">alphaXiv</font>",
+   "fetched_at": "2026-12-03T03:20:13+00:00"
   }
  ]
 }

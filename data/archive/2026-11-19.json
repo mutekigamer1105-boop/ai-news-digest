@@ -13345,6 +13345,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNeHpsUWpRNHV2N1B5QVI4LUdwb1VMWjB1aXRnV2I0YkowdGZDRnBLeGJWYWx3UERrRXNWWmh4QV9wQkd0UlUydEp6WDVYMVJBMHNSOXJUMHhHUUMtbjUzUFp1aXdlX283dWt1aDlUaWhYQW5oNkozeGY2dUVSbkxiZjQ2Nkd0QjBfVjVLRW44YktRbTMtdEx5ZWZuTGl6LVVvRWpWS1hfZU9pR0RVVkRYUUh3?oc=5\" target=\"_blank\">China’s AI Firms Are Addicted to Nvidia Chips. Now They Are Facing Withdrawal.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
    "fetched_at": "2026-11-29T12:49:41+00:00"
+  },
+  {
+   "id": "web-1063-2aad0dd88a",
+   "source_id": "news",
+   "source_name": "CSDN",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI智能体四大支柱：感知、规划、执行与反思 - CSDN",
+   "summary": "AI智能体四大支柱：感知、规划、执行与反思 &nbsp;&nbsp; CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxUDUwTGVLcHROLW42Z2tDY2NjQnE0NzFxZHhrUTZJdll1TVBlLW1GNnhERkNOck1penZUVzVjblNMbzJRQUsyTXZPVHhueGd6d1pIcG1ZRVdZV3d2R05V?oc=5",
+   "published_at": "2026-11-19T18:59:52+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxUDUwTGVLcHROLW42Z2tDY2NjQnE0NzFxZHhrUTZJdll1TVBlLW1GNnhERkNOck1penZUVzVjblNMbzJRQUsyTXZPVHhueGd6d1pIcG1ZRVdZV3d2R05V?oc=5\" target=\"_blank\">AI智能体四大支柱：感知、规划、执行与反思</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
+   "fetched_at": "2026-12-03T03:20:13+00:00"
   }
  ]
 }

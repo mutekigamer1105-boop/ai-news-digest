@@ -11732,6 +11732,27 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZbDdMTHdXQm5mV3gwTF82T1NPLVBZLWxBX0lfT29VdU5pTmtOdjR0aUNjVEtRd2Nvb0dBeFhaNEl1RFRjZEpPYjFuWlBaYnpoTFVuXw?oc=5\" target=\"_blank\">Choco 利用 AI 智能体实现食品分销自动化</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
    "fetched_at": "2026-11-29T12:49:41+00:00"
+  },
+  {
+   "id": "web-901-f22be1c030",
+   "source_id": "news",
+   "source_name": "国家林业和草原局",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "自然资源部 国家发展改革委关于“人工智能+自然资源”的实施意见 - 国家林业和草原局",
+   "summary": "自然资源部 国家发展改革委关于“人工智能+自然资源”的实施意见 &nbsp;&nbsp; 国家林业和草原局",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfRktadi1NaUN5N1VVQUUyVTQzd0dSZ1JnMFAxendscjQ3WW9MN2UwaTRaenB3OEZBQXBIcmo3QVZQanVEZFppcVV3Ym5lTnhmZzFBYzMzbWotcXp0OTVvRFR5eUFDVnA2OFFR?oc=5",
+   "published_at": "2026-11-11T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBfRktadi1NaUN5N1VVQUUyVTQzd0dSZ1JnMFAxendscjQ3WW9MN2UwaTRaenB3OEZBQXBIcmo3QVZQanVEZFppcVV3Ym5lTnhmZzFBYzMzbWotcXp0OTVvRFR5eUFDVnA2OFFR?oc=5\" target=\"_blank\">自然资源部 国家发展改革委关于“人工智能+自然资源”的实施意见</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">国家林业和草原局</font>",
+   "fetched_at": "2026-12-03T03:20:13+00:00"
   }
  ]
 }
