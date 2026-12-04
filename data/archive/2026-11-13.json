@@ -14466,6 +14466,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOUnhsNEREUnBOdHpCV0JtdnBfc0g2Nmx1TnJiN2NMTGF4dklEMkwtX0FGVkJWZ2t4Wm9DejF3U29aRVdnUUFsUW1HN2ZWZWhEdFBBdzU5WS1NaXpqSXN3UG4waTVWRjBWR2FLU3p0YUFtenk2ZGM4ek85Mkd2eVFyd2VxV3FVemh5TVljZg?oc=5\" target=\"_blank\">In an AI era, PhDs will be more important than ever</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Times Higher Education</font>",
    "fetched_at": "2026-12-01T22:06:41+00:00"
+  },
+  {
+   "id": "web-1073-5dea32dd6f",
+   "source_id": "news",
+   "source_name": "CSDN",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI智能体开发范式迁移：从Prompt到工作流编排 - CSDN",
+   "summary": "AI智能体开发范式迁移：从Prompt到工作流编排 &nbsp;&nbsp; CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92Q3RwTUMxSWZXLU10eExPWWx3ZmRDN2plWEdDV2ZsT1I5SS14c3RyLTVoQmhZc3V0S1RMNFcyRk1hUjdiNWhUaUxDSHNjVDFqYmdGTTFVXzU5NDRhcTQyUA?oc=5",
+   "published_at": "2026-11-13T15:14:32+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE92Q3RwTUMxSWZXLU10eExPWWx3ZmRDN2plWEdDV2ZsT1I5SS14c3RyLTVoQmhZc3V0S1RMNFcyRk1hUjdiNWhUaUxDSHNjVDFqYmdGTTFVXzU5NDRhcTQyUA?oc=5\" target=\"_blank\">AI智能体开发范式迁移：从Prompt到工作流编排</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
+   "fetched_at": "2026-12-04T04:55:06+00:00"
   }
  ]
 }

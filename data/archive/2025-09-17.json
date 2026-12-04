@@ -20,6 +20,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNSUNtME9NcTB6U29UV0FjbU8yYjAxck50X0dNOXhHcFdsenVqQ3dzS0lVcWl5Xy1SWEV4N01tWWhBRmhNQ05zTHlpV2oxWVFWbm83QWY3NnlTbFo5czNBZlBGZUVKT3pMY0ZnSmlwV1JfUXJRaGFQUjJ0NF85U2pUcUIzWVFnN1lCMHJ6cHN1Y284NXpXR1g3dWRIZERxczc1aGowNktR?oc=5\" target=\"_blank\">人工智能公司不断“砸钱”到底在打造什么？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">纽约时报中文网</font>",
    "fetched_at": "2026-09-03T18:46:52+00:00"
+  },
+  {
+   "id": "web-951-c42d5925b5",
+   "source_id": "news",
+   "source_name": "人民日报",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "国内首次AI大模型众测结果揭晓 - 人民日报",
+   "summary": "国内首次AI大模型众测结果揭晓 &nbsp;&nbsp; 人民日报",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVnd6a2VpbWVyZXJyN09sY2dBRnpTNTlRQksyNHBpVkN2R1h4OGthcENNU3RreG84MERsemVObWY2eEtQMElybzdqWFZobTRJalBlN1ZNeWRQdVN2NDlEb21FRnRDMTQ1dUVuT254V2hwUFhiOHY3S3B6VXFVS2lhSQ?oc=5",
+   "published_at": "2025-09-17T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNVnd6a2VpbWVyZXJyN09sY2dBRnpTNTlRQksyNHBpVkN2R1h4OGthcENNU3RreG84MERsemVObWY2eEtQMElybzdqWFZobTRJalBlN1ZNeWRQdVN2NDlEb21FRnRDMTQ1dUVuT254V2hwUFhiOHY3S3B6VXFVS2lhSQ?oc=5\" target=\"_blank\">国内首次AI大模型众测结果揭晓</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">人民日报</font>",
+   "fetched_at": "2026-12-04T04:55:06+00:00"
   }
  ]
 }

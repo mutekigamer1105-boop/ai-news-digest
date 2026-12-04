@@ -6729,6 +6729,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5pQ3hPR1lsdEVieFhJdWdpcmEtSXBEakR6MWdMc0hla0dDMVpsSjNpZHZvY0J5cVU0YUhQX1RjWnpQUjJLOW5BV2xUNlg4TWQ3RlFOV0hGaklLMmVxbG5SNHV1VEJqdTJzMUc0?oc=5\" target=\"_blank\">AI startup founder statistics: Solo Founders Started 36.3% of New US Startups</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AI Funding Tracker</font>",
    "fetched_at": "2026-12-01T22:06:41+00:00"
+  },
+  {
+   "id": "web-1022-8ba483c169",
+   "source_id": "news",
+   "source_name": "CSDN",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI智能体开发中的Skills技能系统：从提示词到按需知识加载 - CSDN",
+   "summary": "AI智能体开发中的Skills技能系统：从提示词到按需知识加载 &nbsp;&nbsp; CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnNlBydkU4NXRSUU9fNldGZlN1TDRPckRKVkxwWWU2UzlGQ2pNcXF6ekxqVE1UbXpFN0JRMDVhT05iUkc2Y1BFZ19ER3BsbEdjU011V2t3TXc5eFhMVWFN?oc=5",
+   "published_at": "2026-11-29T07:43:29+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnNlBydkU4NXRSUU9fNldGZlN1TDRPckRKVkxwWWU2UzlGQ2pNcXF6ekxqVE1UbXpFN0JRMDVhT05iUkc2Y1BFZ19ER3BsbEdjU011V2t3TXc5eFhMVWFN?oc=5\" target=\"_blank\">AI智能体开发中的Skills技能系统：从提示词到按需知识加载</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
+   "fetched_at": "2026-12-04T04:55:06+00:00"
   }
  ]
 }

@@ -14125,6 +14125,248 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXF1ZWtzSm4ydkdXcmk3WG1jVkVJZmgzTl9nWDdLQ1A0T2pQenVkdlEwS19NZklVNVE0U1NpYWlZazJYejE5MDhDQTJXaWFZa0tXUFBpa0stbjNQb1pFMnJsRWx1d09kU25OTVJSaE5aQ0FnSWtNeDhUYThZRDJONDFYQV9xeEE1S04wTm84LTlkLTVuSU42SUVqdktmVVEydnh4OWVXWmpHQQ?oc=5\" target=\"_blank\">US judge balks at lawyer using AI to answer questions in court</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
    "fetched_at": "2026-12-03T03:20:13+00:00"
+  },
+  {
+   "id": "web-102-cc606d3b34",
+   "source_id": "news",
+   "source_name": "The New York Times",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Who Let A.I. Agents Buy Things Over Black Friday? Hardly Anyone. - The New York Times",
+   "summary": "Who Let A.I. Agents Buy Things Over Black Friday? Hardly Anyone. &nbsp;&nbsp; The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5LQ082S2ZDVkhETV91aHpzcjRJUm5fS25tOGR2UnMwTTJqQkNpWk14RGxZSjhVNkdFSkVVb0RpZXJpVW90Zm92VnFSR3ZiRHhIT1I3a1hjWXJWbkgzSkZ4dzJSVGNkd2h0SHhCUTkxY0IwTmo3REp0cFFRTU9uZw?oc=5",
+   "published_at": "2026-12-01T22:27:56+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5LQ082S2ZDVkhETV91aHpzcjRJUm5fS25tOGR2UnMwTTJqQkNpWk14RGxZSjhVNkdFSkVVb0RpZXJpVW90Zm92VnFSR3ZiRHhIT1I3a1hjWXJWbkgzSkZ4dzJSVGNkd2h0SHhCUTkxY0IwTmo3REp0cFFRTU9uZw?oc=5\" target=\"_blank\">Who Let A.I. Agents Buy Things Over Black Friday? Hardly Anyone.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
+   "fetched_at": "2026-12-04T04:55:06+00:00"
+  },
+  {
+   "id": "web-989-fbc6e40684",
+   "source_id": "news",
+   "source_name": "人民日报",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "智能体加速消费体验重构 - 人民日报",
+   "summary": "智能体加速消费体验重构 &nbsp;&nbsp; 人民日报",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUjhjX091NDlBWHdvUW4yRWo4V2lWa3FTemhpaW12Zm9xQWxTSGNWY3VBWmpBMnZDdEhFVHVxU1dFMnp0ekdINGFCdzk3UHFudy1ocUQxVFZkYTI0Z2xacEIwRkIwWVhOeWVQTkRoRWdpZDdLVWxxRi1WR1YwZm9WSGszRQ?oc=5",
+   "published_at": "2026-12-01T22:00:13+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNUjhjX091NDlBWHdvUW4yRWo4V2lWa3FTemhpaW12Zm9xQWxTSGNWY3VBWmpBMnZDdEhFVHVxU1dFMnp0ekdINGFCdzk3UHFudy1ocUQxVFZkYTI0Z2xacEIwRkIwWVhOeWVQTkRoRWdpZDdLVWxxRi1WR1YwZm9WSGszRQ?oc=5\" target=\"_blank\">智能体加速消费体验重构</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">人民日报</font>",
+   "fetched_at": "2026-12-04T04:55:06+00:00"
+  },
+  {
+   "id": "web-19-2c2f8dc28f",
+   "source_id": "news",
+   "source_name": "The Economist",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Artificial intelligence is coming for cryptography - The Economist",
+   "summary": "Artificial intelligence is coming for cryptography &nbsp;&nbsp; The Economist",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMUVjYzBKZWR5S3JIeFFIb2kyRzBaMF9XR25LRG9YU3ZXNEVmM0paT2M5dHZGMWlCWk5uRnBEaENnTy1LcnNWYUdsTWFBSHdPY3BZUElQZlVGbkNZVTBjb09pREM1T01Cc1FBSFdvTGpGS2pWcE5mQTl2a29mazFaSnA2SzdZZjRMS1B0dHhTNjNQQzBFNmhMM2p5aUczNHF4dF9NWnp5Ykw2Slllb1RJ?oc=5",
+   "published_at": "2026-12-01T19:24:38+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOMUVjYzBKZWR5S3JIeFFIb2kyRzBaMF9XR25LRG9YU3ZXNEVmM0paT2M5dHZGMWlCWk5uRnBEaENnTy1LcnNWYUdsTWFBSHdPY3BZUElQZlVGbkNZVTBjb09pREM1T01Cc1FBSFdvTGpGS2pWcE5mQTl2a29mazFaSnA2SzdZZjRMS1B0dHhTNjNQQzBFNmhMM2p5aUczNHF4dF9NWnp5Ykw2Slllb1RJ?oc=5\" target=\"_blank\">Artificial intelligence is coming for cryptography</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Economist</font>",
+   "fetched_at": "2026-12-04T04:55:06+00:00"
+  },
+  {
+   "id": "web-317-b7b1466131",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "en",
+   "source_credibility": 1.0,
+   "title": "Bringing dots to more people in ChatGPT - OpenAI",
+   "summary": "Bringing dots to more people in ChatGPT &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Ud29mX0JZMlZxdEZQVUUtbjhURXQzcUt1RlZwNUd1MGZwbnFfQUtrWDM4aFZaUkVOQmxiZFBjVU9rR0dkVjFxVkZKVmdBLWFQLXQ3b0pyN3owb1RteE5QcXUxZDFQbFVPVDYxcTlYUFRiRzQ?oc=5",
+   "published_at": "2026-12-01T19:09:48+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1Ud29mX0JZMlZxdEZQVUUtbjhURXQzcUt1RlZwNUd1MGZwbnFfQUtrWDM4aFZaUkVOQmxiZFBjVU9rR0dkVjFxVkZKVmdBLWFQLXQ3b0pyN3owb1RteE5QcXUxZDFQbFVPVDYxcTlYUFRiRzQ?oc=5\" target=\"_blank\">Bringing dots to more people in ChatGPT</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2026-12-04T04:55:06+00:00"
+  },
+  {
+   "id": "web-509-75bdebf01e",
+   "source_id": "news",
+   "source_name": "NVIDIA Blog",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI - NVIDIA Blog",
+   "summary": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI &nbsp;&nbsp; NVIDIA Blog",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb0tJZG0zaV82al9hN0ZfMU8zVHRSYmtpT0xJeUNsakZnY0w5Q3FCMTFZcEhwZ2FNS010bU54a2I4QUVldjctVFFhZUJRMlRzUS1nOUhTTEhyNjRYWk1OX05SSncycm1ac0FtY0VLR2RwOERucXl3OVdhbjFkYTV2QzM0Ym9ZMU96LVhBRThoSEttT3B3SDFoNDExV3Y1UQ?oc=5",
+   "published_at": "2026-12-01T18:05:01+00:00",
+   "author_handle": null,
+   "builder_id": "jensen-huang",
+   "builder_name": "Jensen Huang",
+   "tags": [
+    "AI",
+    "算力",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQb0tJZG0zaV82al9hN0ZfMU8zVHRSYmtpT0xJeUNsakZnY0w5Q3FCMTFZcEhwZ2FNS010bU54a2I4QUVldjctVFFhZUJRMlRzUS1nOUhTTEhyNjRYWk1OX05SSncycm1ac0FtY0VLR2RwOERucXl3OVdhbjFkYTV2QzM0Ym9ZMU96LVhBRThoSEttT3B3SDFoNDExV3Y1UQ?oc=5\" target=\"_blank\">NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NVIDIA Blog</font>",
+   "fetched_at": "2026-12-04T04:55:06+00:00"
+  },
+  {
+   "id": "web-719-858722e56b",
+   "source_id": "news",
+   "source_name": "WSJ",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Amazon’s New AI Recipe: Open-Weight Models and Chips Made to Run Them - WSJ",
+   "summary": "Amazon’s New AI Recipe: Open-Weight Models and Chips Made to Run Them &nbsp;&nbsp; WSJ",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbUJwenQzYnVLaE4xQ1lMRDBxOGtvSmF1Ml9yanlkVngyTHhCS1Flb1BxamF6eFVxNFYtOTdZMUpxYWk5YjA3aFFBSDQxMl9sX0NaZmtuSmZfVWJaY1RnNXlYcTAzNkxzMl9OVnhpQ3ZZdjE0b29CNU9uQzBrYldrU1Itb1d1NzI3dWVwRm1WcEpxeldKLW9HT2ZGejA4MlAxelBORFdCOA?oc=5",
+   "published_at": "2026-12-01T17:45:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "算力",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNbUJwenQzYnVLaE4xQ1lMRDBxOGtvSmF1Ml9yanlkVngyTHhCS1Flb1BxamF6eFVxNFYtOTdZMUpxYWk5YjA3aFFBSDQxMl9sX0NaZmtuSmZfVWJaY1RnNXlYcTAzNkxzMl9OVnhpQ3ZZdjE0b29CNU9uQzBrYldrU1Itb1d1NzI3dWVwRm1WcEpxeldKLW9HT2ZGejA4MlAxelBORFdCOA?oc=5\" target=\"_blank\">Amazon’s New AI Recipe: Open-Weight Models and Chips Made to Run Them</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+   "fetched_at": "2026-12-04T04:55:06+00:00"
+  },
+  {
+   "id": "web-450-eb8c03a271",
+   "source_id": "news",
+   "source_name": "Barron's",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Anthropic Has a Path to Be the Next Apple. There’s a Darker Path Too. - Barron's",
+   "summary": "Anthropic Has a Path to Be the Next Apple. There’s a Darker Path Too. &nbsp;&nbsp; Barron's",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaGVhVlYwaGlucmZzdnRfSk1vWE5pQjdMWHhCZWdTY0lxUnVCSEQ5NEUxT05vMlZHTU5UbjVjbHFLdVhBOFBfZFZaVkVsU2JRaG5lSGFBQ2tLeTBDRGRmZ1hKNHlkcFFSNTQyWGVTMjFtRE12bFpVTUhBMHBLRnpKWktB?oc=5",
+   "published_at": "2026-12-01T17:07:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOaGVhVlYwaGlucmZzdnRfSk1vWE5pQjdMWHhCZWdTY0lxUnVCSEQ5NEUxT05vMlZHTU5UbjVjbHFLdVhBOFBfZFZaVkVsU2JRaG5lSGFBQ2tLeTBDRGRmZ1hKNHlkcFFSNTQyWGVTMjFtRE12bFpVTUhBMHBLRnpKWktB?oc=5\" target=\"_blank\">Anthropic Has a Path to Be the Next Apple. There’s a Darker Path Too.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
+   "fetched_at": "2026-12-04T04:55:06+00:00"
+  },
+  {
+   "id": "web-1012-18b63eba18",
+   "source_id": "news",
+   "source_name": "CSDN",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "LangGraph、MCP与RAG：企业级AI智能体落地全栈解析 - CSDN",
+   "summary": "LangGraph、MCP与RAG：企业级AI智能体落地全栈解析 &nbsp;&nbsp; CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVUGhWaU1pOTZobnlRdC15RlhqT1NLQXVaNWZKT1ZiaXBscnZJZUpmYXNLRUdvbjdmYlVWNlUzVmh6dTU4bXRKdjN6MDNvdU8tUzlUS2RJN1p4aWl1dXVr?oc=5",
+   "published_at": "2026-12-01T11:09:13+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVUGhWaU1pOTZobnlRdC15RlhqT1NLQXVaNWZKT1ZiaXBscnZJZUpmYXNLRUdvbjdmYlVWNlUzVmh6dTU4bXRKdjN6MDNvdU8tUzlUS2RJN1p4aWl1dXVr?oc=5\" target=\"_blank\">LangGraph、MCP与RAG：企业级AI智能体落地全栈解析</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
+   "fetched_at": "2026-12-04T04:55:06+00:00"
+  },
+  {
+   "id": "web-413-c7ae805278",
+   "source_id": "cnbc-tech",
+   "source_name": "CNBC Tech",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.85,
+   "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat - CNBC",
+   "summary": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat &nbsp;&nbsp; CNBC",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FSWFuMzBsUUExdTAyOENQMTVBRy0yR3RuSEpudXBXNjFKUHR3V3hvbDNJcjVZbVFVd2V6YTZadlo5UWdqTU5oT3NvN3RHTHptZnVuVHpEaGpoNnZ5aWdDZ21EbWp4NDR4a1pZQ1hPY3lGMEtiRk15Y2VFQTXSAYIBQVVfeXFMUGVTdERsMXFzT3dvcldlMVlKLW9vSzdrejZrSjVnNE9yNE5QNE9uLUJxSnJfcXpWUFBORmZTV3M3SHU5aUxsNXJlNjh5alhIQTdhWFEyYmpTZ1E5TU5VRGZfWWoweU1CTExhRU1NWV9ncFFxeWhKV0JGUm1Tak1iU09SZw?oc=5",
+   "published_at": "2026-12-01T08:30:14+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE9FSWFuMzBsUUExdTAyOENQMTVBRy0yR3RuSEpudXBXNjFKUHR3V3hvbDNJcjVZbVFVd2V6YTZadlo5UWdqTU5oT3NvN3RHTHptZnVuVHpEaGpoNnZ5aWdDZ21EbWp4NDR4a1pZQ1hPY3lGMEtiRk15Y2VFQTXSAYIBQVVfeXFMUGVTdERsMXFzT3dvcldlMVlKLW9vSzdrejZrSjVnNE9yNE5QNE9uLUJxSnJfcXpWUFBORmZTV3M3SHU5aUxsNXJlNjh5alhIQTdhWFEyYmpTZ1E5TU5VRGZfWWoweU1CTExhRU1NWV9ncFFxeWhKV0JGUm1Tak1iU09SZw?oc=5\" target=\"_blank\">Anthropic says cryptography standards are vulnerable, but it poses no immediate threat</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+   "fetched_at": "2026-12-04T04:55:06+00:00"
+  },
+  {
+   "id": "web-984-233d302f23",
+   "source_id": "36kr",
+   "source_name": "36氪",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.8,
+   "title": "亚马逊爆更智能体全家桶，新模型、新芯片都来了，五大中国模型上桌 - 36氪",
+   "summary": "亚马逊爆更智能体全家桶，新模型、新芯片都来了，五大中国模型上桌 &nbsp;&nbsp; 36氪",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9vNENQdV9PX3JZQUlEV1RmM1ZKTTRHN3p3VEpLSzdHcGZ0Vm4zLTBLM3FxSHBUNERyVk5UZTVxSlVzamZqUG5seEpNbm9oUQ?oc=5",
+   "published_at": "2026-12-01T08:23:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "算力",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE9vNENQdV9PX3JZQUlEV1RmM1ZKTTRHN3p3VEpLSzdHcGZ0Vm4zLTBLM3FxSHBUNERyVk5UZTVxSlVzamZqUG5seEpNbm9oUQ?oc=5\" target=\"_blank\">亚马逊爆更智能体全家桶，新模型、新芯片都来了，五大中国模型上桌</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">36氪</font>",
+   "fetched_at": "2026-12-04T04:55:06+00:00"
+  },
+  {
+   "id": "web-49-dc7b9775a5",
+   "source_id": "news",
+   "source_name": "Comisión Económica para América Latina y el Caribe",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Countries in the Region Approved in Brazil the Digital and Artificial Intelligence Agenda for Latin America and the Caribbean (eLAC2028) - Comisión Económica para América Latina y el Caribe",
+   "summary": "Countries in the Region Approved in Brazil the Digital and Artificial Intelligence Agenda for Latin America and the Caribbean (eLAC2028) &nbsp;&nbsp; Comisión Económica para América Latina y el Caribe",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVV9qRXF5SVBSbHBBLVN1UHZxcTVWNkdtRUFuVjFuQno5M25UazBORm5ReFNVTmZhXy1iZUd1R0V1Z3FDQTAwX1dSMWJ0Z29Cd2phRzhoZHRaRWt4S01fRXNBSFZNbEo2TTZGOFBwN3paYTRaVmhqaE5YSm5FNnpNeEYzYmpkdWFkdDNidEtJYlRGbkotSmpLOUFWUXZPekc2blR0R0M4Z0F2VHVUb2RtQi1XWl82WW5ieWx4bVJPbm8?oc=5",
+   "published_at": "2026-12-01T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVV9qRXF5SVBSbHBBLVN1UHZxcTVWNkdtRUFuVjFuQno5M25UazBORm5ReFNVTmZhXy1iZUd1R0V1Z3FDQTAwX1dSMWJ0Z29Cd2phRzhoZHRaRWt4S01fRXNBSFZNbEo2TTZGOFBwN3paYTRaVmhqaE5YSm5FNnpNeEYzYmpkdWFkdDNidEtJYlRGbkotSmpLOUFWUXZPekc2blR0R0M4Z0F2VHVUb2RtQi1XWl82WW5ieWx4bVJPbm8?oc=5\" target=\"_blank\">Countries in the Region Approved in Brazil the Digital and Artificial Intelligence Agenda for Latin America and the Caribbean (eLAC2028)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Comisión Económica para América Latina y el Caribe</font>",
+   "fetched_at": "2026-12-04T04:55:06+00:00"
   }
  ]
 }
