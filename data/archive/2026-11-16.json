@@ -15387,6 +15387,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPUlRtemNSU3IzMm1USVBJTU5ZenN2a2VDQjlYVlktT1Q0SHBNZHk3TnlYMDlKRG5HU3ZDLXFxeHZoSENDbUI4ZnJRMjRUeWw2S1BCMTJBYjJiWjU1S3U3cFpVNjB3YnZGbWVETXRaTlE4RkdhQTJQcldqanVfSWRSYnNud29Pa2M5akFRQlR6V3lVdW1FVnFseXVoODRoaXRV?oc=5\" target=\"_blank\">AI Startup Dreamteam Raises Capital to Challenge Salesforce, SAP</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
    "fetched_at": "2026-11-27T13:21:12+00:00"
+  },
+  {
+   "id": "web-942-e3b95d10d1",
+   "source_id": "news",
+   "source_name": "中新经纬",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "美国AI专家：中国做AI大模型思路非常高明 AI会更多走向开源 - 中新经纬",
+   "summary": "美国AI专家：中国做AI大模型思路非常高明 AI会更多走向开源 &nbsp;&nbsp; 中新经纬",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLVTgyeHl5R0J6VTVZLXdjQ2VNQV9CbWNvUDEyVEltSFV5ek1FWVo4RlBFWm12amZEbzU2X0RMd2V1VGVRVTRLRDREMmpTYUJOdmhHMV9VV0pteHo0eEZpVGNmYlB5M1U?oc=5",
+   "published_at": "2026-11-16T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLVTgyeHl5R0J6VTVZLXdjQ2VNQV9CbWNvUDEyVEltSFV5ek1FWVo4RlBFWm12amZEbzU2X0RMd2V1VGVRVTRLRDREMmpTYUJOdmhHMV9VV0pteHo0eEZpVGNmYlB5M1U?oc=5\" target=\"_blank\">美国AI专家：中国做AI大模型思路非常高明 AI会更多走向开源</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中新经纬</font>",
+   "fetched_at": "2026-12-05T12:49:36+00:00"
   }
  ]
 }

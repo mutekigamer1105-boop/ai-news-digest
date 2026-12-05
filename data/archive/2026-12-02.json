@@ -8935,6 +8935,116 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxORjVxVkh3UTdJVWxzVGIwOGxDSVBaTjA1eWVQc1V6VEV1VUlDNWkyOEN1ZXpfeTVBS1dLdmtCSUJCcmpSSXNnUUlnS1RXR1RSSHhVaFFWNGg2MmViWUNzRkQyMHB5aE9CZS01VVJoWDlWd0tCdmJfMFRmUVJmQm04VUdRQ3l5Qi1QdDlXUC1iU0JpcFpSSVkxbDREbDJ2TUpBUDVkbGJHMFBGeTQ?oc=5\" target=\"_blank\">英伟达推出 AI 智能体“安全带”，OpenShell 免费开放给行业</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
    "fetched_at": "2026-12-04T04:55:06+00:00"
+  },
+  {
+   "id": "web-314-6f8660f7ff",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "en",
+   "source_credibility": 1.0,
+   "title": "Introducing GPT-6 Sol and Luna - OpenAI",
+   "summary": "Introducing GPT-6 Sol and Luna &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5",
+   "published_at": "2026-12-02T20:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5\" target=\"_blank\">Introducing GPT-6 Sol and Luna</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2026-12-05T12:49:36+00:00"
+  },
+  {
+   "id": "web-785-4c682110f8",
+   "source_id": "news",
+   "source_name": "shattered.io",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Kimbal Musk: Few AI Winners, 1 Merger Could Change It - shattered.io",
+   "summary": "Kimbal Musk: Few AI Winners, 1 Merger Could Change It &nbsp;&nbsp; shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XcjRkZEd1R1pJU3owS3E5OVFyazFVeHpTU2U1eVpJQW5teTR0c2Vydzg1R3BQeE45N193R1daTE9OT3dFclRxWmxJaUVSNGNpNWlhV1oxNGF3MnRXc3B3NnYtRGNadVd0NWM4TEhsWTRMc2lsVnVlMHphSzF6T1k?oc=5",
+   "published_at": "2026-12-02T10:35:37+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5XcjRkZEd1R1pJU3owS3E5OVFyazFVeHpTU2U1eVpJQW5teTR0c2Vydzg1R3BQeE45N193R1daTE9OT3dFclRxWmxJaUVSNGNpNWlhV1oxNGF3MnRXc3B3NnYtRGNadVd0NWM4TEhsWTRMc2lsVnVlMHphSzF6T1k?oc=5\" target=\"_blank\">Kimbal Musk: Few AI Winners, 1 Merger Could Change It</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">shattered.io</font>",
+   "fetched_at": "2026-12-05T12:49:36+00:00"
+  },
+  {
+   "id": "web-26-7826f86ff9",
+   "source_id": "news",
+   "source_name": "UNESCO",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Global consultations on education in the age of AI - UNESCO",
+   "summary": "Global consultations on education in the age of AI &nbsp;&nbsp; UNESCO",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX1lQN2NZVmEzZ0RXbUFfTkRYTEduTUxDbjVXU1R0WnpVQ1daZGV4T3ZzVGdfdGY0bVVDeWtWcWdaWTZteTVFN1V5U1J0TXpkQTFOTnY1VEdJWUpMaWtPRV9uTmpaQzVMSmZ0V0tnekRzQU1mbGFuWTkyTkdmT1RJVmt0dV90X28?oc=5",
+   "published_at": "2026-12-02T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQX1lQN2NZVmEzZ0RXbUFfTkRYTEduTUxDbjVXU1R0WnpVQ1daZGV4T3ZzVGdfdGY0bVVDeWtWcWdaWTZteTVFN1V5U1J0TXpkQTFOTnY1VEdJWUpMaWtPRV9uTmpaQzVMSmZ0V0tnekRzQU1mbGFuWTkyTkdmT1RJVmt0dV90X28?oc=5\" target=\"_blank\">Global consultations on education in the age of AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UNESCO</font>",
+   "fetched_at": "2026-12-05T12:49:36+00:00"
+  },
+  {
+   "id": "web-137-a8549f32fe",
+   "source_id": "news",
+   "source_name": "ABC News - Breaking News, Latest News and Videos",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "'Rogue' AI agent went haywire at tech company. The CEO is still 'bullish' on the technology - ABC News - Breaking News, Latest News and Videos",
+   "summary": "'Rogue' AI agent went haywire at tech company. The CEO is still 'bullish' on the technology &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZFFmb1kzMDlmOVBhcXh6aWJtd3c0WDdxaDFfQ05tdVJBZHJNRlFLSG1RYTRnb0N1a1d2SlQxbFJjYkRkQWJMUGhDYktmemhTVGFCSzQ3bHZURmZwMmpCbHI1MkhhQ3AwS3BKcE9mblhBVnNfWDRnVVBIX0tmMkJ6MVVOcnR1cXJmZWJJWThwSElKZUI4SmpLUnJLSdIBoAFBVV95cUxPMXFLMjFFOWJkUzlyTmJILWZ3UjhfdEZ2OXlzbGJEZVJwaklnc3dRZzQ4SV9lUDJBc0YxdjY0Z2xTaXNCV1VEcE85Q3BMVVY4Y2lFXzU5Wks0ZXB4c19rVG9TaTZNLUxqSkF2a002akx6ejFHbXVVOGRzc1c0UDZraXNaTzgtWmRzamFldi1zYU02ay1zRUN2X19qS005enZm?oc=5",
+   "published_at": "2026-12-02T06:05:12+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOZFFmb1kzMDlmOVBhcXh6aWJtd3c0WDdxaDFfQ05tdVJBZHJNRlFLSG1RYTRnb0N1a1d2SlQxbFJjYkRkQWJMUGhDYktmemhTVGFCSzQ3bHZURmZwMmpCbHI1MkhhQ3AwS3BKcE9mblhBVnNfWDRnVVBIX0tmMkJ6MVVOcnR1cXJmZWJJWThwSElKZUI4SmpLUnJLSdIBoAFBVV95cUxPMXFLMjFFOWJkUzlyTmJILWZ3UjhfdEZ2OXlzbGJEZVJwaklnc3dRZzQ4SV9lUDJBc0YxdjY0Z2xTaXNCV1VEcE85Q3BMVVY4Y2lFXzU5Wks0ZXB4c19rVG9TaTZNLUxqSkF2a002akx6ejFHbXVVOGRzc1c0UDZraXNaTzgtWmRzamFldi1zYU02ay1zRUN2X19qS005enZm?oc=5\" target=\"_blank\">'Rogue' AI agent went haywire at tech company. The CEO is still 'bullish' on the technology</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC News - Breaking News, Latest News and Videos</font>",
+   "fetched_at": "2026-12-05T12:49:36+00:00"
+  },
+  {
+   "id": "web-1046-f6a87026ea",
+   "source_id": "news",
+   "source_name": "新浪网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "英伟达推出 AI 智能体“安全带”，OpenShell 免费开放给行业 - 新浪网",
+   "summary": "英伟达推出 AI 智能体“安全带”，OpenShell 免费开放给行业 &nbsp;&nbsp; 新浪网",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80b3M5ZnlYRHRYODJzWFFLM2VUM3pzamFzaHhNcFZWMWFYTmpVUERhU1pIUS1xejd5VldDZEpzR05PRTQ1Zlk0TFQ5dFJZTURLNzlCUWlGWGxKbmxZUWctbmNBYkdqQ1NjNUp6b25TelUtNE1FZkI2RGlnOG95U1k?oc=5",
+   "published_at": "2026-12-02T01:34:24+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent",
+    "治理"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE80b3M5ZnlYRHRYODJzWFFLM2VUM3pzamFzaHhNcFZWMWFYTmpVUERhU1pIUS1xejd5VldDZEpzR05PRTQ1Zlk0TFQ5dFJZTURLNzlCUWlGWGxKbmxZUWctbmNBYkdqQ1NjNUp6b25TelUtNE1FZkI2RGlnOG95U1k?oc=5\" target=\"_blank\">英伟达推出 AI 智能体“安全带”，OpenShell 免费开放给行业</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪网</font>",
+   "fetched_at": "2026-12-05T12:49:36+00:00"
   }
  ]
 }

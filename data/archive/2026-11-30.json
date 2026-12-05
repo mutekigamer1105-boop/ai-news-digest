@@ -13081,6 +13081,49 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zbWpjczhRcXdNYjhyZ241OERTbEpzQl8xYXhYVzV3V2Q1NDBhNmpxXzREYjZqcUNhcjdNaEpaNlM4SDlKY2tRXzZ4dzV2Mmx3Q1BFMFNKSlFTWVhBdUFF?oc=5\" target=\"_blank\">AI智能体工程化实战：从谷歌挑战赛前三名拆解四个关键设计</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
    "fetched_at": "2026-12-03T03:20:13+00:00"
+  },
+  {
+   "id": "web-728-94e8da9458",
+   "source_id": "news",
+   "source_name": "Allen Institute for Artificial Intelligence",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "One week, four new tools to help researchers study and build AI | Ai2 - Allen Institute for Artificial Intelligence",
+   "summary": "One week, four new tools to help researchers study and build AI | Ai2 &nbsp;&nbsp; Allen Institute for Artificial Intelligence",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FQnZqVGR5SzBkTnRyWk5KT2dXMGlpbFExQVNpOWRuNmxJVS11LVpnQ1IxZFdHZ2RUelJPT0dGQ2MwQlpReUVVdjNZMWt4RDZpSkNR?oc=5",
+   "published_at": "2026-11-30T17:49:07+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FQnZqVGR5SzBkTnRyWk5KT2dXMGlpbFExQVNpOWRuNmxJVS11LVpnQ1IxZFdHZ2RUelJPT0dGQ2MwQlpReUVVdjNZMWt4RDZpSkNR?oc=5\" target=\"_blank\">One week, four new tools to help researchers study and build AI | Ai2</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Allen Institute for Artificial Intelligence</font>",
+   "fetched_at": "2026-12-05T12:49:36+00:00"
+  },
+  {
+   "id": "web-921-959de5f6fc",
+   "source_id": "news",
+   "source_name": "东方财富网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "是美国的11.9倍！中国AI大模型周调用量环比增近50%：DeepSeek单款模型达100万亿Token创历史新高，腾讯混元冲进前二 - 东方财富网",
+   "summary": "是美国的11.9倍！中国AI大模型周调用量环比增近50%：DeepSeek单款模型达100万亿Token创历史新高，腾讯混元冲进前二 &nbsp;&nbsp; 东方财富网",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02Vm9JcmtTSlREMnBLdnp6Z19KVThCdVhZTS1NSmFxeEpGRkN4bEoydmtrckd4LXoxUmZMUzVvUTlETFBaWWhZSWkyRVRhU0I1R1JWZndRX2dnc0kzSkp0eTFsVHY4QQ?oc=5",
+   "published_at": "2026-11-30T02:55:51+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE02Vm9JcmtTSlREMnBLdnp6Z19KVThCdVhZTS1NSmFxeEpGRkN4bEoydmtrckd4LXoxUmZMUzVvUTlETFBaWWhZSWkyRVRhU0I1R1JWZndRX2dnc0kzSkp0eTFsVHY4QQ?oc=5\" target=\"_blank\">是美国的11.9倍！中国AI大模型周调用量环比增近50%：DeepSeek单款模型达100万亿Token创历史新高，腾讯混元冲进前二</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富网</font>",
+   "fetched_at": "2026-12-05T12:49:36+00:00"
   }
  ]
 }

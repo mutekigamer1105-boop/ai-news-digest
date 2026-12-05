@@ -12314,6 +12314,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE9MZDQ0aF91RzQ2OV8zOWlpcWt5QzItZXgxeGpRTk8wWGZNZmRJX29DUE5nT0VaNEI5cXFkM2ZfSHcyNElHNEhB?oc=5\" target=\"_blank\">DeepSeek V5 Release Date: What We Know So Far</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fello AI</font>",
    "fetched_at": "2026-12-01T22:06:41+00:00"
+  },
+  {
+   "id": "web-928-54a5c79b46",
+   "source_id": "news",
+   "source_name": "财联社",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "DeepSeek开始“算细账”：AI大模型免费换流量的时代正在收尾 - 财联社",
+   "summary": "DeepSeek开始“算细账”：AI大模型免费换流量的时代正在收尾 &nbsp;&nbsp; 财联社",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9OZHYyQktjbXB5NWQ1OUdrYU1jRE1CVE1qcUxacHJXQXFGNTJyQkFheHJ2NEtZbWNud0dPWlNnSUVJbnkzSFo4MA?oc=5",
+   "published_at": "2026-11-27T15:22:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE9OZHYyQktjbXB5NWQ1OUdrYU1jRE1CVE1qcUxacHJXQXFGNTJyQkFheHJ2NEtZbWNud0dPWlNnSUVJbnkzSFo4MA?oc=5\" target=\"_blank\">DeepSeek开始“算细账”：AI大模型免费换流量的时代正在收尾</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">财联社</font>",
+   "fetched_at": "2026-12-05T12:49:36+00:00"
   }
  ]
 }

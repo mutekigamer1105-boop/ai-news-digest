@@ -14027,6 +14027,48 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUmlIbnlYcFpLN2d5cTlLc3NOQ3V2U0UtMTUwR2RsaXRCa25rMV9hRXF0ZXNlb0dsR2NjY0l4YV9FMF80M25uX2N1dEVCU044YTBYNW9tdWxhM21XTGN6UkUwejgtVlZiQnpjTmVpOFhKenpTUkJ2WUs0UHRMaWRqc0lZalZPa0M1azFtanpYSnAxZ2laNDV5Y2pmblYzeUQ4TDZ5MVViNzJueUk?oc=5\" target=\"_blank\">OPENAI 价格预测：营收增长依然是重点，但价格走势已变得脆弱</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">blockchain.news</font>",
    "fetched_at": "2026-11-28T12:36:33+00:00"
+  },
+  {
+   "id": "web-80-84b13b6eeb",
+   "source_id": "news",
+   "source_name": "The Independent",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Google says AI is about to pass a huge new threshold – and we need to prepare - The Independent",
+   "summary": "Google says AI is about to pass a huge new threshold – and we need to prepare &nbsp;&nbsp; The Independent",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObkxocjNuM3p4ZnFySklkeXhkeUZCWlhPV21GYk9uNkZlZC0yMHZkYzIteHJ3dXNsbmVCX2JnYlRINUE5Rlh6UDlFVFJBOGhxekw5ekozRFA3STJEM1ZFdGVNejQ0bG1OdFotckJiN1E1a2Noa1puUmtpcE5GU1MzUg?oc=5",
+   "published_at": "2026-11-20T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxObkxocjNuM3p4ZnFySklkeXhkeUZCWlhPV21GYk9uNkZlZC0yMHZkYzIteHJ3dXNsbmVCX2JnYlRINUE5Rlh6UDlFVFJBOGhxekw5ekozRFA3STJEM1ZFdGVNejQ0bG1OdFotckJiN1E1a2Noa1puUmtpcE5GU1MzUg?oc=5\" target=\"_blank\">Google says AI is about to pass a huge new threshold – and we need to prepare</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Independent</font>",
+   "fetched_at": "2026-12-05T12:49:36+00:00"
+  },
+  {
+   "id": "web-496-e0316ccfce",
+   "source_id": "news",
+   "source_name": "AP News",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Anthropic worker claims to have solved a Holy Grail of math problems with the help of AI - AP News",
+   "summary": "Anthropic worker claims to have solved a Holy Grail of math problems with the help of AI &nbsp;&nbsp; AP News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZl83aFlGaHFEUVczbnRQYTJCbmhiWUFic2RBN0JLeVJrUy1GOG5TZDRtSzVDQ3JzT1otb3dqZlQ0X1JXc0I3Wm1CMzB2Ul9MZGlGbFVvOHEyVlo4V1NxUU5sQ0FoMTNkTUJkaXlCSFYwcE5rZGtyb2hwTkNYcVNJcGtMSzdqRFlQejUzTjFuei1PX2ZPcU5ZRw?oc=5",
+   "published_at": "2026-11-20T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOZl83aFlGaHFEUVczbnRQYTJCbmhiWUFic2RBN0JLeVJrUy1GOG5TZDRtSzVDQ3JzT1otb3dqZlQ0X1JXc0I3Wm1CMzB2Ul9MZGlGbFVvOHEyVlo4V1NxUU5sQ0FoMTNkTUJkaXlCSFYwcE5rZGtyb2hwTkNYcVNJcGtMSzdqRFlQejUzTjFuei1PX2ZPcU5ZRw?oc=5\" target=\"_blank\">Anthropic worker claims to have solved a Holy Grail of math problems with the help of AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AP News</font>",
+   "fetched_at": "2026-12-05T12:49:36+00:00"
   }
  ]
 }
