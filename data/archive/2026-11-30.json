@@ -13124,6 +13124,29 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE02Vm9JcmtTSlREMnBLdnp6Z19KVThCdVhZTS1NSmFxeEpGRkN4bEoydmtrckd4LXoxUmZMUzVvUTlETFBaWWhZSWkyRVRhU0I1R1JWZndRX2dnc0kzSkp0eTFsVHY4QQ?oc=5\" target=\"_blank\">是美国的11.9倍！中国AI大模型周调用量环比增近50%：DeepSeek单款模型达100万亿Token创历史新高，腾讯混元冲进前二</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富网</font>",
    "fetched_at": "2026-12-05T12:49:36+00:00"
+  },
+  {
+   "id": "web-560-863235b4e4",
+   "source_id": "cnbc-tech",
+   "source_name": "CNBC Tech",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.85,
+   "title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets - CNBC",
+   "summary": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets &nbsp;&nbsp; CNBC",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUzhhQVJTY292aVpoZ3dZQ1Rib2h0NzVZcDQtbW0xZmpzU01qVk96WVJVOHl4a2Jwdm5pTDcycXp5eVQ4aE90dTdqcmdCM1hwMUFXZWE1SHdJcGVKYmF0Q0ZFY1F0b2ltSWRjOTVmT09DLXRPWWhJOC1USXBGMnhub0dUWkVFOXVsYWc?oc=5",
+   "published_at": "2026-11-30T07:20:26+00:00",
+   "author_handle": null,
+   "builder_id": "jensen-huang",
+   "builder_name": "Jensen Huang",
+   "tags": [
+    "AI",
+    "算力",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNUzhhQVJTY292aVpoZ3dZQ1Rib2h0NzVZcDQtbW0xZmpzU01qVk96WVJVOHl4a2Jwdm5pTDcycXp5eVQ4aE90dTdqcmdCM1hwMUFXZWE1SHdJcGVKYmF0Q0ZFY1F0b2ltSWRjOTVmT09DLXRPWWhJOC1USXBGMnhub0dUWkVFOXVsYWc?oc=5\" target=\"_blank\">Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+   "fetched_at": "2026-12-06T12:46:42+00:00"
   }
  ]
 }

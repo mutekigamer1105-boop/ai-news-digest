@@ -21,6 +21,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE9aVDg4WDBZNmNodDdNQlpycWhvYUU3aldNdERQQW9aeklFYmZ6T25ubWFVamx1R2pRUkQzUVowTXRLRjZ1Mjl1czZkOVdCRnBteVRBLWpnUmxEV3VYeVZYdzFTaGpGbTJFSmVINVBjV1JCUFhPTzFhNVJEYlY?oc=5\" target=\"_blank\">什么样的存储架构才是AI大模型时代的最佳选择?-华为企业业务</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Huawei Enterprise</font>",
    "fetched_at": "2026-10-27T09:28:56+00:00"
+  },
+  {
+   "id": "web-1194-cba4140aa9",
+   "source_id": "news",
+   "source_name": "news.qq.com",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "一周AIGC丨 OpenAI暂停字节跳动账户，Gemini自曝中文使用文心一言训练 - news.qq.com",
+   "summary": "一周AIGC丨 OpenAI暂停字节跳动账户，Gemini自曝中文使用文心一言训练 &nbsp;&nbsp; news.qq.com",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MR3lkNXI0Q0tlRXFLLWxDeEw4V202bjJkTUFfYmZwclR2SnpDTWJuUHYwYkstdzRHTDZYR2Y2Z0Qyb2l0ZEgwc01lTlJiVXhuYW5CTTZn?oc=5",
+   "published_at": "2023-12-18T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MR3lkNXI0Q0tlRXFLLWxDeEw4V202bjJkTUFfYmZwclR2SnpDTWJuUHYwYkstdzRHTDZYR2Y2Z0Qyb2l0ZEgwc01lTlJiVXhuYW5CTTZn?oc=5\" target=\"_blank\">一周AIGC丨 OpenAI暂停字节跳动账户，Gemini自曝中文使用文心一言训练</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">news.qq.com</font>",
+   "fetched_at": "2026-12-06T12:46:42+00:00"
   }
  ]
 }

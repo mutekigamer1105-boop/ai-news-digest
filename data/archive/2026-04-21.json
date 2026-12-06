@@ -85,6 +85,29 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1BMW9LbGZjdjh6MGJSMHd2WnJ6LVNFR0RSWUFnRVM4WDNoYlFEY1lkRTlXY252UklMVVhSbTF1QldHNUwwSFAxbnV5V0ZUZGxnZFFrRGdpNTN3T1g5QlR5cy1QYlBFbWdhY2tYWWo1UzgtUDBBZ3c?oc=5\" target=\"_blank\">ChatGPT 图像 2.0 现已上线</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
    "fetched_at": "2026-09-11T04:05:30+00:00"
+  },
+  {
+   "id": "web-1005-bf704105c2",
+   "source_id": "news",
+   "source_name": "华龙网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "涨十周后连降两周！全球AI大模型Token调用量遭遇逆转，谁在为AI算力涨价买单？ - 华龙网",
+   "summary": "涨十周后连降两周！全球AI大模型Token调用量遭遇逆转，谁在为AI算力涨价买单？ &nbsp;&nbsp; 华龙网",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11MHFsNWVpV3hocThzWUJTemw2bWYyNlZWdnZLcnJZUjg2d1poZUFlQ1JtcVBDSGxjbXhVVi1GZG1pb21nYVpySXp3ZGtwYjRadmhMNC03cWhrZ3BNb1dzdUJyNVJBc25UZzA4?oc=5",
+   "published_at": "2026-04-21T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "jensen-huang",
+   "builder_name": "Jensen Huang",
+   "tags": [
+    "AI",
+    "算力",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE11MHFsNWVpV3hocThzWUJTemw2bWYyNlZWdnZLcnJZUjg2d1poZUFlQ1JtcVBDSGxjbXhVVi1GZG1pb21nYVpySXp3ZGtwYjRadmhMNC03cWhrZ3BNb1dzdUJyNVJBc25UZzA4?oc=5\" target=\"_blank\">涨十周后连降两周！全球AI大模型Token调用量遭遇逆转，谁在为AI算力涨价买单？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">华龙网</font>",
+   "fetched_at": "2026-12-06T12:46:42+00:00"
   }
  ]
 }

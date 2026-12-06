@@ -14069,6 +14069,70 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOZl83aFlGaHFEUVczbnRQYTJCbmhiWUFic2RBN0JLeVJrUy1GOG5TZDRtSzVDQ3JzT1otb3dqZlQ0X1JXc0I3Wm1CMzB2Ul9MZGlGbFVvOHEyVlo4V1NxUU5sQ0FoMTNkTUJkaXlCSFYwcE5rZGtyb2hwTkNYcVNJcGtMSzdqRFlQejUzTjFuei1PX2ZPcU5ZRw?oc=5\" target=\"_blank\">Anthropic worker claims to have solved a Holy Grail of math problems with the help of AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AP News</font>",
    "fetched_at": "2026-12-05T12:49:36+00:00"
+  },
+  {
+   "id": "web-86-98989b39c4",
+   "source_id": "news",
+   "source_name": "Pan American Health Organization (PAHO)",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Artificial Intelligence for Health: New PAHO Publication Examines the Opportunities and Risks of Reinforcement Learning - Pan American Health Organization (PAHO)",
+   "summary": "Artificial Intelligence for Health: New PAHO Publication Examines the Opportunities and Risks of Reinforcement Learning &nbsp;&nbsp; Pan American Health Organization (PAHO)",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbUY5el9qNmZQa1hEV3hYcFdwQmdUcUNLVkpGMHd2QXlFTVRQUVJRS28tM0JxbVAzTHR2b2E1elUwRkh0UlZXbEZIVFoxMmpXZF9nX2VGS0dOOXFOMTg1TURLMHpwSmwxVkRhY3pDUDZUcE5ydXZqbk1lNEZybVVPWVdNZnBmcVBMVE9FbzVCbHFkdFN0N2Y1eXhoeWVCTDBGaXNxTnhnUG5jbXhnTmkzUy1oNjJZWGl0THc?oc=5",
+   "published_at": "2026-11-20T15:48:33+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQbUY5el9qNmZQa1hEV3hYcFdwQmdUcUNLVkpGMHd2QXlFTVRQUVJRS28tM0JxbVAzTHR2b2E1elUwRkh0UlZXbEZIVFoxMmpXZF9nX2VGS0dOOXFOMTg1TURLMHpwSmwxVkRhY3pDUDZUcE5ydXZqbk1lNEZybVVPWVdNZnBmcVBMVE9FbzVCbHFkdFN0N2Y1eXhoeWVCTDBGaXNxTnhnUG5jbXhnTmkzUy1oNjJZWGl0THc?oc=5\" target=\"_blank\">Artificial Intelligence for Health: New PAHO Publication Examines the Opportunities and Risks of Reinforcement Learning</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Pan American Health Organization (PAHO)</font>",
+   "fetched_at": "2026-12-06T12:46:42+00:00"
+  },
+  {
+   "id": "web-74-b6a10c0e01",
+   "source_id": "news",
+   "source_name": "Britannica",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "History of artificial intelligence | Dates, Advances, Alan Turing, ELIZA, & Facts - Britannica",
+   "summary": "History of artificial intelligence | Dates, Advances, Alan Turing, ELIZA, & Facts &nbsp;&nbsp; Britannica",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwMGMwd2UtbzRjeEMyZlR6Y0tHR3BUejFycGkxZm94RTN5SVk0aEY4OG1oZ2NwcE1sd29JQ1g0azJPamZ4Z01obTRpWTg0dGJkMGhZMW5hOHpxU2NuOWt4Ykk0SHJlQVBTeHptd3FxWTR6M2NxdzVPdw?oc=5",
+   "published_at": "2026-11-20T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBwMGMwd2UtbzRjeEMyZlR6Y0tHR3BUejFycGkxZm94RTN5SVk0aEY4OG1oZ2NwcE1sd29JQ1g0azJPamZ4Z01obTRpWTg0dGJkMGhZMW5hOHpxU2NuOWt4Ykk0SHJlQVBTeHptd3FxWTR6M2NxdzVPdw?oc=5\" target=\"_blank\">History of artificial intelligence | Dates, Advances, Alan Turing, ELIZA, & Facts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Britannica</font>",
+   "fetched_at": "2026-12-06T12:46:42+00:00"
+  },
+  {
+   "id": "web-1209-7a071dff35",
+   "source_id": "news",
+   "source_name": "Cryptopolitan",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "甲骨文称OpenAI项目不再依赖额外供应商协议 - Cryptopolitan",
+   "summary": "甲骨文称OpenAI项目不再依赖额外供应商协议 &nbsp;&nbsp; Cryptopolitan",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOb2pjX3QwMHM0RGVza3RwdTZDNkxobmotazZtc0F0X0s4LV9CTjlCelhGcjZmVVhBNHpUb1ZWcEJyMWdIemFjQ0VFTmdvT3NXdHVsYm5fQk1kUFdTemZWNUYySEhheVN6dXRDLVRNTUlWbFJuZE9YUFpMWTFwWDJoU245VTdaZw?oc=5",
+   "published_at": "2026-11-20T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOb2pjX3QwMHM0RGVza3RwdTZDNkxobmotazZtc0F0X0s4LV9CTjlCelhGcjZmVVhBNHpUb1ZWcEJyMWdIemFjQ0VFTmdvT3NXdHVsYm5fQk1kUFdTemZWNUYySEhheVN6dXRDLVRNTUlWbFJuZE9YUFpMWTFwWDJoU245VTdaZw?oc=5\" target=\"_blank\">甲骨文称OpenAI项目不再依赖额外供应商协议</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cryptopolitan</font>",
+   "fetched_at": "2026-12-06T12:46:42+00:00"
   }
  ]
 }

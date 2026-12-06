@@ -1,0 +1,26 @@
+{
+ "items": [
+  {
+   "id": "web-1188-d369945f7b",
+   "source_id": "news",
+   "source_name": "电子工程专辑",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI：GPT-4技术报告（中文版） - 电子工程专辑",
+   "summary": "OpenAI：GPT-4技术报告（中文版） &nbsp;&nbsp; 电子工程专辑",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXMXVFUkRwd19QVWhQT081WmlsY0dUU0p5Vlp0eHJCSTBZVXM5NTRmUFBzbXBna2VWZ2NJbFZXNGRxMUhwWEl0TGdFeXppb1AtdjVN?oc=5",
+   "published_at": "2023-03-17T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXMXVFUkRwd19QVWhQT081WmlsY0dUU0p5Vlp0eHJCSTBZVXM5NTRmUFBzbXBna2VWZ2NJbFZXNGRxMUhwWEl0TGdFeXppb1AtdjVN?oc=5\" target=\"_blank\">OpenAI：GPT-4技术报告（中文版）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">电子工程专辑</font>",
+   "fetched_at": "2026-12-06T12:46:42+00:00"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "items": [
+  {
+   "id": "web-1200-205239d220",
+   "source_id": "news",
+   "source_name": "新浪网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI尝试打破“中文房间悖论”，让AI创造语言并自发交流 - 新浪网",
+   "summary": "OpenAI尝试打破“中文房间悖论”，让AI创造语言并自发交流 &nbsp;&nbsp; 新浪网",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hck5WbUxVcmxNLWxmaHpRU1BaVDJ1S0VLM0RuZWxFT19JT25nd2lzdWl4VElvTm1LYUg1b2xkX05Sd20yTS1hRHJXa3JIRjhNS2hCRVh6VlIyeVlmekJjM09xTlZuNTdBNWZnRXdobGJOYXNZ?oc=5",
+   "published_at": "2017-03-18T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9hck5WbUxVcmxNLWxmaHpRU1BaVDJ1S0VLM0RuZWxFT19JT25nd2lzdWl4VElvTm1LYUg1b2xkX05Sd20yTS1hRHJXa3JIRjhNS2hCRVh6VlIyeVlmekJjM09xTlZuNTdBNWZnRXdobGJOYXNZ?oc=5\" target=\"_blank\">OpenAI尝试打破“中文房间悖论”，让AI创造语言并自发交流</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪网</font>",
+   "fetched_at": "2026-12-06T12:46:42+00:00"
+  }
+ ]
+}

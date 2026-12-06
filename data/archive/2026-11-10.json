@@ -14522,6 +14522,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1Xc1VyMDFnOFNOcEMzVjFnZG1CNk5lS1RXMU1TaFJLb2RMMDJMMnZYekJTU1RoMFhQSGpidFJkWl9SemNVSzBQMGc5UllnWFhGRHMwTkZDbndaMzI5OWVEMm5LTF9qQ2t3ZXd2TnRnMlRPQmxKakE?oc=5\" target=\"_blank\">推出 ChatGPT 商家功能</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
    "fetched_at": "2026-11-15T11:41:26+00:00"
+  },
+  {
+   "id": "web-318-a518c62dba",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "en",
+   "source_credibility": 1.0,
+   "title": "What affects chain-of-thought monitorability across the model lifecycle? - OpenAI",
+   "summary": "What affects chain-of-thought monitorability across the model lifecycle? &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94WGhhb0lDWkFmZEZTclZGOF9IZW82Zy1teF9pbmFGQm43cFBpdW1pRTdkU1NGSTJqU2R5a0FiMXZUbGFES09nVXNNTnJydUtIaHFISjJYMlJnSTJsR0F1a3VYWjRZTEFHenZOdnlTNXJQOGU1ZEIzTXAzdw?oc=5",
+   "published_at": "2026-11-10T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE94WGhhb0lDWkFmZEZTclZGOF9IZW82Zy1teF9pbmFGQm43cFBpdW1pRTdkU1NGSTJqU2R5a0FiMXZUbGFES09nVXNNTnJydUtIaHFISjJYMlJnSTJsR0F1a3VYWjRZTEFHenZOdnlTNXJQOGU1ZEIzTXAzdw?oc=5\" target=\"_blank\">What affects chain-of-thought monitorability across the model lifecycle?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2026-12-06T12:46:42+00:00"
   }
  ]
 }

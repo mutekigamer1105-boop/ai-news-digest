@@ -282,6 +282,27 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1JdVkwUnc1S1MwVWZ2bzVRUGFvM2FHcUY4UFlXN25XN2JIMnlmc0hDbDRPMXFfOXUtYnB2Rk9wcEIyVG9zV1piY3Zob0taMUpBSHJfRktHZDBuUFFCcmlCRENBNkJxRHVRc0E?oc=5\" target=\"_blank\">NASA Puts Google’s Gemma Large Language Model in Orbit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IEEE Spectrum</font>",
    "fetched_at": "2026-10-22T09:03:22+00:00"
+  },
+  {
+   "id": "web-1009-0710eb2443",
+   "source_id": "huxiu",
+   "source_name": "虎嗅",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.78,
+   "title": "Kimi K3发布两日用户请求量超预期暂停C端新用户订阅 - 虎嗅",
+   "summary": "Kimi K3发布两日用户请求量超预期暂停C端新用户订阅 &nbsp;&nbsp; 虎嗅",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CRlRlSkhwY3dOcktNaVZ4MWtvWE01Sl9iRDh5Z1A2bURWancxOGl0ejY4eS1wNThJbk9yVFdXNFB0YXN6YlhzWWQzM3pYcnE5dWZsbg?oc=5",
+   "published_at": "2026-07-23T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CRlRlSkhwY3dOcktNaVZ4MWtvWE01Sl9iRDh5Z1A2bURWancxOGl0ejY4eS1wNThJbk9yVFdXNFB0YXN6YlhzWWQzM3pYcnE5dWZsbg?oc=5\" target=\"_blank\">Kimi K3发布两日用户请求量超预期暂停C端新用户订阅</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">虎嗅</font>",
+   "fetched_at": "2026-12-06T12:46:42+00:00"
   }
  ]
 }

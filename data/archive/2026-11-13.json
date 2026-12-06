@@ -14488,6 +14488,29 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE92Q3RwTUMxSWZXLU10eExPWWx3ZmRDN2plWEdDV2ZsT1I5SS14c3RyLTVoQmhZc3V0S1RMNFcyRk1hUjdiNWhUaUxDSHNjVDFqYmdGTTFVXzU5NDRhcTQyUA?oc=5\" target=\"_blank\">AI智能体开发范式迁移：从Prompt到工作流编排</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
    "fetched_at": "2026-12-04T04:55:06+00:00"
+  },
+  {
+   "id": "web-1107-a68c4c16bc",
+   "source_id": "news",
+   "source_name": "CSDN",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "GitHub热榜观察：AI智能体与本地生成工具领跑开源生态 - CSDN",
+   "summary": "GitHub热榜观察：AI智能体与本地生成工具领跑开源生态 &nbsp;&nbsp; CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rTlltU2FvV0p4M0FvdmhZVEh3ZFFGQTlSSWtkQXRHd3EtTlJnUHA0bUxvZ2xtYlRwN0N6aGlJRjUxN3hnUThhRGJRb05sUEh0MTlOZ1ByYWtkSkQ5YTJn?oc=5",
+   "published_at": "2026-11-13T04:49:24+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rTlltU2FvV0p4M0FvdmhZVEh3ZFFGQTlSSWtkQXRHd3EtTlJnUHA0bUxvZ2xtYlRwN0N6aGlJRjUxN3hnUThhRGJRb05sUEh0MTlOZ1ByYWtkSkQ5YTJn?oc=5\" target=\"_blank\">GitHub热榜观察：AI智能体与本地生成工具领跑开源生态</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
+   "fetched_at": "2026-12-06T12:46:42+00:00"
   }
  ]
 }

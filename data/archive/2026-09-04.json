@@ -10910,6 +10910,29 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qdl83dEhsN2xYajVvWFJ3VTdhcy1KSVc4TlRnZzMwblIxSm1sZzIxLVBUTHk0YTQ0Z1hKWndubFhrNWs2VkFITWdGNmFCUlZBbzl2T0trZnF4VEtXMHljendXSQ?oc=5\" target=\"_blank\">OpenAI发布“地球最强大模型”GPT-6 AI的“iPhone时刻”来了吗？｜科技观察</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">封面新闻</font>",
    "fetched_at": "2026-10-24T08:32:00+00:00"
+  },
+  {
+   "id": "web-1138-1a59849499",
+   "source_id": "news",
+   "source_name": "富途牛牛",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "“欢迎进入AGI时代”！OpenAI发布GPT-6 Astra，10万GPU训练，网安能力首达“关键”级 - 富途牛牛",
+   "summary": "“欢迎进入AGI时代”！OpenAI发布GPT-6 Astra，10万GPU训练，网安能力首达“关键”级 &nbsp;&nbsp; 富途牛牛",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcXNaVW5RekRZSWtfN001NzJBalV3TDhUVzRHTDdwSjNsZFhOOVJjSHlKR3JLSjhLNTY5WGIwaDNSR2pjdF9KUXlZeXZ4UTdERDE1VGxlYW1TaEZXN2g5Ny1tblU4WTBfUXRyLWUxdzNFRDFvX2dhSG83dkZqRGhFeWFoMjc5OFlrM29VQnVqY01VZw?oc=5",
+   "published_at": "2026-09-04T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "算力",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPcXNaVW5RekRZSWtfN001NzJBalV3TDhUVzRHTDdwSjNsZFhOOVJjSHlKR3JLSjhLNTY5WGIwaDNSR2pjdF9KUXlZeXZ4UTdERDE1VGxlYW1TaEZXN2g5Ny1tblU4WTBfUXRyLWUxdzNFRDFvX2dhSG83dkZqRGhFeWFoMjc5OFlrM29VQnVqY01VZw?oc=5\" target=\"_blank\">“欢迎进入AGI时代”！OpenAI发布GPT-6 Astra，10万GPU训练，网安能力首达“关键”级</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">富途牛牛</font>",
+   "fetched_at": "2026-12-06T12:46:42+00:00"
   }
  ]
 }

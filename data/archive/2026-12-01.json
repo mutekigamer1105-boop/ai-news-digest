@@ -14453,6 +14453,71 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1oZ3FVYS1zc084UldyM3FWOGR3NTZaQ2ZKZVNUMW5pUnJnQmZLQTlrY2dzV1lnN3IyVExOamlJc2tFem0zbnlrWFZwR2RPREhlS2hDUmI0MUtqLVNJcVBESUJCcDF4MlhaS3dTaQ?oc=5\" target=\"_blank\">加快推进“人工智能+”，人工智能赋能新材料产业座谈会今召开</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">上海国际人才网</font>",
    "fetched_at": "2026-12-05T12:49:36+00:00"
+  },
+  {
+   "id": "web-509-8305938290",
+   "source_id": "techcrunch",
+   "source_name": "TechCrunch",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.95,
+   "title": "The unfolding Jensen Huang scandal: a timeline - TechCrunch",
+   "summary": "The unfolding Jensen Huang scandal: a timeline &nbsp;&nbsp; TechCrunch",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSU1xdFVQTmNaWERYWmc4c3YxOTU1SFo4TFR6QTdVOHpLYkp3Q0xYYWJhV3ZTNjFRUmQtMXhtZHdEOTZ1aVRIamRfQXhsWndKY0ZTLTJhVHZkdXhiWkJRVGd0R1hQc2ljY0loMUF6QnMtMEk2RVRNckZzRTA2dWU5MGx1RklBWmpscXlpVkV3d3FZX0NRMUd2TndJMXVtZEU5QzdkcQ?oc=5",
+   "published_at": "2026-12-01T23:45:58+00:00",
+   "author_handle": null,
+   "builder_id": "jensen-huang",
+   "builder_name": "Jensen Huang",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPSU1xdFVQTmNaWERYWmc4c3YxOTU1SFo4TFR6QTdVOHpLYkp3Q0xYYWJhV3ZTNjFRUmQtMXhtZHdEOTZ1aVRIamRfQXhsWndKY0ZTLTJhVHZkdXhiWkJRVGd0R1hQc2ljY0loMUF6QnMtMEk2RVRNckZzRTA2dWU5MGx1RklBWmpscXlpVkV3d3FZX0NRMUd2TndJMXVtZEU5QzdkcQ?oc=5\" target=\"_blank\">The unfolding Jensen Huang scandal: a timeline</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
+   "fetched_at": "2026-12-06T12:46:42+00:00"
+  },
+  {
+   "id": "web-710-8c22483ecd",
+   "source_id": "cnbc-tech",
+   "source_name": "CNBC Tech",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.85,
+   "title": "Amazon releases open-weight AI model as potential China crackdown looms - CNBC",
+   "summary": "Amazon releases open-weight AI model as potential China crackdown looms &nbsp;&nbsp; CNBC",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84V0RSemFkNk5DLWszNEo5eDN5Y19SV1dxdExhUG9pcXhNUFFhZ0NzWHhiNE5COHpSaG1TbGFHZlRFal9wWldqcXZjaVNRbE9KT3N6TlAtSC1obGVnVjBDaG5XckRKRHBmNmNhUy1PdThzQjkt?oc=5",
+   "published_at": "2026-12-01T17:45:01+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE84V0RSemFkNk5DLWszNEo5eDN5Y19SV1dxdExhUG9pcXhNUFFhZ0NzWHhiNE5COHpSaG1TbGFHZlRFal9wWldqcXZjaVNRbE9KT3N6TlAtSC1obGVnVjBDaG5XckRKRHBmNmNhUy1PdThzQjkt?oc=5\" target=\"_blank\">Amazon releases open-weight AI model as potential China crackdown looms</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+   "fetched_at": "2026-12-06T12:46:42+00:00"
+  },
+  {
+   "id": "web-240-2bf43b5716",
+   "source_id": "news",
+   "source_name": "Shopify",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "What Are Large Language Models? How LLMs Work and Where They’re Used - Shopify",
+   "summary": "What Are Large Language Models? How LLMs Work and Where They’re Used &nbsp;&nbsp; Shopify",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xZS1ZZ2gzZk8yS0N4V1hBUzFkYjZDRkUySi1mSGZLLUFGUUpPVGN5N0NOSWljU2pGRzVYUHlMd2hMMWl0T0xrN3FjNjdDT3B4M0lDcHU2bXRuckRXSVhDWHJhUQ?oc=5",
+   "published_at": "2026-12-01T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xZS1ZZ2gzZk8yS0N4V1hBUzFkYjZDRkUySi1mSGZLLUFGUUpPVGN5N0NOSWljU2pGRzVYUHlMd2hMMWl0T0xrN3FjNjdDT3B4M0lDcHU2bXRuckRXSVhDWHJhUQ?oc=5\" target=\"_blank\">What Are Large Language Models? How LLMs Work and Where They’re Used</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Shopify</font>",
+   "fetched_at": "2026-12-06T12:46:42+00:00"
   }
  ]
 }

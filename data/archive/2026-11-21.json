@@ -7424,6 +7424,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUC0yZjF6WXBxSTEzNUN5dTUxSG9heG1oRnRGTjJyVWN4dF9oMFg2VmR2UFF2dWFhTmMxMzM3MHlXN2xRSV9BdVdLaE1ncUxRR3hYbVFSWndYdW9PM09wcHp3eDV5aDFadFdVYXRpcnZJRF9WSkRuaTRNQXlxNmlZRVg0ME54SUhteC10czcyeUloTjY4ci1iWHZuUC1nM2NvSlN1WHNpdm1BQQ?oc=5\" target=\"_blank\">Covert underperformance on safety research tasks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
    "fetched_at": "2026-11-27T13:21:12+00:00"
+  },
+  {
+   "id": "web-1096-f195575dc6",
+   "source_id": "news",
+   "source_name": "alphaXiv",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "衡量 AI 智能体在多步骤网络攻击场景中的进展 - alphaXiv",
+   "summary": "衡量 AI 智能体在多步骤网络攻击场景中的进展 &nbsp;&nbsp; alphaXiv",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90RG5ya09MSHAxUlZ3M19TQ3pzYUdRVTVYT2loZHFuaVdqaUl0SFdqR0owOURUWVA1Y1Qtd1VwMGNlRlh2bG9iZzZ3U0kteEo2Q2NCYQ?oc=5",
+   "published_at": "2026-11-21T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE90RG5ya09MSHAxUlZ3M19TQ3pzYUdRVTVYT2loZHFuaVdqaUl0SFdqR0owOURUWVA1Y1Qtd1VwMGNlRlh2bG9iZzZ3U0kteEo2Q2NCYQ?oc=5\" target=\"_blank\">衡量 AI 智能体在多步骤网络攻击场景中的进展</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">alphaXiv</font>",
+   "fetched_at": "2026-12-06T12:46:42+00:00"
   }
  ]
 }
