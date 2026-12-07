@@ -13732,6 +13732,29 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOUnhsNEREUnBOdHpCV0JtdnBfc0g2Nmx1TnJiN2NMTGF4dklEMkwtX0FGVkJWZ2t4Wm9DejF3U29aRVdnUUFsUW1HN2ZWZWhEdFBBdzU5WS1NaXpqSXN3UG4waTVWRjBWR2FLU3p0YUFtenk2ZGM4ek85Mkd2eVFyd2VxV3FVemh5TVljZg?oc=5\" target=\"_blank\">In an AI era, PhDs will be more important than ever</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Times Higher Education</font>",
    "fetched_at": "2026-11-30T14:45:19+00:00"
+  },
+  {
+   "id": "web-991-f32e7bd96a",
+   "source_id": "news",
+   "source_name": "川观新闻",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "永信至诚AI大模型测评“数字风洞”护航AI应用安全落地 - 川观新闻",
+   "summary": "永信至诚AI大模型测评“数字风洞”护航AI应用安全落地 &nbsp;&nbsp; 川观新闻",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzNkNHMWFWZGFjWEtLU3l4ekxPYVpRTktmb3lKUnNEaGF3c0JkVHZsYzUtYmpvZnZpNFpVNVBab1BrMWZZZ2lTOTdid25ZUQ?oc=5",
+   "published_at": "2026-11-12T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型",
+    "治理"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzNkNHMWFWZGFjWEtLU3l4ekxPYVpRTktmb3lKUnNEaGF3c0JkVHZsYzUtYmpvZnZpNFpVNVBab1BrMWZZZ2lTOTdid25ZUQ?oc=5\" target=\"_blank\">永信至诚AI大模型测评“数字风洞”护航AI应用安全落地</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">川观新闻</font>",
+   "fetched_at": "2026-12-07T14:30:29+00:00"
   }
  ]
 }

@@ -87,6 +87,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5KejF1OUdvWlFBQWJoRGFsc3JEOHIwV2pzS0NheVJINzVDTlUyeFhNYVRaRjgwOE8xYTNRSXpBZElBNkM3YkZaNlJwZFNVWWlBVXFEUmlVd0VsUEZhYzhmTUpfMXFzV2VQa3dKanRwbzNCQVpKRjVIcnhINmh2WnM?oc=5\" target=\"_blank\">我在OpenAI修中文</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
    "fetched_at": "2026-10-17T08:09:48+00:00"
+  },
+  {
+   "id": "web-1162-8c6d8c721b",
+   "source_id": "news",
+   "source_name": "CSDN博客",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "GPT Image 2研究科学家陈博远：我在OpenAI修中文 - CSDN博客",
+   "summary": "GPT Image 2研究科学家陈博远：我在OpenAI修中文 &nbsp;&nbsp; CSDN博客",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vTnZRWGM2NkN6YVM2cmdQQzBqMld1ZjNJd2pLM3c0ZU00elltbklSdjItUkg5Z0FIdTlhZFRIb2FLMXRtczdGcXpOdHBwalR6eTF5anY3TnFoVlRFUzlOQjl5THc?oc=5",
+   "published_at": "2026-05-01T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vTnZRWGM2NkN6YVM2cmdQQzBqMld1ZjNJd2pLM3c0ZU00elltbklSdjItUkg5Z0FIdTlhZFRIb2FLMXRtczdGcXpOdHBwalR6eTF5anY3TnFoVlRFUzlOQjl5THc?oc=5\" target=\"_blank\">GPT Image 2研究科学家陈博远：我在OpenAI修中文</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN博客</font>",
+   "fetched_at": "2026-12-07T14:30:29+00:00"
   }
  ]
 }

@@ -303,6 +303,27 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CRlRlSkhwY3dOcktNaVZ4MWtvWE01Sl9iRDh5Z1A2bURWancxOGl0ejY4eS1wNThJbk9yVFdXNFB0YXN6YlhzWWQzM3pYcnE5dWZsbg?oc=5\" target=\"_blank\">Kimi K3发布两日用户请求量超预期暂停C端新用户订阅</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">虎嗅</font>",
    "fetched_at": "2026-12-06T12:46:42+00:00"
+  },
+  {
+   "id": "web-1140-a4e643eede",
+   "source_id": "news",
+   "source_name": "36Kr",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "Claude语音重大升级 支持11种语言却无中文支持 最新AI语音功能解读 - 36Kr",
+   "summary": "Claude语音重大升级 支持11种语言却无中文支持 最新AI语音功能解读 &nbsp;&nbsp; 36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11UmdRSC00NFdJOG5hcXFCeXVPNGJmT3VPSXJESHRlbUduMGoxNFlVZVpta1lBZUVFanB6S3JUZmVQeEVUb2c4NU1vTHE1MklaNmdF?oc=5",
+   "published_at": "2026-07-23T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE11UmdRSC00NFdJOG5hcXFCeXVPNGJmT3VPSXJESHRlbUduMGoxNFlVZVpta1lBZUVFanB6S3JUZmVQeEVUb2c4NU1vTHE1MklaNmdF?oc=5\" target=\"_blank\">Claude语音重大升级 支持11种语言却无中文支持 最新AI语音功能解读</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">36Kr</font>",
+   "fetched_at": "2026-12-07T14:30:29+00:00"
   }
  ]
 }

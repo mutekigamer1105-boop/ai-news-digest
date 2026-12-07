@@ -10208,6 +10208,93 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5RblQycUhUWFB0ekRnOXpvMzdtdk1sM253SjhzZU5tYm53eXZOTEJZbzcwaGJfTk1WTF9QVDRVODh2RUtDQTBzSWdTRkJRdkhESDRfNHo1MldHQVY2Wi0ta2xVWjlLbWt1bFVpQllSZC0yRDVXVlY3aG5n?oc=5\" target=\"_blank\">Sierra completes 3 months of work in 2 days with Codex</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
    "fetched_at": "2026-12-06T12:46:42+00:00"
+  },
+  {
+   "id": "web-1209-2095cc3a30",
+   "source_id": "news",
+   "source_name": "blockchain.news",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "Sierra在2天内利用OpenAI Codex完成3个月的工作 - blockchain.news",
+   "summary": "Sierra在2天内利用OpenAI Codex完成3个月的工作 &nbsp;&nbsp; blockchain.news",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51Z1haWVF4NUZQaXFwc0pjYk9EbHdHTG5oR3ROQVFGVG81Ul9iY2VtTE41UEs2MmtBQ3dQazdDTWtaUzZPMDh5bkhTRm80Wk9GLTJPUkV5RDNOVnBLNjFMUUl5dDk0WFpfNmdKWG03dUFLZjg?oc=5",
+   "published_at": "2026-12-04T23:52:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE51Z1haWVF4NUZQaXFwc0pjYk9EbHdHTG5oR3ROQVFGVG81Ul9iY2VtTE41UEs2MmtBQ3dQazdDTWtaUzZPMDh5bkhTRm80Wk9GLTJPUkV5RDNOVnBLNjFMUUl5dDk0WFpfNmdKWG03dUFLZjg?oc=5\" target=\"_blank\">Sierra在2天内利用OpenAI Codex完成3个月的工作</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">blockchain.news</font>",
+   "fetched_at": "2026-12-07T14:30:29+00:00"
+  },
+  {
+   "id": "web-242-b8d3f95106",
+   "source_id": "news",
+   "source_name": "Nature",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "LLM-enabled appendicitis probability estimation from emergency department reports: a multicenter validation and reader study - Nature",
+   "summary": "LLM-enabled appendicitis probability estimation from emergency department reports: a multicenter validation and reader study &nbsp;&nbsp; Nature",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HcmpiRUVaZ01SQWx0YjRWVVRWUVRvT1ozb1NRdGlVRFl5MXpxdm44TjJjeXUtRFRManhSSlp3WTFTUHpDZy1Nend0Rk9obzdFZWF1M0FKTjdoVHpIOTNB?oc=5",
+   "published_at": "2026-12-04T15:19:38+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HcmpiRUVaZ01SQWx0YjRWVVRWUVRvT1ozb1NRdGlVRFl5MXpxdm44TjJjeXUtRFRManhSSlp3WTFTUHpDZy1Nend0Rk9obzdFZWF1M0FKTjdoVHpIOTNB?oc=5\" target=\"_blank\">LLM-enabled appendicitis probability estimation from emergency department reports: a multicenter validation and reader study</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nature</font>",
+   "fetched_at": "2026-12-07T14:30:29+00:00"
+  },
+  {
+   "id": "web-740-4e3b2f5124",
+   "source_id": "news",
+   "source_name": "shattered.io",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "DeepSeek Open-Source Models: 3 Risk Levels, 4 Red Lines - shattered.io",
+   "summary": "DeepSeek Open-Source Models: 3 Risk Levels, 4 Red Lines &nbsp;&nbsp; shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQldHYVVjN3ZpSmFlRjl5UmJRM0V2QkszbmtDU0t1ZndrWjFyX0x2MXhITGlqWk14Ulh6T2FjeWJJUFVraGs0b3VGX0l5dmdRY2NOdTB4YWhjMGpSUVQzWS1sd1pRVWp1VHVPaHRjbXFYRHFNckFRTE5mS3JaXzRWZWhNd1I5MGxkZWc?oc=5",
+   "published_at": "2026-12-04T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQQldHYVVjN3ZpSmFlRjl5UmJRM0V2QkszbmtDU0t1ZndrWjFyX0x2MXhITGlqWk14Ulh6T2FjeWJJUFVraGs0b3VGX0l5dmdRY2NOdTB4YWhjMGpSUVQzWS1sd1pRVWp1VHVPaHRjbXFYRHFNckFRTE5mS3JaXzRWZWhNd1I5MGxkZWc?oc=5\" target=\"_blank\">DeepSeek Open-Source Models: 3 Risk Levels, 4 Red Lines</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">shattered.io</font>",
+   "fetched_at": "2026-12-07T14:30:29+00:00"
+  },
+  {
+   "id": "web-1112-c3bb9406c2",
+   "source_id": "news",
+   "source_name": "Financial Times Chinese",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI与Anthropic披露信息引发美国加密技术警告 - Financial Times Chinese",
+   "summary": "OpenAI与Anthropic披露信息引发美国加密技术警告 &nbsp;&nbsp; Financial Times Chinese",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sNTRpTTg5R0xDaUtkLU5DMzlfSUFYdHdmSi1mcnlETTFQUzhQd09MOXJsOWV0RTNyUU9kTXppdHJVQzNQMFlJaExKZ3ZxWEYxYVB4SG95am02ZmlLRExIY2dxYUtSZTdBSU9MdU1wNW96b0N2WHpVeVk2YlY1TE0?oc=5",
+   "published_at": "2026-12-04T01:22:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1sNTRpTTg5R0xDaUtkLU5DMzlfSUFYdHdmSi1mcnlETTFQUzhQd09MOXJsOWV0RTNyUU9kTXppdHJVQzNQMFlJaExKZ3ZxWEYxYVB4SG95am02ZmlLRExIY2dxYUtSZTdBSU9MdU1wNW96b0N2WHpVeVk2YlY1TE0?oc=5\" target=\"_blank\">OpenAI与Anthropic披露信息引发美国加密技术警告</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times Chinese</font>",
+   "fetched_at": "2026-12-07T14:30:29+00:00"
   }
  ]
 }

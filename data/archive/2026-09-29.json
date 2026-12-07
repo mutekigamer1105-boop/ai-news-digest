@@ -14552,6 +14552,29 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LckxXMFFleEJGYWUxaGRYRUxSSWdISnd2aFNNUURGRFZ3M3dYUXFnSHpfdEp5YXB3NDg1UHhGdHh3cGpWSjJFTE0wb3BSX2w4dHdYZ0lWaTQzSGc?oc=5\" target=\"_blank\">Large Language Models in Radiology Workflow: Refinement of Differential Diagnosis—An Early Career Perspective</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">RSNA Journals</font>",
    "fetched_at": "2026-11-21T11:55:58+00:00"
+  },
+  {
+   "id": "web-1117-179b3bceaa",
+   "source_id": "news",
+   "source_name": "DW.com",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI因安全隐患暂缓发布新模型 - DW.com",
+   "summary": "OpenAI因安全隐患暂缓发布新模型 &nbsp;&nbsp; DW.com",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPd3V6UXRiNC0zeVg1U2RfeFY3LU5nd01DZ0stbW5XZDV4bGg1c21nUGpJc09RUUdJeEtuN1hBcVNwT1B0X1JBeU0zME1Ud3dWWU9mVmxXLVZTSE1yRVhVemMzUktXRU5KUzB0RnlIa21ZQ0hUY3h5QXRHcVdVT1phQTNVek1yYUdxWTFEamlOR0k3dHljbmUxQjZpZHNDTTdnZDJ2cTJTSHJ6cmh0Q2ItTzVORExmUUNOTEk3aE80NW5POUo1Q1gwdmVDM1hESGJyYnJxZTV0SnZBcHpHWFg3dA?oc=5",
+   "published_at": "2026-09-29T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型",
+    "治理"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxPd3V6UXRiNC0zeVg1U2RfeFY3LU5nd01DZ0stbW5XZDV4bGg1c21nUGpJc09RUUdJeEtuN1hBcVNwT1B0X1JBeU0zME1Ud3dWWU9mVmxXLVZTSE1yRVhVemMzUktXRU5KUzB0RnlIa21ZQ0hUY3h5QXRHcVdVT1phQTNVek1yYUdxWTFEamlOR0k3dHljbmUxQjZpZHNDTTdnZDJ2cTJTSHJ6cmh0Q2ItTzVORExmUUNOTEk3aE80NW5POUo1Q1gwdmVDM1hESGJyYnJxZTV0SnZBcHpHWFg3dA?oc=5\" target=\"_blank\">OpenAI因安全隐患暂缓发布新模型</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DW.com</font>",
+   "fetched_at": "2026-12-07T14:30:29+00:00"
   }
  ]
 }

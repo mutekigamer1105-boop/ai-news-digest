@@ -12952,6 +12952,50 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQQldHYVVjN3ZpSmFlRjl5UmJRM0V2QkszbmtDU0t1ZndrWjFyX0x2MXhITGlqWk14Ulh6T2FjeWJJUFVraGs0b3VGX0l5dmdRY2NOdTB4YWhjMGpSUVQzWS1sd1pRVWp1VHVPaHRjbXFYRHFNckFRTE5mS3JaXzRWZWhNd1I5MGxkZWc?oc=5\" target=\"_blank\">DeepSeek Open-Source Models: 3 Risk Levels, 4 Red Lines</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">shattered.io</font>",
    "fetched_at": "2026-12-06T12:46:42+00:00"
+  },
+  {
+   "id": "web-719-c865336c87",
+   "source_id": "news",
+   "source_name": "Allen Institute for Artificial Intelligence",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model | Ai2 - Allen Institute for Artificial Intelligence",
+   "summary": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model | Ai2 &nbsp;&nbsp; Allen Institute for Artificial Intelligence",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB3d0NOSkZBeVRiQUxDSTFXejhwUHBSbDQtZ1Y2czNBSmlVQi1pWjJzeS13ZWsxUHphLXBfX0M3YW9RSG53V1E?oc=5",
+   "published_at": "2026-12-03T16:57:44+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTFB3d0NOSkZBeVRiQUxDSTFXejhwUHBSbDQtZ1Y2czNBSmlVQi1pWjJzeS13ZWsxUHphLXBfX0M3YW9RSG53V1E?oc=5\" target=\"_blank\">Molmo 3: Bringing 3D understanding and grounding to an open vision-language model | Ai2</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Allen Institute for Artificial Intelligence</font>",
+   "fetched_at": "2026-12-07T14:30:29+00:00"
+  },
+  {
+   "id": "web-934-394283d49f",
+   "source_id": "news",
+   "source_name": "zqrb.cn",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "推动AI大模型和现有产品结合 麦迪科技多方着手改善业绩 - zqrb.cn",
+   "summary": "推动AI大模型和现有产品结合 麦迪科技多方着手改善业绩 &nbsp;&nbsp; zqrb.cn",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00MGF4dXNUSTNtQ3pCRjRHeHV3V0d6OTN0WjRPZHBLVHZHVUxYOHFNWmg3NHJockZSWDNUU2t3bTB6b1R2amdQYlIwQWdUWFprbjRCalJKd0lDMS0zejA5LXMwandPdGZMNXZIOXNR?oc=5",
+   "published_at": "2026-12-03T14:04:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE00MGF4dXNUSTNtQ3pCRjRHeHV3V0d6OTN0WjRPZHBLVHZHVUxYOHFNWmg3NHJockZSWDNUU2t3bTB6b1R2amdQYlIwQWdUWFprbjRCalJKd0lDMS0zejA5LXMwandPdGZMNXZIOXNR?oc=5\" target=\"_blank\">推动AI大模型和现有产品结合 麦迪科技多方着手改善业绩</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">zqrb.cn</font>",
+   "fetched_at": "2026-12-07T14:30:29+00:00"
   }
  ]
 }
