@@ -9131,6 +9131,53 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQdGllVTlCTGx2cmRPdy1pcktyenhyaHZXOHIwOHhNWm1JbWtUVWJ0Uy1LcFZzeFIzckhUb05YZUxZaUpXNDNQeE5JYlpBX0VDZ3VxaXNWMU1UNWdwb3hFa2Q5YS02cV9TUm9nUzdiQmhJWXNObWdRX3pOSXdGRFFqZ0xyS1pYa1FFT212Q1YwaHFrNzZnbDE3MmVoYzJ4Zw?oc=5\" target=\"_blank\">Human Intelligence in an Age of Artificial Intelligence</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Middlebury</font>",
    "fetched_at": "2026-12-07T14:30:29+00:00"
+  },
+  {
+   "id": "web-14-613362618a",
+   "source_id": "news",
+   "source_name": "Yahoo Finance",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "This Artificial Intelligence (AI) Stock Is the Key to the AI Trade, According to Jim Cramer (Hint: It's Not Nvidia) - Yahoo Finance",
+   "summary": "This Artificial Intelligence (AI) Stock Is the Key to the AI Trade, According to Jim Cramer (Hint: It's Not Nvidia) &nbsp;&nbsp; Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRmFlLVlNVTBWWHpveV9zRXJ1X0RtVXlTZF92elB5cENRU1l1a0NHSDI0YS10aGRVaWh4TGswdllxMGhLM2ZvbWJBVEN0aGM5ZXFPZFNfZFJKNlMwY0xwd21BeEdfSHU2ak50UkJVRjVyZEdIaElrSjJSOHAycHRzdTNwbG9jWlpMckszNWFkZzh5bUUwbUZyelBXbkg3QTdIQ2c?oc=5",
+   "published_at": "2026-12-02T10:35:02+00:00",
+   "author_handle": null,
+   "builder_id": "jensen-huang",
+   "builder_name": "Jensen Huang",
+   "tags": [
+    "AI",
+    "算力"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPRmFlLVlNVTBWWHpveV9zRXJ1X0RtVXlTZF92elB5cENRU1l1a0NHSDI0YS10aGRVaWh4TGswdllxMGhLM2ZvbWJBVEN0aGM5ZXFPZFNfZFJKNlMwY0xwd21BeEdfSHU2ak50UkJVRjVyZEdIaElrSjJSOHAycHRzdTNwbG9jWlpMckszNWFkZzh5bUUwbUZyelBXbkg3QTdIQ2c?oc=5\" target=\"_blank\">This Artificial Intelligence (AI) Stock Is the Key to the AI Trade, According to Jim Cramer (Hint: It's Not Nvidia)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+   "fetched_at": "2026-12-08T15:03:23+00:00"
+  },
+  {
+   "id": "web-1101-328229a7c0",
+   "source_id": "news",
+   "source_name": "新浪网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "英伟达推出AI 智能体“安全带”，OpenShell 免费开放给行业|NVIDIA GTC|IT之家|推理|模型|贾斯廷 - 新浪网",
+   "summary": "英伟达推出AI 智能体“安全带”，OpenShell 免费开放给行业|NVIDIA GTC|IT之家|推理|模型|贾斯廷 &nbsp;&nbsp; 新浪网",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMlplR2I0SUtJbHkzQkFGeG5fY212cWxHTnFlbjNxUDFpUVlVOVBSTzBWeGhBZ21XRHRYX0M5UlcxY2dMYmdzS25rc3haOXpkSy1iWGhDU3N6aUgxWjN1ZGxLT3JUQmNWdER0d3lIRElrUHJQT3l1YS1BQURaY3RvXzY2ZHRwSDlHNXpr?oc=5",
+   "published_at": "2026-12-02T01:34:24+00:00",
+   "author_handle": null,
+   "builder_id": "jensen-huang",
+   "builder_name": "Jensen Huang",
+   "tags": [
+    "AI",
+    "算力",
+    "模型",
+    "Agent",
+    "治理"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMlplR2I0SUtJbHkzQkFGeG5fY212cWxHTnFlbjNxUDFpUVlVOVBSTzBWeGhBZ21XRHRYX0M5UlcxY2dMYmdzS25rc3haOXpkSy1iWGhDU3N6aUgxWjN1ZGxLT3JUQmNWdER0d3lIRElrUHJQT3l1YS1BQURaY3RvXzY2ZHRwSDlHNXpr?oc=5\" target=\"_blank\">英伟达推出AI 智能体“安全带”，OpenShell 免费开放给行业|NVIDIA GTC|IT之家|推理|模型|贾斯廷</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪网</font>",
+   "fetched_at": "2026-12-08T15:03:23+00:00"
   }
  ]
 }

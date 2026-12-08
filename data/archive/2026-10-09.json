@@ -7170,6 +7170,29 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tVTJ4OHltYXZ4OEZpVjhzMUVQQzBUMUplbWtldkx5X1MwVEVwcUNfb0hWV0dGUlg3d2pxa0dXZHk3OTczalFBc083NFhLbHZKTEhMTEpVLTJ6b3V4NWxLNmVYMEs?oc=5\" target=\"_blank\">The Future of Large Language Models</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AIMultiple</font>",
    "fetched_at": "2026-11-01T10:55:34+00:00"
+  },
+  {
+   "id": "web-997-8176b45ad8",
+   "source_id": "news",
+   "source_name": "Baidu AI Cloud",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "Grok：新一代AI大模型的架构解析与应用实践 - Baidu AI Cloud",
+   "summary": "Grok：新一代AI大模型的架构解析与应用实践 &nbsp;&nbsp; Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tV0ZGaVJnU0tOcEY3UnA1Q3phTlZiUkI5YUJTWG5PLThPTzZnd1VOVUEtZnREdjdBWUZsTGNPMjZaUk9HTDBxMGJoVlp3UTVOdkxneHBMc08xTUE?oc=5",
+   "published_at": "2026-10-09T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "elon-musk",
+   "builder_name": "Elon Musk",
+   "tags": [
+    "AI",
+    "算力",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tV0ZGaVJnU0tOcEY3UnA1Q3phTlZiUkI5YUJTWG5PLThPTzZnd1VOVUEtZnREdjdBWUZsTGNPMjZaUk9HTDBxMGJoVlp3UTVOdkxneHBMc08xTUE?oc=5\" target=\"_blank\">Grok：新一代AI大模型的架构解析与应用实践</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
+   "fetched_at": "2026-12-08T15:03:23+00:00"
   }
  ]
 }

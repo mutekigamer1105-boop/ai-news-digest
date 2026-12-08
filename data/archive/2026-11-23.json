@@ -13576,6 +13576,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5zaXRWT25VRVcyM1NtbmRta1dHZWJZcHlKS1NPWUNmemJLZGxPd3lPRVlxc1ZfY0VuZXNuRm14Y015Vl9IMWNfc2Nsb0gxckNXR2UwcGRPN1RtTXZYWklKeWNIWEhtbUV5SUxpelJFYzc0eWZh?oc=5\" target=\"_blank\">Anthropic shares gain 17% on first day of trading after record IPO</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBS News</font>",
    "fetched_at": "2026-12-06T12:46:42+00:00"
+  },
+  {
+   "id": "web-759-55756a14f0",
+   "source_id": "news",
+   "source_name": "Android Police",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "I still can't use Google's best Gemini model on my $20 AI Pro plan - Android Police",
+   "summary": "I still can't use Google's best Gemini model on my $20 AI Pro plan &nbsp;&nbsp; Android Police",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd3NuYjk4c1gzakFBdlIzT1NKa0ltN3lsYUV0QmpqRUo5anlqeE9LcEdFTjI5WUJqWlNYc21WQ1AzNFY5Nk5sX3Q5bzJFVVdkMXo1YjJfSURod1ZObkVFMnRmV1VIdHF6S09MbDhadF9jbDM3TUNHdW9hWEFJMk8xT2JUTkZKWHg5WjQ2Uld3?oc=5",
+   "published_at": "2026-11-23T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "demis-hassabis",
+   "builder_name": "Demis Hassabis",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQd3NuYjk4c1gzakFBdlIzT1NKa0ltN3lsYUV0QmpqRUo5anlqeE9LcEdFTjI5WUJqWlNYc21WQ1AzNFY5Nk5sX3Q5bzJFVVdkMXo1YjJfSURod1ZObkVFMnRmV1VIdHF6S09MbDhadF9jbDM3TUNHdW9hWEFJMk8xT2JUTkZKWHg5WjQ2Uld3?oc=5\" target=\"_blank\">I still can't use Google's best Gemini model on my $20 AI Pro plan</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Android Police</font>",
+   "fetched_at": "2026-12-08T15:03:23+00:00"
   }
  ]
 }

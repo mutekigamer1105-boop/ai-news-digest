@@ -15409,6 +15409,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLVTgyeHl5R0J6VTVZLXdjQ2VNQV9CbWNvUDEyVEltSFV5ek1FWVo4RlBFWm12amZEbzU2X0RMd2V1VGVRVTRLRDREMmpTYUJOdmhHMV9VV0pteHo0eEZpVGNmYlB5M1U?oc=5\" target=\"_blank\">美国AI专家：中国做AI大模型思路非常高明 AI会更多走向开源</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中新经纬</font>",
    "fetched_at": "2026-12-05T12:49:36+00:00"
+  },
+  {
+   "id": "web-674-36bfb54350",
+   "source_id": "news",
+   "source_name": "Fortune",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "AI startup Numa raises $45 million to help car dealerships leave the paperwork behind - Fortune",
+   "summary": "AI startup Numa raises $45 million to help car dealerships leave the paperwork behind &nbsp;&nbsp; Fortune",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVlJ3NXVBM3dkMnZYQjVpbU4zMGtlMjVzZmdmcmpLYVVwRWRtYUNxQ1JHaUhxeS1uSXJUZks2Y0xFSDMxM2dORUlzcDNTMWY4SHdsNlZMeU5uT3AtVHZnNl9OT3JGX0ZxSU9feHhIQmlWbEI3T01WQURzRi1tdWpjbmdESTl4V3hsb3hPVg?oc=5",
+   "published_at": "2026-11-16T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "融资"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOVlJ3NXVBM3dkMnZYQjVpbU4zMGtlMjVzZmdmcmpLYVVwRWRtYUNxQ1JHaUhxeS1uSXJUZks2Y0xFSDMxM2dORUlzcDNTMWY4SHdsNlZMeU5uT3AtVHZnNl9OT3JGX0ZxSU9feHhIQmlWbEI3T01WQURzRi1tdWpjbmdESTl4V3hsb3hPVg?oc=5\" target=\"_blank\">AI startup Numa raises $45 million to help car dealerships leave the paperwork behind</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fortune</font>",
+   "fetched_at": "2026-12-08T15:03:23+00:00"
   }
  ]
 }

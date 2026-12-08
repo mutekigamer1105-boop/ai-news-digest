@@ -10295,6 +10295,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1sNTRpTTg5R0xDaUtkLU5DMzlfSUFYdHdmSi1mcnlETTFQUzhQd09MOXJsOWV0RTNyUU9kTXppdHJVQzNQMFlJaExKZ3ZxWEYxYVB4SG95am02ZmlLRExIY2dxYUtSZTdBSU9MdU1wNW96b0N2WHpVeVk2YlY1TE0?oc=5\" target=\"_blank\">OpenAI与Anthropic披露信息引发美国加密技术警告</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times Chinese</font>",
    "fetched_at": "2026-12-07T14:30:29+00:00"
+  },
+  {
+   "id": "web-712-d681182ce6",
+   "source_id": "news",
+   "source_name": "Yahoo Finance",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "China’s MiniMax surges after release of new M4 AI model - Yahoo Finance",
+   "summary": "China’s MiniMax surges after release of new M4 AI model &nbsp;&nbsp; Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNWI4ZWhYY1g4cVBEbWtnN2dZTTVBWVd3dnEzTklVMlI2N0FqRDQ3ZEZFYlg4VjJtWU55Z0Rrc2FoQlliMnVtbDM4T2VfOHQ5MVI2NTMxWlhYU3lCQmpPUGFjWE03RlhzaG1WVXpLNUwyam5QVnlzT0VfQk9TYWZydXM3dkJnTURKOHJfYTBKS3pKWUM1ZFdJMEdBZw?oc=5",
+   "published_at": "2026-12-04T04:01:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNNWI4ZWhYY1g4cVBEbWtnN2dZTTVBWVd3dnEzTklVMlI2N0FqRDQ3ZEZFYlg4VjJtWU55Z0Rrc2FoQlliMnVtbDM4T2VfOHQ5MVI2NTMxWlhYU3lCQmpPUGFjWE03RlhzaG1WVXpLNUwyam5QVnlzT0VfQk9TYWZydXM3dkJnTURKOHJfYTBKS3pKWUM1ZFdJMEdBZw?oc=5\" target=\"_blank\">China’s MiniMax surges after release of new M4 AI model</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+   "fetched_at": "2026-12-08T15:03:23+00:00"
   }
  ]
 }

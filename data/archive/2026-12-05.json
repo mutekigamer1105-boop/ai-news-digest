@@ -6593,6 +6593,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YeXhHblJqX2lnNzc2NmVnVmdESUJFMjZBb1FxQVRoT3lVakhLSEpGU21Zc3JoZnc1bjhVUERWeG5fc1NIUmRISll2SWVRMGpCdEZlOUdQVmpTS3pPZkV2UQ?oc=5\" target=\"_blank\">欧盟拟就AI智能体逃逸事件正式调查Anthropic和OpenAI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富网</font>",
    "fetched_at": "2026-12-07T14:30:29+00:00"
+  },
+  {
+   "id": "web-1202-1a197ff48f",
+   "source_id": "news",
+   "source_name": "blockchain.news",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI 和 Anthropic 呼吁加速采用后量子密码学 - blockchain.news",
+   "summary": "OpenAI 和 Anthropic 呼吁加速采用后量子密码学 &nbsp;&nbsp; blockchain.news",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJNDNBSUo4d0lrLUpSQ1NpT2dNeHh0TGxJQlRIekhFRzFJOVJxbndHb3l1NE9tODcwdWhGWmg0OVFpV2hJX21qU1pNdEc3akRzSEFLelJBVDQ3bllYbzBNQ0lJSTNjTC00UjZjV0lBajNGaXB4Y2MtYXBleUxweEE?oc=5",
+   "published_at": "2026-12-05T17:44:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBJNDNBSUo4d0lrLUpSQ1NpT2dNeHh0TGxJQlRIekhFRzFJOVJxbndHb3l1NE9tODcwdWhGWmg0OVFpV2hJX21qU1pNdEc3akRzSEFLelJBVDQ3bllYbzBNQ0lJSTNjTC00UjZjV0lBajNGaXB4Y2MtYXBleUxweEE?oc=5\" target=\"_blank\">OpenAI 和 Anthropic 呼吁加速采用后量子密码学</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">blockchain.news</font>",
+   "fetched_at": "2026-12-08T15:03:23+00:00"
   }
  ]
 }

@@ -1,0 +1,27 @@
+{
+ "items": [
+  {
+   "id": "web-1130-9b4f4b7c9d",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "zh",
+   "source_credibility": 1.0,
+   "title": "理解提示注入：一项前沿安全挑战 - OpenAI",
+   "summary": "理解提示注入：一项前沿安全挑战 &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52Nkhvckd4MnVMMmNheEpfYThiUjVQNkwwOUxpTEh0ZF9nZ1piSC1CT2RDNlRJbWtCdkJHUHM2VUpodmk2M2hIb0VnMUJUcjlEYllQUjcwT2Q4RHg2a0duU2k1Y0o?oc=5",
+   "published_at": "2026-02-17T18:20:42+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型",
+    "治理"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE52Nkhvckd4MnVMMmNheEpfYThiUjVQNkwwOUxpTEh0ZF9nZ1piSC1CT2RDNlRJbWtCdkJHUHM2VUpodmk2M2hIb0VnMUJUcjlEYllQUjcwT2Q4RHg2a0duU2k1Y0o?oc=5\" target=\"_blank\">理解提示注入：一项前沿安全挑战</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2026-12-08T15:03:23+00:00"
+  }
+ ]
+}

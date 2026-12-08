@@ -14540,6 +14540,51 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pM3BZOGQ1UC1uX21ZTDRUdTNNQXFBQWRWNnlTOFBmYVlkY19zYlZtSGZob1g1OVR5ZkVmUDdiRDVDNkdFdkFRY0lValBfV0pJX0tSa0lRSEp5Z3BIajZB?oc=5\" target=\"_blank\">What Are Large Language Models? How LLMs Work and Where They’re Used (2026)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Shopify</font>",
    "fetched_at": "2026-12-07T14:30:29+00:00"
+  },
+  {
+   "id": "web-598-f7bf7d699f",
+   "source_id": "cnbc-tech",
+   "source_name": "CNBC Tech",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.85,
+   "title": "Cerebras stock soars 17% on Nvidia AI inference partnership - CNBC",
+   "summary": "Cerebras stock soars 17% on Nvidia AI inference partnership &nbsp;&nbsp; CNBC",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xSFZjVjlad2c2ZDFwbWdWX0hiNkRaOE8wSndSU01Sc2NMWlJxLTF4RVU4dHEybmktT0NNUTAwNUN4VXZfSF94QWktWkx2YVR0UXRXYmRwNXZsRWpPZEZoNzkxdFVqdGxuSzktVWY2NXZJY1lFM2o2X2R3?oc=5",
+   "published_at": "2026-12-01T18:23:26+00:00",
+   "author_handle": null,
+   "builder_id": "jensen-huang",
+   "builder_name": "Jensen Huang",
+   "tags": [
+    "AI",
+    "算力"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE0xSFZjVjlad2c2ZDFwbWdWX0hiNkRaOE8wSndSU01Sc2NMWlJxLTF4RVU4dHEybmktT0NNUTAwNUN4VXZfSF94QWktWkx2YVR0UXRXYmRwNXZsRWpPZEZoNzkxdFVqdGxuSzktVWY2NXZJY1lFM2o2X2R3?oc=5\" target=\"_blank\">Cerebras stock soars 17% on Nvidia AI inference partnership</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+   "fetched_at": "2026-12-08T15:03:23+00:00"
+  },
+  {
+   "id": "web-1134-57e44c32ae",
+   "source_id": "news",
+   "source_name": "CoinDesk",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "Anthropic上市后，OpenAI下调融资目标并推迟IPO - CoinDesk",
+   "summary": "Anthropic上市后，OpenAI下调融资目标并推迟IPO &nbsp;&nbsp; CoinDesk",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYlBjb3BMWlR2TVU0cG5HTlJObVo2WU1hVThDZVNHRXEwemNLM2lLblVzcEY0Wk10Z0d4QlhhQ1ZzMzlBS3NrRGZiYjBmRWRKWnFYRmxRTDNuMjBkRVE5RUZFdWY1RkxrUnhBNEQwbDAwQXczUEVKUlpqNzNCMXE4NlhsY2VZUmpfVzVCMWdfU29uS2o1cncxQU9Hb1dxdE1UR3Rja3F2aHNIVnJrakVPamh6b1pNaDQ?oc=5",
+   "published_at": "2026-12-01T12:11:49+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型",
+    "融资"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOYlBjb3BMWlR2TVU0cG5HTlJObVo2WU1hVThDZVNHRXEwemNLM2lLblVzcEY0Wk10Z0d4QlhhQ1ZzMzlBS3NrRGZiYjBmRWRKWnFYRmxRTDNuMjBkRVE5RUZFdWY1RkxrUnhBNEQwbDAwQXczUEVKUlpqNzNCMXE4NlhsY2VZUmpfVzVCMWdfU29uS2o1cncxQU9Hb1dxdE1UR3Rja3F2aHNIVnJrakVPamh6b1pNaDQ?oc=5\" target=\"_blank\">Anthropic上市后，OpenAI下调融资目标并推迟IPO</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CoinDesk</font>",
+   "fetched_at": "2026-12-08T15:03:23+00:00"
   }
  ]
 }

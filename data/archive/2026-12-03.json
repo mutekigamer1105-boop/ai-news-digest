@@ -12996,6 +12996,50 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE00MGF4dXNUSTNtQ3pCRjRHeHV3V0d6OTN0WjRPZHBLVHZHVUxYOHFNWmg3NHJockZSWDNUU2t3bTB6b1R2amdQYlIwQWdUWFprbjRCalJKd0lDMS0zejA5LXMwandPdGZMNXZIOXNR?oc=5\" target=\"_blank\">推动AI大模型和现有产品结合 麦迪科技多方着手改善业绩</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">zqrb.cn</font>",
    "fetched_at": "2026-12-07T14:30:29+00:00"
+  },
+  {
+   "id": "web-1078-5ffbdb1139",
+   "source_id": "news",
+   "source_name": "东方财富网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "Meta把AI智能体装进“钥匙扣”：299美元的Muse Charm在美开售 - 东方财富网",
+   "summary": "Meta把AI智能体装进“钥匙扣”：299美元的Muse Charm在美开售 &nbsp;&nbsp; 东方财富网",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mbTlKWE82TmJ1dkFhTWhNZmxJSTRWOFRzSmlESlVKa2U4TzJGNUk4VTlmQmpBclFJWWl6N01ESjlzT2VwdHFhUERaM3FuZWZpcjMwaUl4TjFhdUVDdEk2bkpibV9mZDA?oc=5",
+   "published_at": "2026-12-03T17:13:49+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mbTlKWE82TmJ1dkFhTWhNZmxJSTRWOFRzSmlESlVKa2U4TzJGNUk4VTlmQmpBclFJWWl6N01ESjlzT2VwdHFhUERaM3FuZWZpcjMwaUl4TjFhdUVDdEk2bkpibV9mZDA?oc=5\" target=\"_blank\">Meta把AI智能体装进“钥匙扣”：299美元的Muse Charm在美开售</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富网</font>",
+   "fetched_at": "2026-12-08T15:03:23+00:00"
+  },
+  {
+   "id": "web-545-9536208358",
+   "source_id": "cnbc-tech",
+   "source_name": "CNBC Tech",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.85,
+   "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S. - CNBC",
+   "summary": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S. &nbsp;&nbsp; CNBC",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LQllLSk90SnJxYzQ1akQ2NDBEaExrX1daRHA1VmlLVlo5c29telgyd2NHVFdoOFg5RWZheEktMDlZMU56UDBYNjdKd0FGa0pUTDlMWlNVZFRwcERJVnBPamRubXBRNWRmemU2bkU1ZFpkUmlxd29YWkdlUQ?oc=5",
+   "published_at": "2026-12-03T11:00:01+00:00",
+   "author_handle": null,
+   "builder_id": "jensen-huang",
+   "builder_name": "Jensen Huang",
+   "tags": [
+    "AI",
+    "算力"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1LQllLSk90SnJxYzQ1akQ2NDBEaExrX1daRHA1VmlLVlo5c29telgyd2NHVFdoOFg5RWZheEktMDlZMU56UDBYNjdKd0FGa0pUTDlMWlNVZFRwcERJVnBPamRubXBRNWRmemU2bkU1ZFpkUmlxd29YWkdlUQ?oc=5\" target=\"_blank\">Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+   "fetched_at": "2026-12-08T15:03:23+00:00"
   }
  ]
 }
