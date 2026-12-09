@@ -10317,6 +10317,29 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNNWI4ZWhYY1g4cVBEbWtnN2dZTTVBWVd3dnEzTklVMlI2N0FqRDQ3ZEZFYlg4VjJtWU55Z0Rrc2FoQlliMnVtbDM4T2VfOHQ5MVI2NTMxWlhYU3lCQmpPUGFjWE03RlhzaG1WVXpLNUwyam5QVnlzT0VfQk9TYWZydXM3dkJnTURKOHJfYTBKS3pKWUM1ZFdJMEdBZw?oc=5\" target=\"_blank\">China’s MiniMax surges after release of new M4 AI model</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
    "fetched_at": "2026-12-08T15:03:23+00:00"
+  },
+  {
+   "id": "web-1100-9c8c26577a",
+   "source_id": "news",
+   "source_name": "blockchain.news",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OPENAI 价格预测：$1,229.49测试$1,241.85支点，营收增长与融资规模备受关注 - blockchain.news",
+   "summary": "OPENAI 价格预测：$1,229.49测试$1,241.85支点，营收增长与融资规模备受关注 &nbsp;&nbsp; blockchain.news",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQWlHakNlamZXc2FlY2RhNWQ0bVc2bDBycUNNWlVLVUhzSEhNSWszYWdTMkJaOU9QMUFwT3NBbmI0QXNwcmxSUEJDZUVrZUNqTGRub3lSdndVVGhiQXhSV2ptZS1vWXVYc3ljWnlhZDV3RTcxVld3SFk5ZmNjamtmeFVtRXd5ZzZfZnZad0dLREQxSm5UbGFkeFEwRHE3Zw?oc=5",
+   "published_at": "2026-12-04T08:35:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型",
+    "融资"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPQWlHakNlamZXc2FlY2RhNWQ0bVc2bDBycUNNWlVLVUhzSEhNSWszYWdTMkJaOU9QMUFwT3NBbmI0QXNwcmxSUEJDZUVrZUNqTGRub3lSdndVVGhiQXhSV2ptZS1vWXVYc3ljWnlhZDV3RTcxVld3SFk5ZmNjamtmeFVtRXd5ZzZfZnZad0dLREQxSm5UbGFkeFEwRHE3Zw?oc=5\" target=\"_blank\">OPENAI 价格预测：$1,229.49测试$1,241.85支点，营收增长与融资规模备受关注</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">blockchain.news</font>",
+   "fetched_at": "2026-12-09T17:31:34+00:00"
   }
  ]
 }

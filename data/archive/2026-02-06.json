@@ -87,6 +87,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE50cGdSUWc2TjVEU0NabFZJM2VCZVQxcjYxaVZlbGhidHlIR2RBWnlvWEhjRmRNTEduZktpcWl0SUZsU1prZU5iZ0NCblZmMjBLMmFHNkRoYXpsaVp1bFdNc3dUYXE2SXo1YkZhdjlmNGlEekU?oc=5\" target=\"_blank\">让 AI 惠及全球每一个人：我们的本地化方略</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
    "fetched_at": "2026-10-28T10:12:56+00:00"
+  },
+  {
+   "id": "web-1114-9c05034351",
+   "source_id": "news",
+   "source_name": "Cryptopolitan",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "软银410亿美元投资OpenAI在财报前引发信用评级风险 - Cryptopolitan",
+   "summary": "软银410亿美元投资OpenAI在财报前引发信用评级风险 &nbsp;&nbsp; Cryptopolitan",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeGdiWWRmd3VVcGN1VmpWTTBpQmtiSElSWHg4MVdxd3psdDBYTWhTbnpYQWxDbGxHQTNtcmJQU2hYOWUwRDRtWWVQRzJPNE9seWstaGtvUWlnNWppY1Nja3FOci1ubi1oX0J5cExiOE9YYW1LNl83aTVfdXZTcmJfT2lhZw?oc=5",
+   "published_at": "2026-02-06T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQeGdiWWRmd3VVcGN1VmpWTTBpQmtiSElSWHg4MVdxd3psdDBYTWhTbnpYQWxDbGxHQTNtcmJQU2hYOWUwRDRtWWVQRzJPNE9seWstaGtvUWlnNWppY1Nja3FOci1ubi1oX0J5cExiOE9YYW1LNl83aTVfdXZTcmJfT2lhZw?oc=5\" target=\"_blank\">软银410亿美元投资OpenAI在财报前引发信用评级风险</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cryptopolitan</font>",
+   "fetched_at": "2026-12-09T17:31:34+00:00"
   }
  ]
 }

@@ -12468,6 +12468,181 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfREZMR3BxNEVVa2hvWm1rNll6dGRWU3NfRW9YQTVhcDEtckswRXp6djNvX2NxZkxqcWEwSW1NcUNUQkFGUVJOYXVYTmtKX20yN0V1Sll2TFFtblhh?oc=5\" target=\"_blank\">分钟级识别肿瘤切片，“病理AI大模型”FuxiMind正式落地</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://www.caiwennews.com/</font>",
    "fetched_at": "2026-12-08T15:03:23+00:00"
+  },
+  {
+   "id": "web-1004-9088dda3d6",
+   "source_id": "news",
+   "source_name": "人工智能",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "英伟达、微软与OpenAI携手，打通AI智能体互联 - 人工智能",
+   "summary": "英伟达、微软与OpenAI携手，打通AI智能体互联 &nbsp;&nbsp; 人工智能",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JUUkwOGpfbENPU3M3ZU5LVThSVml5cVhoemFwZXNTWTFlQXVWZTJxYWhvR2MzeUpqYUNUVjNTYW1SQzNfbU95cE1pdzFRUVRYY1E?oc=5",
+   "published_at": "2026-12-07T23:54:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JUUkwOGpfbENPU3M3ZU5LVThSVml5cVhoemFwZXNTWTFlQXVWZTJxYWhvR2MzeUpqYUNUVjNTYW1SQzNfbU95cE1pdzFRUVRYY1E?oc=5\" target=\"_blank\">英伟达、微软与OpenAI携手，打通AI智能体互联</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">人工智能</font>",
+   "fetched_at": "2026-12-09T17:31:34+00:00"
+  },
+  {
+   "id": "web-312-6ea8b45b2f",
+   "source_id": "news",
+   "source_name": "The New York Times",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears - The New York Times",
+   "summary": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears &nbsp;&nbsp; The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14aGhyVDRxSWljajRxMTA5d1F6WVktcXB0TVBQcVExSFl6RUVPTGk4TmJnWngybXBXQmE4M1dzNlZVREU1LVZuZDNCaWtCM2xXSWtMWTVrYU9nM18wSE5FMHdNelBUUG5TTGNNUGdnU3JhSUI2NEl4Tg?oc=5",
+   "published_at": "2026-12-07T23:26:57+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE14aGhyVDRxSWljajRxMTA5d1F6WVktcXB0TVBQcVExSFl6RUVPTGk4TmJnWngybXBXQmE4M1dzNlZVREU1LVZuZDNCaWtCM2xXSWtMWTVrYU9nM18wSE5FMHdNelBUUG5TTGNNUGdnU3JhSUI2NEl4Tg?oc=5\" target=\"_blank\">A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
+   "fetched_at": "2026-12-09T17:31:34+00:00"
+  },
+  {
+   "id": "web-89-770a3c0edd",
+   "source_id": "news",
+   "source_name": "Amazon Web Services (AWS)",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "How Commonwealth Bank of Australia built agentic data lineage | Amazon Web Services - Amazon Web Services (AWS)",
+   "summary": "How Commonwealth Bank of Australia built agentic data lineage | Amazon Web Services &nbsp;&nbsp; Amazon Web Services (AWS)",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR3MyVnpNcUJVQ3Ayc2N0UW5NUVZuTWJZa2l4bWtscVF5UEFvcjZfc0ZLTGowa0Q4VExiRjhiODVoc0pScGNsTHE5eWc4VENnMFZ0UHlfTjlLVDFnODZQSWwzb0JJMV9YWXZ6azk2U0ZQM0ktOVhMSGtDeFZZekxYa0dxdjJrNGRlZFF3bjY3UnlvN083cnZhcEVCUHlZclRfWE0taENqY2sxbWEy?oc=5",
+   "published_at": "2026-12-07T16:45:13+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOR3MyVnpNcUJVQ3Ayc2N0UW5NUVZuTWJZa2l4bWtscVF5UEFvcjZfc0ZLTGowa0Q4VExiRjhiODVoc0pScGNsTHE5eWc4VENnMFZ0UHlfTjlLVDFnODZQSWwzb0JJMV9YWXZ6azk2U0ZQM0ktOVhMSGtDeFZZekxYa0dxdjJrNGRlZFF3bjY3UnlvN083cnZhcEVCUHlZclRfWE0taENqY2sxbWEy?oc=5\" target=\"_blank\">How Commonwealth Bank of Australia built agentic data lineage | Amazon Web Services</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Amazon Web Services (AWS)</font>",
+   "fetched_at": "2026-12-09T17:31:34+00:00"
+  },
+  {
+   "id": "web-1019-99a070b3e6",
+   "source_id": "news",
+   "source_name": "PANews",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "从\"发代币\"到\"发 OpenAI\"：Ondo Perps Season 1 打破加密奖励惯例 - PANews",
+   "summary": "从\"发代币\"到\"发 OpenAI\"：Ondo Perps Season 1 打破加密奖励惯例 &nbsp;&nbsp; PANews",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HeThPbXNLeFJsMTBrRGkycldhQko1eDBxenA4TmJfYWJnMkNlc3lHemF2QVRZODRYSWpBWmhZOHJucml6NDEzQlRvYW5ucTlIOVhMVjM5WDJEbXJBcE03QXA3Q2lRZkJtay1HR0ZfVGlQa2ZBZTVvTE1hdmJoaTQ?oc=5",
+   "published_at": "2026-12-07T14:23:12+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5HeThPbXNLeFJsMTBrRGkycldhQko1eDBxenA4TmJfYWJnMkNlc3lHemF2QVRZODRYSWpBWmhZOHJucml6NDEzQlRvYW5ucTlIOVhMVjM5WDJEbXJBcE03QXA3Q2lRZkJtay1HR0ZfVGlQa2ZBZTVvTE1hdmJoaTQ?oc=5\" target=\"_blank\">从\"发代币\"到\"发 OpenAI\"：Ondo Perps Season 1 打破加密奖励惯例</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PANews</font>",
+   "fetched_at": "2026-12-09T17:31:34+00:00"
+  },
+  {
+   "id": "web-986-eca23bbb99",
+   "source_id": "news",
+   "source_name": "https://www.hkong.cn/",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "英伟达、微软与OpenAI联手组建新联盟 推动不同AI智能体互通 - https://www.hkong.cn/",
+   "summary": "英伟达、微软与OpenAI联手组建新联盟 推动不同AI智能体互通 &nbsp;&nbsp; https://www.hkong.cn/",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BM1FDckxpcVJUVTNMYWcwVDh5ZER3UmRNWmZsV2NuVnd1ZXJ6Mm9QTnNoWjRFblBhcDVFYm9KVGdiOUFFTlZ6S0xJeExXbGphTDY1SQ?oc=5",
+   "published_at": "2026-12-07T12:41:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BM1FDckxpcVJUVTNMYWcwVDh5ZER3UmRNWmZsV2NuVnd1ZXJ6Mm9QTnNoWjRFblBhcDVFYm9KVGdiOUFFTlZ6S0xJeExXbGphTDY1SQ?oc=5\" target=\"_blank\">英伟达、微软与OpenAI联手组建新联盟 推动不同AI智能体互通</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://www.hkong.cn/</font>",
+   "fetched_at": "2026-12-09T17:31:34+00:00"
+  },
+  {
+   "id": "web-978-56f7337afb",
+   "source_id": "news",
+   "source_name": "东方财富网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "Meta扩大个人AI智能体Muse全球推广范围 可连接邮件及日历等应用执行任务 - 东方财富网",
+   "summary": "Meta扩大个人AI智能体Muse全球推广范围 可连接邮件及日历等应用执行任务 &nbsp;&nbsp; 东方财富网",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CQmU3ZHJyOGc5Vy0xSnAtcW53aklSc0h4aXNXV3BOM1E2TlRWVXR0YmpjODJXMFRDMFZNZHhyV2hQVzMycHV5bjZzTTBmZFplbXJxNlNYOWM3bjRuZUlrc2lDTWFHZw?oc=5",
+   "published_at": "2026-12-07T11:41:19+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CQmU3ZHJyOGc5Vy0xSnAtcW53aklSc0h4aXNXV3BOM1E2TlRWVXR0YmpjODJXMFRDMFZNZHhyV2hQVzMycHV5bjZzTTBmZFplbXJxNlNYOWM3bjRuZUlrc2lDTWFHZw?oc=5\" target=\"_blank\">Meta扩大个人AI智能体Muse全球推广范围 可连接邮件及日历等应用执行任务</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富网</font>",
+   "fetched_at": "2026-12-09T17:31:34+00:00"
+  },
+  {
+   "id": "web-867-4756a8fa1e",
+   "source_id": "news",
+   "source_name": "清华大学公共管理学院",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "“人工智能对就业的影响”国际学术交流会在清华大学举行 - 清华大学公共管理学院",
+   "summary": "“人工智能对就业的影响”国际学术交流会在清华大学举行 &nbsp;&nbsp; 清华大学公共管理学院",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtdldUV3Vwbk1qRzJ3VXlzV241NW1Jc0lJR1F0Y0Nfa1gzbE85Y2RDMzZRODU5S0FJWWhsOHR1cFVDNXhISm12QkhGOGd2QjB0ck1vWm1YRmx0TEtpWlVvaw?oc=5",
+   "published_at": "2026-12-07T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtdldUV3Vwbk1qRzJ3VXlzV241NW1Jc0lJR1F0Y0Nfa1gzbE85Y2RDMzZRODU5S0FJWWhsOHR1cFVDNXhISm12QkhGOGd2QjB0ck1vWm1YRmx0TEtpWlVvaw?oc=5\" target=\"_blank\">“人工智能对就业的影响”国际学术交流会在清华大学举行</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">清华大学公共管理学院</font>",
+   "fetched_at": "2026-12-09T17:31:34+00:00"
+  },
+  {
+   "id": "web-848-ff537b293d",
+   "source_id": "news",
+   "source_name": "广州市人民政府",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "2026大湾区（官洲）医学人工智能大会暨金域医学大数据与人工智能生态大会召开 - 广州市人民政府",
+   "summary": "2026大湾区（官洲）医学人工智能大会暨金域医学大数据与人工智能生态大会召开 &nbsp;&nbsp; 广州市人民政府",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MbVZCWUpVQVFZQ3NFb2tTaURqS0lxUzJHQXZGUTl0LVlUVlZoSWdXZVNOR3QyZU1NVTJJeURRWkNpLXAxR3QtVVA1dE5Vd0tHZm1oMGlzdWk2RGxQbVZmZUxEM19fcTdsb1NacG5VdGdFUQ?oc=5",
+   "published_at": "2026-12-07T06:20:09+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1MbVZCWUpVQVFZQ3NFb2tTaURqS0lxUzJHQXZGUTl0LVlUVlZoSWdXZVNOR3QyZU1NVTJJeURRWkNpLXAxR3QtVVA1dE5Vd0tHZm1oMGlzdWk2RGxQbVZmZUxEM19fcTdsb1NacG5VdGdFUQ?oc=5\" target=\"_blank\">2026大湾区（官洲）医学人工智能大会暨金域医学大数据与人工智能生态大会召开</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">广州市人民政府</font>",
+   "fetched_at": "2026-12-09T17:31:34+00:00"
   }
  ]
 }
