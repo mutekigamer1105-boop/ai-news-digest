@@ -12256,6 +12256,160 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE10S2VUd2dFemtzV3RoaVZPejQ3RzZZWGMwXzJ2Q0hORHFjeDFaUnlmME9vRS16dktfMkUtdzFVOHJad2dubWtseFlwLWRwRjZmRGlaNVpiSEdWNXp2cVE?oc=5\" target=\"_blank\">英伟达、微软、OpenAI 宣布结盟以推动AI智能体数据互通</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DoNews</font>",
    "fetched_at": "2026-12-09T17:31:34+00:00"
+  },
+  {
+   "id": "web-253-d56932e59d",
+   "source_id": "news",
+   "source_name": "Yahoo Finance",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Justice Department indicts Chinese executive in Nvidia chip smuggling case - Yahoo Finance",
+   "summary": "Justice Department indicts Chinese executive in Nvidia chip smuggling case &nbsp;&nbsp; Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRFpxc0RNbFNMcDZEdUpiMUUzX1FTbVlRZ0dzcFBzTGVWTFpZQ2lPZ044VUVmMy1iVGJuRURhbDRaRF9PVkhJUmJOaGxIcWxUQU55SEZYZ1RYejhiVHUxbEJrZ0xwbnY2VlVpN09XWEtQbzhGTnpkWWZIS2drZWpZUHlTWWlNNG9FNTQzaFpMTUQwMUN5ZTkxbncwbjlNS2lSbmotbTdTdEtlRXRjejZpY3A5TTExU0NSeWNDQzlmcGJiTUluUW02S081bEw4ajg?oc=5",
+   "published_at": "2026-12-08T20:37:38+00:00",
+   "author_handle": null,
+   "builder_id": "jensen-huang",
+   "builder_name": "Jensen Huang",
+   "tags": [
+    "AI",
+    "算力"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPRFpxc0RNbFNMcDZEdUpiMUUzX1FTbVlRZ0dzcFBzTGVWTFpZQ2lPZ044VUVmMy1iVGJuRURhbDRaRF9PVkhJUmJOaGxIcWxUQU55SEZYZ1RYejhiVHUxbEJrZ0xwbnY2VlVpN09XWEtQbzhGTnpkWWZIS2drZWpZUHlTWWlNNG9FNTQzaFpMTUQwMUN5ZTkxbncwbjlNS2lSbmotbTdTdEtlRXRjejZpY3A5TTExU0NSeWNDQzlmcGJiTUluUW02S081bEw4ajg?oc=5\" target=\"_blank\">Justice Department indicts Chinese executive in Nvidia chip smuggling case</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+   "fetched_at": "2026-12-10T19:06:11+00:00"
+  },
+  {
+   "id": "web-656-554f26d2f4",
+   "source_id": "36kr",
+   "source_name": "36氪",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.8,
+   "title": "中国大模型内幕：200人掌控核心权力，清北天才徘徊在门外 - 36氪",
+   "summary": "中国大模型内幕：200人掌控核心权力，清北天才徘徊在门外 &nbsp;&nbsp; 36氪",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tV1ZLSzZRandEelVDSjE0czFEdEVQYUpSVXVQbURFWlBSV1h2RkM0ZHFzeHpHOGxzODZPVHRFN0tTTjFPS0ZuY2RhdEpoUQ?oc=5",
+   "published_at": "2026-12-08T18:39:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tV1ZLSzZRandEelVDSjE0czFEdEVQYUpSVXVQbURFWlBSV1h2RkM0ZHFzeHpHOGxzODZPVHRFN0tTTjFPS0ZuY2RhdEpoUQ?oc=5\" target=\"_blank\">中国大模型内幕：200人掌控核心权力，清北天才徘徊在门外</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">36氪</font>",
+   "fetched_at": "2026-12-10T19:06:11+00:00"
+  },
+  {
+   "id": "web-13-d2a890cad8",
+   "source_id": "news",
+   "source_name": "Bloomberg.com",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Canva Unveils New AI Agent in Bid to Defend Business From OpenAI - Bloomberg.com",
+   "summary": "Canva Unveils New AI Agent in Bid to Defend Business From OpenAI &nbsp;&nbsp; Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSmlIU2E2STJjM2RvSjQ2UDI4a3QzajU3N1RyY0pQLUhLc3NKMmRXWUFJUnJjS1hLem52T2plRkUyQml4TDloVEdPLXpSaFV6Zi1MQ0hVazE4S0tlMnVqcmRXUzNUdS1ZRHptRWp1d3lpNk5JV28tUkY4ZXhPMWNhREkwcGoxcG4wUHNjRUd5aHB1aU1Ec0NBS2pZTjRITl9kQlpTZmk0VUhEb0hMbkZ2Z1hLWUt5UQ?oc=5",
+   "published_at": "2026-12-08T18:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOSmlIU2E2STJjM2RvSjQ2UDI4a3QzajU3N1RyY0pQLUhLc3NKMmRXWUFJUnJjS1hLem52T2plRkUyQml4TDloVEdPLXpSaFV6Zi1MQ0hVazE4S0tlMnVqcmRXUzNUdS1ZRHptRWp1d3lpNk5JV28tUkY4ZXhPMWNhREkwcGoxcG4wUHNjRUd5aHB1aU1Ec0NBS2pZTjRITl9kQlpTZmk0VUhEb0hMbkZ2Z1hLWUt5UQ?oc=5\" target=\"_blank\">Canva Unveils New AI Agent in Bid to Defend Business From OpenAI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
+   "fetched_at": "2026-12-10T19:06:11+00:00"
+  },
+  {
+   "id": "web-325-2abcb300dc",
+   "source_id": "news",
+   "source_name": "GeekWire",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Overland AI raises $360M to hit $1.5B valuation as it plans new factory for autonomous military vehicles - GeekWire",
+   "summary": "Overland AI raises $360M to hit $1.5B valuation as it plans new factory for autonomous military vehicles &nbsp;&nbsp; GeekWire",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUWlDOTBpNkZSeU5QbkhPbUdmb1NhblZ1dUNpZ0ZnS0JDdzJGVDkzVUdhbThYYmRCeTRndTExSFdwVXdsMUpFZ0c5SW9Templel94OG5kMm04RERSZkdRczJXTlptOVpiUUZtcl9xUGdUWERXVDNpYUFsdjVWdnl4MjVtOXJWdkdRM3hNNlVGU0RNWk5HRGJlZzlwTE5LMmxkNTVjdDAzbm1PQjVuYlhyejQ5TTV2RXNyNEh5ei1zSGpMQnNHejd2Q2pYZFNzUQ?oc=5",
+   "published_at": "2026-12-08T17:39:40+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOUWlDOTBpNkZSeU5QbkhPbUdmb1NhblZ1dUNpZ0ZnS0JDdzJGVDkzVUdhbThYYmRCeTRndTExSFdwVXdsMUpFZ0c5SW9Templel94OG5kMm04RERSZkdRczJXTlptOVpiUUZtcl9xUGdUWERXVDNpYUFsdjVWdnl4MjVtOXJWdkdRM3hNNlVGU0RNWk5HRGJlZzlwTE5LMmxkNTVjdDAzbm1PQjVuYlhyejQ5TTV2RXNyNEh5ei1zSGpMQnNHejd2Q2pYZFNzUQ?oc=5\" target=\"_blank\">Overland AI raises $360M to hit $1.5B valuation as it plans new factory for autonomous military vehicles</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GeekWire</font>",
+   "fetched_at": "2026-12-10T19:06:11+00:00"
+  },
+  {
+   "id": "web-107-8e9a257714",
+   "source_id": "news",
+   "source_name": "alphaXiv",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Training Language Models to Orchestrate Their Own Exploration - alphaXiv",
+   "summary": "Training Language Models to Orchestrate Their Own Exploration &nbsp;&nbsp; alphaXiv",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSekZXTUFTSEFNaWw5X0JUdnRuVEtWeUF1WTFtaHpQRmFCZ0xkS3ZpSW1VZVQ4RGItQWRGQnBKbFhiR0tEcXcwTWtGeWtnOTFr?oc=5",
+   "published_at": "2026-12-08T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSekZXTUFTSEFNaWw5X0JUdnRuVEtWeUF1WTFtaHpQRmFCZ0xkS3ZpSW1VZVQ4RGItQWRGQnBKbFhiR0tEcXcwTWtGeWtnOTFr?oc=5\" target=\"_blank\">Training Language Models to Orchestrate Their Own Exploration</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">alphaXiv</font>",
+   "fetched_at": "2026-12-10T19:06:11+00:00"
+  },
+  {
+   "id": "web-423-b92b384152",
+   "source_id": "news",
+   "source_name": "shattered.io",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Anthropic Released Fable 5.2 and Mythos 5.2 [2026] - shattered.io",
+   "summary": "Anthropic Released Fable 5.2 and Mythos 5.2 [2026] &nbsp;&nbsp; shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mX2w5TlhGVEdRV0lxY195MWVjakx1UDBDeFdTNWNFSTFSN3IySUVORUc0Q0RkSVY4WG5BVEhCRFQtYWRUcDd4bVJQemNfTmtUcWZhczhzN1pYTDR1eUVWVVV0cDdhU3dwSENXSDJRLTVkdw?oc=5",
+   "published_at": "2026-12-08T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE5mX2w5TlhGVEdRV0lxY195MWVjakx1UDBDeFdTNWNFSTFSN3IySUVORUc0Q0RkSVY4WG5BVEhCRFQtYWRUcDd4bVJQemNfTmtUcWZhczhzN1pYTDR1eUVWVVV0cDdhU3dwSENXSDJRLTVkdw?oc=5\" target=\"_blank\">Anthropic Released Fable 5.2 and Mythos 5.2 [2026]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">shattered.io</font>",
+   "fetched_at": "2026-12-10T19:06:11+00:00"
+  },
+  {
+   "id": "web-631-ddd79ce53f",
+   "source_id": "news",
+   "source_name": "盐城要闻",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "警惕涉密信息泄露风险！这些事AI大模型不能做 - 盐城要闻",
+   "summary": "警惕涉密信息泄露风险！这些事AI大模型不能做 &nbsp;&nbsp; 盐城要闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51ellIR3NzZ05YNndoUlpwTU41dEx0b0FVN0Vib3RsanhLR1BsSEZJQm52STF0OFBlNDZ1MXVONTdYMkIxeUZfN0VkbEJyV08wSUdGOFJkQ0paTjdPT1NIVnRhOA?oc=5",
+   "published_at": "2026-12-08T00:01:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE51ellIR3NzZ05YNndoUlpwTU41dEx0b0FVN0Vib3RsanhLR1BsSEZJQm52STF0OFBlNDZ1MXVONTdYMkIxeUZfN0VkbEJyV08wSUdGOFJkQ0paTjdPT1NIVnRhOA?oc=5\" target=\"_blank\">警惕涉密信息泄露风险！这些事AI大模型不能做</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">盐城要闻</font>",
+   "fetched_at": "2026-12-10T19:06:11+00:00"
   }
  ]
 }

@@ -13040,6 +13040,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1LQllLSk90SnJxYzQ1akQ2NDBEaExrX1daRHA1VmlLVlo5c29telgyd2NHVFdoOFg5RWZheEktMDlZMU56UDBYNjdKd0FGa0pUTDlMWlNVZFRwcERJVnBPamRubXBRNWRmemU2bkU1ZFpkUmlxd29YWkdlUQ?oc=5\" target=\"_blank\">Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
    "fetched_at": "2026-12-08T15:03:23+00:00"
+  },
+  {
+   "id": "web-445-aeab9d35dc",
+   "source_id": "google-research",
+   "source_name": "Google Research",
+   "source_type": "official",
+   "source_lang": "en",
+   "source_credibility": 0.98,
+   "title": "Introducing MedGemma 2: Our most capable open model for health AI developers - Google Research",
+   "summary": "Introducing MedGemma 2: Our most capable open model for health AI developers &nbsp;&nbsp; Google Research",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTjNqeVVSRWNYVTNkQ3JySXRtbmFuX3BGMGRyaHdaUE9aYldVVzlKYlFtTWFEQ3ljRWtWczk1TDBwbnFmcm5aaEt4MjZhSml4bWtUUU5semV5eFltQmlCOGhOQ241bGMyZFF2M0NNN0xYd0JQUDBYcC1iMlFCVGwxbnFsSE1zNkplVmpHdVVfNGhFQWUwMHJQRnE2eW5Tb2c2UU5hNE1mak4?oc=5",
+   "published_at": "2026-12-03T17:12:09+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTjNqeVVSRWNYVTNkQ3JySXRtbmFuX3BGMGRyaHdaUE9aYldVVzlKYlFtTWFEQ3ljRWtWczk1TDBwbnFmcm5aaEt4MjZhSml4bWtUUU5semV5eFltQmlCOGhOQ241bGMyZFF2M0NNN0xYd0JQUDBYcC1iMlFCVGwxbnFsSE1zNkplVmpHdVVfNGhFQWUwMHJQRnE2eW5Tb2c2UU5hNE1mak4?oc=5\" target=\"_blank\">Introducing MedGemma 2: Our most capable open model for health AI developers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Google Research</font>",
+   "fetched_at": "2026-12-10T19:06:11+00:00"
   }
  ]
 }

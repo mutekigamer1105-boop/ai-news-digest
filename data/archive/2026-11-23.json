@@ -13598,6 +13598,29 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQd3NuYjk4c1gzakFBdlIzT1NKa0ltN3lsYUV0QmpqRUo5anlqeE9LcEdFTjI5WUJqWlNYc21WQ1AzNFY5Nk5sX3Q5bzJFVVdkMXo1YjJfSURod1ZObkVFMnRmV1VIdHF6S09MbDhadF9jbDM3TUNHdW9hWEFJMk8xT2JUTkZKWHg5WjQ2Uld3?oc=5\" target=\"_blank\">I still can't use Google's best Gemini model on my $20 AI Pro plan</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Android Police</font>",
    "fetched_at": "2026-12-08T15:03:23+00:00"
+  },
+  {
+   "id": "web-678-c4789e571e",
+   "source_id": "news",
+   "source_name": "CSDN",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "2026 AI大模型应用开发面试：Agent与RAG工程化高频题解析 - CSDN",
+   "summary": "2026 AI大模型应用开发面试：Agent与RAG工程化高频题解析 &nbsp;&nbsp; CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LdUtzWTRXUk9IOEdCSzZZdHhRUlhyYllzR2t4YnplQ3R3OFY5cm9rVFZ6eThTUUFqYng0dVhFam9DV3NVX2JDWnM3eW1QZHpfUUNQTVVXNlpLNDQ3TG93?oc=5",
+   "published_at": "2026-11-23T09:45:23+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LdUtzWTRXUk9IOEdCSzZZdHhRUlhyYllzR2t4YnplQ3R3OFY5cm9rVFZ6eThTUUFqYng0dVhFam9DV3NVX2JDWnM3eW1QZHpfUUNQTVVXNlpLNDQ3TG93?oc=5\" target=\"_blank\">2026 AI大模型应用开发面试：Agent与RAG工程化高频题解析</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
+   "fetched_at": "2026-12-10T19:06:11+00:00"
   }
  ]
 }
