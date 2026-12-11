@@ -13147,6 +13147,93 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNUzhhQVJTY292aVpoZ3dZQ1Rib2h0NzVZcDQtbW0xZmpzU01qVk96WVJVOHl4a2Jwdm5pTDcycXp5eVQ4aE90dTdqcmdCM1hwMUFXZWE1SHdJcGVKYmF0Q0ZFY1F0b2ltSWRjOTVmT09DLXRPWWhJOC1USXBGMnhub0dUWkVFOXVsYWc?oc=5\" target=\"_blank\">Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
    "fetched_at": "2026-12-06T12:46:42+00:00"
+  },
+  {
+   "id": "web-481-dc54958fdb",
+   "source_id": "news",
+   "source_name": "CBS News",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Anthropic says unreleased Claude models found theoretical way to crack internet encryption - CBS News",
+   "summary": "Anthropic says unreleased Claude models found theoretical way to crack internet encryption &nbsp;&nbsp; CBS News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX1RfZGJHY0djc2ZXYnJzemxadzVYZGdhMGlYbEtBTjBnUlFTcFJyZGZ0Qm9BVG5JcTVTS2VRQ19JaHkwTWNHbUlxelBULU1MUlN5aXJSUHdDNHBYY08yVlY2MVE5TmEwLWpDZXhlNXNkMjlPMHI2WlQ5TGV4WWpqeGliRHFUT1BUYWZkLTlhaVlEUlBwbHVZQg?oc=5",
+   "published_at": "2026-11-30T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPX1RfZGJHY0djc2ZXYnJzemxadzVYZGdhMGlYbEtBTjBnUlFTcFJyZGZ0Qm9BVG5JcTVTS2VRQ19JaHkwTWNHbUlxelBULU1MUlN5aXJSUHdDNHBYY08yVlY2MVE5TmEwLWpDZXhlNXNkMjlPMHI2WlQ5TGV4WWpqeGliRHFUT1BUYWZkLTlhaVlEUlBwbHVZQg?oc=5\" target=\"_blank\">Anthropic says unreleased Claude models found theoretical way to crack internet encryption</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBS News</font>",
+   "fetched_at": "2026-12-11T20:19:56+00:00"
+  },
+  {
+   "id": "web-698-979fe9bbbf",
+   "source_id": "news",
+   "source_name": "Al Jazeera",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Anthropic delays AI model release to focus on safer technology - Al Jazeera",
+   "summary": "Anthropic delays AI model release to focus on safer technology &nbsp;&nbsp; Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaVBXR1lVNWwxLVBxYWd1RzJVdVotanlncHA3SXVtZlh6akdGWmhCZkxTaTVFS0ZSR1NES0YtekN6ZlJyU3VVMWFmVXhlT2g3aGpzQ1VBQkM2TlZCdmZHVzVsaVh2SV8xenBWdGdjRUlPLWhKMFVBUFNRWV9GcGpTUWo3U0ZyaUVOeXpfRE85Nk9wUUp2YkFqSXBQWE1DeUZSR0hMemdHbXZpRHPSAbABQVVfeXFMTXNlRE9oanJPX0lTRU8wbzJxTkQ1cjhYb3VvZGtMUGdudGhySmhKUURPbmI0X2o4X3g4dS15RlpweWtDYU1mbDMxWUpKV1VXVU9FWW00YllySEZrMTltQk1RZFFWM2NZaTBENl9QSGozSHlQUkttWjdDMkJ6YU03SFByeUNtdkdrM2ZyYmZLYXRzREtYX3FWMThXT25CUXJiVGhOLUdNeTNQYlljdkhwMFg?oc=5",
+   "published_at": "2026-11-30T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaVBXR1lVNWwxLVBxYWd1RzJVdVotanlncHA3SXVtZlh6akdGWmhCZkxTaTVFS0ZSR1NES0YtekN6ZlJyU3VVMWFmVXhlT2g3aGpzQ1VBQkM2TlZCdmZHVzVsaVh2SV8xenBWdGdjRUlPLWhKMFVBUFNRWV9GcGpTUWo3U0ZyaUVOeXpfRE85Nk9wUUp2YkFqSXBQWE1DeUZSR0hMemdHbXZpRHPSAbABQVVfeXFMTXNlRE9oanJPX0lTRU8wbzJxTkQ1cjhYb3VvZGtMUGdudGhySmhKUURPbmI0X2o4X3g4dS15RlpweWtDYU1mbDMxWUpKV1VXVU9FWW00YllySEZrMTltQk1RZFFWM2NZaTBENl9QSGozSHlQUkttWjdDMkJ6YU03SFByeUNtdkdrM2ZyYmZLYXRzREtYX3FWMThXT25CUXJiVGhOLUdNeTNQYlljdkhwMFg?oc=5\" target=\"_blank\">Anthropic delays AI model release to focus on safer technology</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Al Jazeera</font>",
+   "fetched_at": "2026-12-11T20:19:56+00:00"
+  },
+  {
+   "id": "web-716-9f8c055fcc",
+   "source_id": "news",
+   "source_name": "PBS",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Anthropic delays the training of its latest AI model over safety concerns - PBS",
+   "summary": "Anthropic delays the training of its latest AI model over safety concerns &nbsp;&nbsp; PBS",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdXN5emFLRnlZTFQ5RDlRbjlvdTUxaS1QcHlsMFNzRjcyQXpEbFJiZHNTcFUyVkRRMW05OU9ZMjM5ekQxb2o1eTdBcWIybjlXZTUyeDJ3MDU5R2xKR3RNcjNRaEY1VTl1c0dPOU9MaktYNzZ2d1c5YmU0bDVHYnQ4V1FMQXBWSnd6Z0V3SjVGakdxamtUWl9VdV9jSzN4d21hd3lRVlpYNE1Ca1FpY1E?oc=5",
+   "published_at": "2026-11-30T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOdXN5emFLRnlZTFQ5RDlRbjlvdTUxaS1QcHlsMFNzRjcyQXpEbFJiZHNTcFUyVkRRMW05OU9ZMjM5ekQxb2o1eTdBcWIybjlXZTUyeDJ3MDU5R2xKR3RNcjNRaEY1VTl1c0dPOU9MaktYNzZ2d1c5YmU0bDVHYnQ4V1FMQXBWSnd6Z0V3SjVGakdxamtUWl9VdV9jSzN4d21hd3lRVlpYNE1Ca1FpY1E?oc=5\" target=\"_blank\">Anthropic delays the training of its latest AI model over safety concerns</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PBS</font>",
+   "fetched_at": "2026-12-11T20:19:56+00:00"
+  },
+  {
+   "id": "web-724-e7dc62d5a1",
+   "source_id": "cnbc-tech",
+   "source_name": "CNBC Tech",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.85,
+   "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs - CNBC",
+   "summary": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs &nbsp;&nbsp; CNBC",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVWpFNzYzRW83NkRjOUtMbG9LcVREZFE5d3Z5UEdoaHZScHJvQUNPU1d4d1FNV2xmdFk0ejgtczFnallJb2dYMThLQVBUcnU1MHVreEREQTZseGwwdVo2SC1veTQ3RVoySk1nZTV1cnl6M2M4NUxnR2tUQkdQb3hhcXNMLWo1UWV6S0E?oc=5",
+   "published_at": "2026-11-30T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNVWpFNzYzRW83NkRjOUtMbG9LcVREZFE5d3Z5UEdoaHZScHJvQUNPU1d4d1FNV2xmdFk0ejgtczFnallJb2dYMThLQVBUcnU1MHVreEREQTZseGwwdVo2SC1veTQ3RVoySk1nZTV1cnl6M2M4NUxnR2tUQkdQb3hhcXNMLWo1UWV6S0E?oc=5\" target=\"_blank\">Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+   "fetched_at": "2026-12-11T20:19:56+00:00"
   }
  ]
 }

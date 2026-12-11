@@ -12643,6 +12643,50 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1MbVZCWUpVQVFZQ3NFb2tTaURqS0lxUzJHQXZGUTl0LVlUVlZoSWdXZVNOR3QyZU1NVTJJeURRWkNpLXAxR3QtVVA1dE5Vd0tHZm1oMGlzdWk2RGxQbVZmZUxEM19fcTdsb1NacG5VdGdFUQ?oc=5\" target=\"_blank\">2026大湾区（官洲）医学人工智能大会暨金域医学大数据与人工智能生态大会召开</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">广州市人民政府</font>",
    "fetched_at": "2026-12-09T17:31:34+00:00"
+  },
+  {
+   "id": "web-626-b5235e1903",
+   "source_id": "news",
+   "source_name": "Tech.eu",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Polish AI startup Viktor raises $100M at $2BN valuation - Tech.eu",
+   "summary": "Polish AI startup Viktor raises $100M at $2BN valuation &nbsp;&nbsp; Tech.eu",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSGF0UTQ4TElqeG54UmR4REcwdkFETW9XTDVFTlJCSXl5N19mczVrblZzVWN0MGpzRzdYWENDQzFoTVRCdjlDLWFJOXl1dDBHb2U3MFNTb0J1WC01TGQ0dmhQUGg5enFYQTNPcmVBRmVJd1lySmwtblpua0REdlF4dTlKbDFTMGJm?oc=5",
+   "published_at": "2026-12-07T17:02:43+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "融资"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSGF0UTQ4TElqeG54UmR4REcwdkFETW9XTDVFTlJCSXl5N19mczVrblZzVWN0MGpzRzdYWENDQzFoTVRCdjlDLWFJOXl1dDBHb2U3MFNTb0J1WC01TGQ0dmhQUGg5enFYQTNPcmVBRmVJd1lySmwtblpua0REdlF4dTlKbDFTMGJm?oc=5\" target=\"_blank\">Polish AI startup Viktor raises $100M at $2BN valuation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tech.eu</font>",
+   "fetched_at": "2026-12-11T20:19:56+00:00"
+  },
+  {
+   "id": "web-1089-2b417e8ccc",
+   "source_id": "news",
+   "source_name": "东方财富网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "Meta扩大个人AI智能体Muse全球推广范围 可连接邮件及日历等应用执行任务 - 东方财富网",
+   "summary": "Meta扩大个人AI智能体Muse全球推广范围 可连接邮件及日历等应用执行任务 &nbsp;&nbsp; 东方财富网",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkOXdtbE5OVHhpR1dSMzQtOWNTLVpUMW5sY3h6UFI4c1UtU1BYd0hwTk9wRS1BWlByUHB5Yk5ONXJxa1M4WkhvNTBsQk9nMXd4eXJSR1pJcjZRR3ZNZlhwaQ?oc=5",
+   "published_at": "2026-12-07T11:29:18+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkOXdtbE5OVHhpR1dSMzQtOWNTLVpUMW5sY3h6UFI4c1UtU1BYd0hwTk9wRS1BWlByUHB5Yk5ONXJxa1M4WkhvNTBsQk9nMXd4eXJSR1pJcjZRR3ZNZlhwaQ?oc=5\" target=\"_blank\">Meta扩大个人AI智能体Muse全球推广范围 可连接邮件及日历等应用执行任务</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富网</font>",
+   "fetched_at": "2026-12-11T20:19:56+00:00"
   }
  ]
 }

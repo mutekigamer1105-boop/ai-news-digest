@@ -13621,6 +13621,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LdUtzWTRXUk9IOEdCSzZZdHhRUlhyYllzR2t4YnplQ3R3OFY5cm9rVFZ6eThTUUFqYng0dVhFam9DV3NVX2JDWnM3eW1QZHpfUUNQTVVXNlpLNDQ3TG93?oc=5\" target=\"_blank\">2026 AI大模型应用开发面试：Agent与RAG工程化高频题解析</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
    "fetched_at": "2026-12-10T19:06:11+00:00"
+  },
+  {
+   "id": "web-973-e8d6cdb27c",
+   "source_id": "news",
+   "source_name": "CSDN",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "零基础学AI大模型：别再刷课了，动手实战才是关键 - CSDN",
+   "summary": "零基础学AI大模型：别再刷课了，动手实战才是关键 &nbsp;&nbsp; CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJNlFVdHpYcml1Tk80SVZfMnpKbnpIUnpIRWR2YUN3TG55eHYycnpmX0ZrUWxSV0F6NE5vRkU4R3N6bVIwN3J2R0R6a2p5NXhsaEJxVHB5SlgtTlp2UnBZ?oc=5",
+   "published_at": "2026-11-23T02:57:57+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJNlFVdHpYcml1Tk80SVZfMnpKbnpIUnpIRWR2YUN3TG55eHYycnpmX0ZrUWxSV0F6NE5vRkU4R3N6bVIwN3J2R0R6a2p5NXhsaEJxVHB5SlgtTlp2UnBZ?oc=5\" target=\"_blank\">零基础学AI大模型：别再刷课了，动手实战才是关键</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
+   "fetched_at": "2026-12-11T20:19:56+00:00"
   }
  ]
 }
