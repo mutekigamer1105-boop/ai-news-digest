@@ -13234,6 +13234,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNVWpFNzYzRW83NkRjOUtMbG9LcVREZFE5d3Z5UEdoaHZScHJvQUNPU1d4d1FNV2xmdFk0ejgtczFnallJb2dYMThLQVBUcnU1MHVreEREQTZseGwwdVo2SC1veTQ3RVoySk1nZTV1cnl6M2M4NUxnR2tUQkdQb3hhcXNMLWo1UWV6S0E?oc=5\" target=\"_blank\">Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
    "fetched_at": "2026-12-11T20:19:56+00:00"
+  },
+  {
+   "id": "web-347-dfa8807cf8",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "en",
+   "source_credibility": 1.0,
+   "title": "People must remain in control of the future - OpenAI",
+   "summary": "People must remain in control of the future &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5XWTlUSWVVaE9uSGtkSWlFZDdvZ0YzUXBMV25TQlBaYmNRYTBJSXpTVm4zMEQzdmZXanhNVzA4R183M1lSaUpaU2VNWTZxaXVQOThqbFhIaWl6Mk42akZhZnBHT2dkY3ZIREw0TER4MEtCeC15WVpSZg?oc=5",
+   "published_at": "2026-11-30T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5XWTlUSWVVaE9uSGtkSWlFZDdvZ0YzUXBMV25TQlBaYmNRYTBJSXpTVm4zMEQzdmZXanhNVzA4R183M1lSaUpaU2VNWTZxaXVQOThqbFhIaWl6Mk42akZhZnBHT2dkY3ZIREw0TER4MEtCeC15WVpSZg?oc=5\" target=\"_blank\">People must remain in control of the future</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2026-12-12T19:08:37+00:00"
   }
  ]
 }

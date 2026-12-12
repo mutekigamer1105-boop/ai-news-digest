@@ -13389,6 +13389,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNc0NLRGJ2UURiVzFkdkdaWVFBX1lrWFFJQmtUaXExbWxzT0lIVi0wbEY4bW1nbEhZZVpJQTNiRFB3VGxZTm05OFU1SFlxNE9JZHNGSFpYWEI2bVluME9FUFRaWVd4bmNkZnZRWEtpMkNpR2djTlh2SkhGRXp3Q1d0OUE5RURqNzA?oc=5\" target=\"_blank\">US AI startup Rogo nears $350m funding at $3.8b valuation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tech in Asia</font>",
    "fetched_at": "2026-12-04T04:55:06+00:00"
+  },
+  {
+   "id": "web-255-ec0cdc39dc",
+   "source_id": "news",
+   "source_name": "Frontiers",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Using large language models to generate synthetic respondents in survey research: a scoping review of applications, validity, and methodological challenges - Frontiers",
+   "summary": "Using large language models to generate synthetic respondents in survey research: a scoping review of applications, validity, and methodological challenges &nbsp;&nbsp; Frontiers",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQUt1X3RqZDJaWlBHMlJhMWlUX2o0aHlQYXdDSzNRdVJDRV9HRmFSVm9yNnJKTDNuUGNJRUFLQzRKREpIaGlWSmtpZi1HMDFPd0hGLWs4cHZZTVdxS25SeXFMbmhLVFBoZTZHbV8xRVdObFdrQVRqY2lveFVNSlZMVmVwdTRBemJ3Y0syYWRSdC02TEg1UTFDX1ZNM2xUb1VQb0g4Z0lWdnNETE0?oc=5",
+   "published_at": "2026-11-19T23:49:08+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQUt1X3RqZDJaWlBHMlJhMWlUX2o0aHlQYXdDSzNRdVJDRV9HRmFSVm9yNnJKTDNuUGNJRUFLQzRKREpIaGlWSmtpZi1HMDFPd0hGLWs4cHZZTVdxS25SeXFMbmhLVFBoZTZHbV8xRVdObFdrQVRqY2lveFVNSlZMVmVwdTRBemJ3Y0syYWRSdC02TEg1UTFDX1ZNM2xUb1VQb0g4Z0lWdnNETE0?oc=5\" target=\"_blank\">Using large language models to generate synthetic respondents in survey research: a scoping review of applications, validity, and methodological challenges</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Frontiers</font>",
+   "fetched_at": "2026-12-12T19:08:37+00:00"
   }
  ]
 }

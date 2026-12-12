@@ -13083,6 +13083,29 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE41Q1h2QkF0SGRpMFZSMVN5al9RNkhQLTR4MDc0cHJNbndmdndTbHE5cGswRFk4SS1JbVhmXzdWNm5KRDlJa3FiUkt6T01MZUNiTjhON2R6cFJtQQ?oc=5\" target=\"_blank\">Anthropic | History, Controversies, & Claude AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Britannica</font>",
    "fetched_at": "2026-12-11T20:19:56+00:00"
+  },
+  {
+   "id": "web-947-8c1f562015",
+   "source_id": "news",
+   "source_name": "京报网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "安全保密提醒：这些事，AI大模型不能做！ - 京报网",
+   "summary": "安全保密提醒：这些事，AI大模型不能做！ &nbsp;&nbsp; 京报网",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVzFxbVdQUEs4SW1hdXV1eWRMcHc1X2RoZFNKeC1mcHNUZGIyWVlUNjdoellEY2Q3dWwzY3FRYnhsTUFOMWc0SUNpSk1ldlNLR1VRSkgzcmJ3VFlSLXVGNElvMVZicGtMeXRQRFRxRFF2dXJ5MWFCQ0V0WlN2dzRRZVUzMDhocm4wVXVfQlBnOFl4Wnc?oc=5",
+   "published_at": "2026-12-03T23:22:23+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型",
+    "治理"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOVzFxbVdQUEs4SW1hdXV1eWRMcHc1X2RoZFNKeC1mcHNUZGIyWVlUNjdoellEY2Q3dWwzY3FRYnhsTUFOMWc0SUNpSk1ldlNLR1VRSkgzcmJ3VFlSLXVGNElvMVZicGtMeXRQRFRxRFF2dXJ5MWFCQ0V0WlN2dzRRZVUzMDhocm4wVXVfQlBnOFl4Wnc?oc=5\" target=\"_blank\">安全保密提醒：这些事，AI大模型不能做！</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">京报网</font>",
+   "fetched_at": "2026-12-12T19:08:37+00:00"
   }
  ]
 }

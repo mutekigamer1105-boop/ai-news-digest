@@ -13643,6 +13643,51 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJNlFVdHpYcml1Tk80SVZfMnpKbnpIUnpIRWR2YUN3TG55eHYycnpmX0ZrUWxSV0F6NE5vRkU4R3N6bVIwN3J2R0R6a2p5NXhsaEJxVHB5SlgtTlp2UnBZ?oc=5\" target=\"_blank\">零基础学AI大模型：别再刷课了，动手实战才是关键</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
    "fetched_at": "2026-12-11T20:19:56+00:00"
+  },
+  {
+   "id": "web-656-8ea682482b",
+   "source_id": "news",
+   "source_name": "Yahoo Finance",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "AI startups feared Nvidia’s money would dry up without Jensen Huang. His return as CEO has put those fears to rest - Yahoo Finance",
+   "summary": "AI startups feared Nvidia’s money would dry up without Jensen Huang. His return as CEO has put those fears to rest &nbsp;&nbsp; Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUFdQblRDT0xHTFVFSEYtYnpSTWFjMGxCSUd2Q1hNWjl4MFBlWVRIMzhTNFJLbnBBX2IyTXVUUTBCUWRISGhldkVRbEw2UFVqamk3eGg2ZE1sVDBOUHR4endRTFVtMXhzaUlrYTE2WkdVYWhlM1dJWC11WDRfQmRqUmprOHV5N1R2clRfNWxRSVdsRXU5WHZYVjZ3VQ?oc=5",
+   "published_at": "2026-11-23T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "jensen-huang",
+   "builder_name": "Jensen Huang",
+   "tags": [
+    "AI",
+    "算力",
+    "融资"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPUFdQblRDT0xHTFVFSEYtYnpSTWFjMGxCSUd2Q1hNWjl4MFBlWVRIMzhTNFJLbnBBX2IyTXVUUTBCUWRISGhldkVRbEw2UFVqamk3eGg2ZE1sVDBOUHR4endRTFVtMXhzaUlrYTE2WkdVYWhlM1dJWC11WDRfQmRqUmprOHV5N1R2clRfNWxRSVdsRXU5WHZYVjZ3VQ?oc=5\" target=\"_blank\">AI startups feared Nvidia’s money would dry up without Jensen Huang. His return as CEO has put those fears to rest</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+   "fetched_at": "2026-12-12T19:08:37+00:00"
+  },
+  {
+   "id": "web-969-03ded94897",
+   "source_id": "news",
+   "source_name": "CSDN",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "零基础学AI大模型：七天走通最小入门路径与避坑指南 - CSDN",
+   "summary": "零基础学AI大模型：七天走通最小入门路径与避坑指南 &nbsp;&nbsp; CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mdWZvTmc2ckt2SDZjQW1YQjZJbUlOandqTDVwQkVqNkJVSm1YUm1zSk9zQWtxbG5aWERpeDM4NjZFeHg4YkRia21UVG9FRVFZOVRHNWVVRi0yUlVBUTRN?oc=5",
+   "published_at": "2026-11-23T04:02:18+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mdWZvTmc2ckt2SDZjQW1YQjZJbUlOandqTDVwQkVqNkJVSm1YUm1zSk9zQWtxbG5aWERpeDM4NjZFeHg4YkRia21UVG9FRVFZOVRHNWVVRi0yUlVBUTRN?oc=5\" target=\"_blank\">零基础学AI大模型：七天走通最小入门路径与避坑指南</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
+   "fetched_at": "2026-12-12T19:08:37+00:00"
   }
  ]
 }

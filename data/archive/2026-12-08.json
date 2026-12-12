@@ -12604,6 +12604,27 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE00c2NYejNCcEI4cl9LQWlzczZaaUpqQ1p2X2Fhai04RWRiV0FlcWVvN24zQnFkcVhsZjBsTmo3TldFNTlJc1JKZi1IZHExamJhX0pqZWtZWFJReVFkaU0w?oc=5\" target=\"_blank\">个人AI智能体入口之争：系统级、浏览器与办公套件形态拆解</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
    "fetched_at": "2026-12-11T20:19:56+00:00"
+  },
+  {
+   "id": "web-712-a53f7ae7cc",
+   "source_id": "news",
+   "source_name": "Vals AI",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Muse Ember 1.1 Benchmarks, Cost and Capabilities - Vals AI",
+   "summary": "Muse Ember 1.1 Benchmarks, Cost and Capabilities &nbsp;&nbsp; Vals AI",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kUGFLcndHYlpYbkxidndWbzNya05oZHU2cU9vbWRIcVN2cjRodXA2YkF6dHZzSXFlY3g4UnJzd21wTUF1WGhHOWdPX1JvYWtoYmZqUzBJSUxOUQ?oc=5",
+   "published_at": "2026-12-08T19:26:52+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kUGFLcndHYlpYbkxidndWbzNya05oZHU2cU9vbWRIcVN2cjRodXA2YkF6dHZzSXFlY3g4UnJzd21wTUF1WGhHOWdPX1JvYWtoYmZqUzBJSUxOUQ?oc=5\" target=\"_blank\">Muse Ember 1.1 Benchmarks, Cost and Capabilities</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vals AI</font>",
+   "fetched_at": "2026-12-12T19:08:37+00:00"
   }
  ]
 }

@@ -11567,6 +11567,181 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxORDZKX0ZMQWdWdXZOOElSdm5qSHpJOEItekR5MGdvUUFoay1VWmNDODhkNXJzeDVkS3BUZ21ENVRQUFVrTGxtZnlpNzJLTmJOb0cxZmpRLVg1clBJbDllRmFoSVZLSzl1WjM3NG5HUTMwNGdZMVBlcXlENFNvNEI1LWN3S1JGaEpzVVdLMGRZS3l1Q1lrd1kwTg?oc=5\" target=\"_blank\">Smith's 3-Tier FDA-Style AI Safety Test Plan Explained</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">shattered.io</font>",
    "fetched_at": "2026-12-11T20:19:56+00:00"
+  },
+  {
+   "id": "web-481-8fc0df1a49",
+   "source_id": "news",
+   "source_name": "Computer Weekly",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Anthropic bans use of Claude to break cryptography - Computer Weekly",
+   "summary": "Anthropic bans use of Claude to break cryptography &nbsp;&nbsp; Computer Weekly",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWTNRa01Cdmo4YzdGSU1Lcm9FeGl1RzJ1ckVlRkFyUE90WWk0V203WVQ5ZlJid0FqY0xaTVhKQV9XdVRrcEVDS0NJUzNvUWJiV3lqbVY0WU5xc2Q0ekVEV1A3X2VoV3ZkaV9JUE5xVXpKVUJzOFJTUngtUWVfOWlyelh0b3A3YlA4WThqaXhaZllsSU9MYlJrckxrYmk?oc=5",
+   "published_at": "2026-12-09T21:10:17+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQWTNRa01Cdmo4YzdGSU1Lcm9FeGl1RzJ1ckVlRkFyUE90WWk0V203WVQ5ZlJid0FqY0xaTVhKQV9XdVRrcEVDS0NJUzNvUWJiV3lqbVY0WU5xc2Q0ekVEV1A3X2VoV3ZkaV9JUE5xVXpKVUJzOFJTUngtUWVfOWlyelh0b3A3YlA4WThqaXhaZllsSU9MYlJrckxrYmk?oc=5\" target=\"_blank\">Anthropic bans use of Claude to break cryptography</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Computer Weekly</font>",
+   "fetched_at": "2026-12-12T19:08:37+00:00"
+  },
+  {
+   "id": "web-187-af5b36847f",
+   "source_id": "news",
+   "source_name": "BleepingComputer",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data - BleepingComputer",
+   "summary": "ClickFix attacks install OpenCode AI agent to steal victim’s data &nbsp;&nbsp; BleepingComputer",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObkJMdF9uek9xNmxDQXNBbFhGU2NsQjRhdHE1NmVKRDdXUk1iZW9OX3NiQjZvRkFiekppWXJLQ3BaMWpTU21peGtfd3htckNRYmt0aXJvOTdHT2FiYzJXZWlEYWMxTUdkWW1NWVNqM2FUYm81ZUpJeVNoZlNlclpYeDdEMUo3RkZJZk8xaDg1SDI3TUVBWUxCSHo0akE3SHBKQ0t5WGxNaVpES1k0UWRwcmtn?oc=5",
+   "published_at": "2026-12-09T20:11:08+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxObkJMdF9uek9xNmxDQXNBbFhGU2NsQjRhdHE1NmVKRDdXUk1iZW9OX3NiQjZvRkFiekppWXJLQ3BaMWpTU21peGtfd3htckNRYmt0aXJvOTdHT2FiYzJXZWlEYWMxTUdkWW1NWVNqM2FUYm81ZUpJeVNoZlNlclpYeDdEMUo3RkZJZk8xaDg1SDI3TUVBWUxCSHo0akE3SHBKQ0t5WGxNaVpES1k0UWRwcmtn?oc=5\" target=\"_blank\">ClickFix attacks install OpenCode AI agent to steal victim’s data</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BleepingComputer</font>",
+   "fetched_at": "2026-12-12T19:08:37+00:00"
+  },
+  {
+   "id": "web-265-3d3ee5dec8",
+   "source_id": "anthropic",
+   "source_name": "Anthropic",
+   "source_type": "official",
+   "source_lang": "en",
+   "source_credibility": 1.0,
+   "title": "Pretraining Data Can Play a Large Role in Misalignment - Anthropic Alignment Science Blog",
+   "summary": "Pretraining Data Can Play a Large Role in Misalignment &nbsp;&nbsp; Anthropic Alignment Science Blog",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UTHN4dlctdGYtYUtXWWU1WlMyUml3Mkl3QWtaY2dhdXhsTlVmTVJpdFJWdDZ3blRNbGpMZ1hWVUs2S3pxSlR0YVBpVW13VGpUZlpvRnhFMmo1R0czelpQMU84QWViN2pMX3lxT3dDOA?oc=5",
+   "published_at": "2026-12-09T19:59:22+00:00",
+   "author_handle": null,
+   "builder_id": "jensen-huang",
+   "builder_name": "Jensen Huang",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9UTHN4dlctdGYtYUtXWWU1WlMyUml3Mkl3QWtaY2dhdXhsTlVmTVJpdFJWdDZ3blRNbGpMZ1hWVUs2S3pxSlR0YVBpVW13VGpUZlpvRnhFMmo1R0czelpQMU84QWViN2pMX3lxT3dDOA?oc=5\" target=\"_blank\">Pretraining Data Can Play a Large Role in Misalignment</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anthropic Alignment Science Blog</font>",
+   "fetched_at": "2026-12-12T19:08:37+00:00"
+  },
+  {
+   "id": "web-488-5fc631657f",
+   "source_id": "news",
+   "source_name": "Unite.AI",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Anthropic Launches Claude Explore Beta for Reusing Shared Artifacts - Unite.AI",
+   "summary": "Anthropic Launches Claude Explore Beta for Reusing Shared Artifacts &nbsp;&nbsp; Unite.AI",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRnhYS1BsaVE4Nm9VOFBWeV9VWWxpSGFScW5OQWVYRFplV0s3dDNKS2lYUE1IUEhzaWNhZzh5Z1p4ZjF0UXQwOUcxVmc0S0x4Q1p6MHoyVnJlYm1VeXZndXVwRXpJYmpYQnpKTHg3ZDJWUkJVcndaV0w0X3RYZHZwZ1h0Yy1FbnViNi1pZDNrOHBrTGc?oc=5",
+   "published_at": "2026-12-09T19:58:05+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPRnhYS1BsaVE4Nm9VOFBWeV9VWWxpSGFScW5OQWVYRFplV0s3dDNKS2lYUE1IUEhzaWNhZzh5Z1p4ZjF0UXQwOUcxVmc0S0x4Q1p6MHoyVnJlYm1VeXZndXVwRXpJYmpYQnpKTHg3ZDJWUkJVcndaV0w0X3RYZHZwZ1h0Yy1FbnViNi1pZDNrOHBrTGc?oc=5\" target=\"_blank\">Anthropic Launches Claude Explore Beta for Reusing Shared Artifacts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unite.AI</font>",
+   "fetched_at": "2026-12-12T19:08:37+00:00"
+  },
+  {
+   "id": "web-1005-d7397da577",
+   "source_id": "news",
+   "source_name": "新浪财经",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "谷歌推出Gemini “Minis”虚拟同事，补齐智能体产品短板 - 新浪财经",
+   "summary": "谷歌推出Gemini “Minis”虚拟同事，补齐智能体产品短板 &nbsp;&nbsp; 新浪财经",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQTRaMS0yS1JibVZSeFYzd3ZjRDZIbVUyV0FyTnFLU0lRTjFnTW1tV3RXX3lYSU5UVUd2ZmhjaThOcjBQNGw3Wi1RaHJDX0lEaGZQcHJlNkRHc3MzZlFIRUZXd3JKQ1FlUnNmamNsMEZkSTZGSHdjN2NJRF81X1dwM2ZuSWNid1k?oc=5",
+   "published_at": "2026-12-09T16:01:22+00:00",
+   "author_handle": null,
+   "builder_id": "demis-hassabis",
+   "builder_name": "Demis Hassabis",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPQTRaMS0yS1JibVZSeFYzd3ZjRDZIbVUyV0FyTnFLU0lRTjFnTW1tV3RXX3lYSU5UVUd2ZmhjaThOcjBQNGw3Wi1RaHJDX0lEaGZQcHJlNkRHc3MzZlFIRUZXd3JKQ1FlUnNmamNsMEZkSTZGSHdjN2NJRF81X1dwM2ZuSWNid1k?oc=5\" target=\"_blank\">谷歌推出Gemini “Minis”虚拟同事，补齐智能体产品短板</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+   "fetched_at": "2026-12-12T19:08:37+00:00"
+  },
+  {
+   "id": "web-76-131aac2b76",
+   "source_id": "news",
+   "source_name": "The Motley Fool",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Will Artificial Intelligence (AI) Stocks Rally or Crash in December? What History Says. - The Motley Fool",
+   "summary": "Will Artificial Intelligence (AI) Stocks Rally or Crash in December? What History Says. &nbsp;&nbsp; The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdko5cEgtZkFvNTE3RG5PR1owNWxvQ3hYWnZGaGQzaHplbG1DUTNTdFQxQjRhaVQ2R2lUMzdVcEk0c09Ta2NrTjlLa3lYMjdsY2VOazBrRFFwOXZZYXl2SExSUkp6M0NzWXBOZXkyNnVrTmZtMm5VeW83N1p6VEdEY2pqRjFtQUxka2VtMHNFNE9IVnRnemlES0dwZ2VSa0pVdjdQdGhZa1psbmlzbjF1VW5JMjB1MUNQX04ybHBPTTd1UHpG?oc=5",
+   "published_at": "2026-12-09T10:40:02+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQdko5cEgtZkFvNTE3RG5PR1owNWxvQ3hYWnZGaGQzaHplbG1DUTNTdFQxQjRhaVQ2R2lUMzdVcEk0c09Ta2NrTjlLa3lYMjdsY2VOazBrRFFwOXZZYXl2SExSUkp6M0NzWXBOZXkyNnVrTmZtMm5VeW83N1p6VEdEY2pqRjFtQUxka2VtMHNFNE9IVnRnemlES0dwZ2VSa0pVdjdQdGhZa1psbmlzbjF1VW5JMjB1MUNQX04ybHBPTTd1UHpG?oc=5\" target=\"_blank\">Will Artificial Intelligence (AI) Stocks Rally or Crash in December? What History Says.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
+   "fetched_at": "2026-12-12T19:08:37+00:00"
+  },
+  {
+   "id": "web-1192-0fca22146f",
+   "source_id": "news",
+   "source_name": "blockchain.news",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI股价预测：$1,228.80测试$1,227.62支撑位，三月融资及营收增长仍然主导市场 - blockchain.news",
+   "summary": "OpenAI股价预测：$1,228.80测试$1,227.62支撑位，三月融资及营收增长仍然主导市场 &nbsp;&nbsp; blockchain.news",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYjZBeUY0T3oyYzBvbElwNjg3c3Fvc1hxa3c1YWkzLWJOQ3RzUUpsMGc1dHZiVDQ2WlBKVC1iNEhDYS1DTUllYmRVbU9aemtwbmlQd0l3dXlpOFNha1FjaWI0c1VBUHl0bEppRnVPTmw1bDZBYTZDUlZ6ampUTTF0cTA0cUI4aHZqYzZONWt3djFRTTNiZ1lzS1ZfcVlGQQ?oc=5",
+   "published_at": "2026-12-09T08:39:24+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型",
+    "融资"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPYjZBeUY0T3oyYzBvbElwNjg3c3Fvc1hxa3c1YWkzLWJOQ3RzUUpsMGc1dHZiVDQ2WlBKVC1iNEhDYS1DTUllYmRVbU9aemtwbmlQd0l3dXlpOFNha1FjaWI0c1VBUHl0bEppRnVPTmw1bDZBYTZDUlZ6ampUTTF0cTA0cUI4aHZqYzZONWt3djFRTTNiZ1lzS1ZfcVlGQQ?oc=5\" target=\"_blank\">OpenAI股价预测：$1,228.80测试$1,227.62支撑位，三月融资及营收增长仍然主导市场</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">blockchain.news</font>",
+   "fetched_at": "2026-12-12T19:08:37+00:00"
+  },
+  {
+   "id": "web-1006-263d327cf8",
+   "source_id": "news",
+   "source_name": "36Kr",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "史上首次，谷歌全面放开企业级Agent，把 OpenAI 和 Claude 变成插件 - 36Kr",
+   "summary": "史上首次，谷歌全面放开企业级Agent，把 OpenAI 和 Claude 变成插件 &nbsp;&nbsp; 36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PNHdEWGxuNmtOOUVkOW1oVUdsWHpCYVJIcl9sZmpyNlFzM3o5ZGdiUGtKODRBcHRNRS1sclhKdkYtOW5RbXhFaVpuM0M4QQ?oc=5",
+   "published_at": "2026-12-09T08:12:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PNHdEWGxuNmtOOUVkOW1oVUdsWHpCYVJIcl9sZmpyNlFzM3o5ZGdiUGtKODRBcHRNRS1sclhKdkYtOW5RbXhFaVpuM0M4QQ?oc=5\" target=\"_blank\">史上首次，谷歌全面放开企业级Agent，把 OpenAI 和 Claude 变成插件</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">36Kr</font>",
+   "fetched_at": "2026-12-12T19:08:37+00:00"
   }
  ]
 }

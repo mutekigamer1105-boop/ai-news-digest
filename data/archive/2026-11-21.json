@@ -7468,6 +7468,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE43Y3FjRGVfT3F2UE9DVHNCVDBDZ016U3JqbHdTcnJtNjJKNk5BdEdtbnN5eWZYVEh6a0xFNjRrSTBNTU0tQU1TMXhjdUJMZlNhUWZJTXJwZWtQcUk?oc=5\" target=\"_blank\">国产AI大模型突破性进展：新一代开源模型的技术革新与生态重构</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
    "fetched_at": "2026-12-07T14:30:29+00:00"
+  },
+  {
+   "id": "web-950-377594eef0",
+   "source_id": "news",
+   "source_name": "Baidu AI Cloud",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "中国AI大模型登顶第三方调用榜：技术突破背后的全球开发者生态洞察 - Baidu AI Cloud",
+   "summary": "中国AI大模型登顶第三方调用榜：技术突破背后的全球开发者生态洞察 &nbsp;&nbsp; Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4QVhpMjQ5VjdvM2xTcXJiMXFYVnFYU0dGX3Z4ejlJMUUwcGczZTU2azNFN3VnUnFCaENPdWZZZ0pzV1N0MlQ0ZkFpWHNCRnFydjNaMF9xWWJoc0E?oc=5",
+   "published_at": "2026-11-21T06:00:03+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4QVhpMjQ5VjdvM2xTcXJiMXFYVnFYU0dGX3Z4ejlJMUUwcGczZTU2azNFN3VnUnFCaENPdWZZZ0pzV1N0MlQ0ZkFpWHNCRnFydjNaMF9xWWJoc0E?oc=5\" target=\"_blank\">中国AI大模型登顶第三方调用榜：技术突破背后的全球开发者生态洞察</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
+   "fetched_at": "2026-12-12T19:08:37+00:00"
   }
  ]
 }

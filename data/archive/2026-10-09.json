@@ -7193,6 +7193,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tV0ZGaVJnU0tOcEY3UnA1Q3phTlZiUkI5YUJTWG5PLThPTzZnd1VOVUEtZnREdjdBWUZsTGNPMjZaUk9HTDBxMGJoVlp3UTVOdkxneHBMc08xTUE?oc=5\" target=\"_blank\">Grok：新一代AI大模型的架构解析与应用实践</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
    "fetched_at": "2026-12-08T15:03:23+00:00"
+  },
+  {
+   "id": "web-998-958d60b9d0",
+   "source_id": "news",
+   "source_name": "Baidu AI Cloud",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "新一代AI大模型发布：技术突破与争议并存 - Baidu AI Cloud",
+   "summary": "新一代AI大模型发布：技术突破与争议并存 &nbsp;&nbsp; Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pNWhjeXRpdHlleUNCclJadjIwRVNxTDBPQnFGa3F6MW5sdXotdFktekZxUXR1cklINXY4N0xvd1hqTnRYTWNubUt2cm1iQzN2NEZJUG5NYzFpT0k?oc=5",
+   "published_at": "2026-10-09T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pNWhjeXRpdHlleUNCclJadjIwRVNxTDBPQnFGa3F6MW5sdXotdFktekZxUXR1cklINXY4N0xvd1hqTnRYTWNubUt2cm1iQzN2NEZJUG5NYzFpT0k?oc=5\" target=\"_blank\">新一代AI大模型发布：技术突破与争议并存</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
+   "fetched_at": "2026-12-12T19:08:37+00:00"
   }
  ]
 }
