@@ -12625,6 +12625,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kUGFLcndHYlpYbkxidndWbzNya05oZHU2cU9vbWRIcVN2cjRodXA2YkF6dHZzSXFlY3g4UnJzd21wTUF1WGhHOWdPX1JvYWtoYmZqUzBJSUxOUQ?oc=5\" target=\"_blank\">Muse Ember 1.1 Benchmarks, Cost and Capabilities</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vals AI</font>",
    "fetched_at": "2026-12-12T19:08:37+00:00"
+  },
+  {
+   "id": "web-929-863471a64e",
+   "source_id": "news",
+   "source_name": "央视网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "警惕涉密信息泄露风险！这些事AI大模型不能做 - 央视网",
+   "summary": "警惕涉密信息泄露风险！这些事AI大模型不能做 &nbsp;&nbsp; 央视网",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkV29lN3hLVHVITWhBVUllMVNtMTNpbXF0TWV3Q1lScVpXMFBZVFpFNmFYSWlXZlpuOHhaUERfeWFUQ3Q3U0JWVlhPd3V3V3l0THBucEN6SExJX3FNM2xmVWlJUE9OTUdXVmF4cV9DWkdtV0tJRXNvbQ?oc=5",
+   "published_at": "2026-12-08T01:44:07+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBkV29lN3hLVHVITWhBVUllMVNtMTNpbXF0TWV3Q1lScVpXMFBZVFpFNmFYSWlXZlpuOHhaUERfeWFUQ3Q3U0JWVlhPd3V3V3l0THBucEN6SExJX3FNM2xmVWlJUE9OTUdXVmF4cV9DWkdtV0tJRXNvbQ?oc=5\" target=\"_blank\">警惕涉密信息泄露风险！这些事AI大模型不能做</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">央视网</font>",
+   "fetched_at": "2026-12-13T18:42:28+00:00"
   }
  ]
 }

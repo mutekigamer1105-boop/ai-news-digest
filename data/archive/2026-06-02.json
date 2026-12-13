@@ -132,6 +132,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPNEVhQ1gwaXFUcjNRYkdUb0ZrcWNNVTVCRmJGM0N6X3Q2bU1nSU5hYTJJS1FKaVJVRk1NcTlvNlo5YWJjN1pmWXJTNi02YWk1dTdNRG9EbVIzZDMtSF9ZXzNDYTlZQVdFeVpnbVBORlU0Skp2MVRGTkhscnBjZTFpOG5n?oc=5\" target=\"_blank\">Trump signs AI safety order seeking voluntary review of new models</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NPR</font>",
    "fetched_at": "2026-11-22T12:10:00+00:00"
+  },
+  {
+   "id": "web-234-d813c9eb80",
+   "source_id": "news",
+   "source_name": "Nature",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Clinical outcomes and reporting quality of large language model interventions in practice: a systematic evidence map - Nature",
+   "summary": "Clinical outcomes and reporting quality of large language model interventions in practice: a systematic evidence map &nbsp;&nbsp; Nature",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xNUt3V3piTkQyZEQ5NF9tdk1OOXpCSTluaGk5dXFyVjAwMVc3NVluRXlEdVpwUzhsUWFfV0tDV25jd0I3aXNxUnRuTWl0c0R5eWU2QXRLWUVreWpkMXJj?oc=5",
+   "published_at": "2026-06-02T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xNUt3V3piTkQyZEQ5NF9tdk1OOXpCSTluaGk5dXFyVjAwMVc3NVluRXlEdVpwUzhsUWFfV0tDV25jd0I3aXNxUnRuTWl0c0R5eWU2QXRLWUVreWpkMXJj?oc=5\" target=\"_blank\">Clinical outcomes and reporting quality of large language model interventions in practice: a systematic evidence map</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nature</font>",
+   "fetched_at": "2026-12-13T18:42:28+00:00"
   }
  ]
 }

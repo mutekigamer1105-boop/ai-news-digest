@@ -11742,6 +11742,70 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PNHdEWGxuNmtOOUVkOW1oVUdsWHpCYVJIcl9sZmpyNlFzM3o5ZGdiUGtKODRBcHRNRS1sclhKdkYtOW5RbXhFaVpuM0M4QQ?oc=5\" target=\"_blank\">史上首次，谷歌全面放开企业级Agent，把 OpenAI 和 Claude 变成插件</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">36Kr</font>",
    "fetched_at": "2026-12-12T19:08:37+00:00"
+  },
+  {
+   "id": "web-414-8ccdc87699",
+   "source_id": "news",
+   "source_name": "PBS",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Anthropic restricts Claude's cryptography work as concerns mount over AI's rapid development - PBS",
+   "summary": "Anthropic restricts Claude's cryptography work as concerns mount over AI's rapid development &nbsp;&nbsp; PBS",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMnAza1JaV3NXeFBqY2o4UEgycGhadFdyMHNPajRBNmpZR0lDcTEtbmVBTGtMY29rLW9BOTcwdF9lNmM0ajFVem5NXzNkdS1CZ2VfdjdzSzFGVVN2dHVZWjM2MnBvUFRqUkl5LXRoV0EyT29GQ05qcHhMWVJ2Si1yUzhNbmNSTXZSU0pKM2ljZzhYbzI2LWxhSDNYeGpaR2dhaGNsc1RxSzcwN1FxZVFHeFcxQkdUMlRDQUpWS3h1UG1mY05N?oc=5",
+   "published_at": "2026-12-09T20:04:07+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQMnAza1JaV3NXeFBqY2o4UEgycGhadFdyMHNPajRBNmpZR0lDcTEtbmVBTGtMY29rLW9BOTcwdF9lNmM0ajFVem5NXzNkdS1CZ2VfdjdzSzFGVVN2dHVZWjM2MnBvUFRqUkl5LXRoV0EyT29GQ05qcHhMWVJ2Si1yUzhNbmNSTXZSU0pKM2ljZzhYbzI2LWxhSDNYeGpaR2dhaGNsc1RxSzcwN1FxZVFHeFcxQkdUMlRDQUpWS3h1UG1mY05N?oc=5\" target=\"_blank\">Anthropic restricts Claude's cryptography work as concerns mount over AI's rapid development</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PBS</font>",
+   "fetched_at": "2026-12-13T18:42:28+00:00"
+  },
+  {
+   "id": "web-480-ec00cf4559",
+   "source_id": "news",
+   "source_name": "Electric Vehicles",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Rivian to Bring Anthropic’s Claude, Starbucks Orders to Its AI Assistant - Electric Vehicles",
+   "summary": "Rivian to Bring Anthropic’s Claude, Starbucks Orders to Its AI Assistant &nbsp;&nbsp; Electric Vehicles",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGlIRDhOTHJyTzVDT2dwbHFaYXVuZVRxRUkxcno3TDItQVlMdE9FeE9FMkVxUk0zX2o3dk91YjBScE5KUFhBdHFoaGppaU8xcEFXd25lWG1jOFlNbFY0Rk1Zb241ZUFteGNaeEVPVWZ1UVdhNEItUUVCaTQxendpOGRZSUw3MU9jY0xJMV9PMk5yS3piMFp6NmstcndFUmZkTDRDTVBtN3FoQmM?oc=5",
+   "published_at": "2026-12-09T19:09:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGlIRDhOTHJyTzVDT2dwbHFaYXVuZVRxRUkxcno3TDItQVlMdE9FeE9FMkVxUk0zX2o3dk91YjBScE5KUFhBdHFoaGppaU8xcEFXd25lWG1jOFlNbFY0Rk1Zb241ZUFteGNaeEVPVWZ1UVdhNEItUUVCaTQxendpOGRZSUw3MU9jY0xJMV9PMk5yS3piMFp6NmstcndFUmZkTDRDTVBtN3FoQmM?oc=5\" target=\"_blank\">Rivian to Bring Anthropic’s Claude, Starbucks Orders to Its AI Assistant</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Electric Vehicles</font>",
+   "fetched_at": "2026-12-13T18:42:28+00:00"
+  },
+  {
+   "id": "web-918-ca5bb6cd37",
+   "source_id": "news",
+   "source_name": "21财经",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "华为回应余承东不再直接负责AI大模型业务传闻：相关说法不实 - 21财经",
+   "summary": "华为回应余承东不再直接负责AI大模型业务传闻：相关说法不实 &nbsp;&nbsp; 21财经",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRC1uOFl1RGNjd1Z0NlR4M0Q0UFJVaXRGT0xoUnJTdERUOFQyN29yeHFTRFRjZkJMRkRkMVd6X3I1a3dEQWIyZ0hMZ0lqT1NKdjJoa1BjWGJ6NTJ4WWE0Q2pBc0hrR3FJTzU1QmdOdHlTWWV0RTAzZlNPakU1MUtKcHhGUmpIMlhEMzZIZU4zZw?oc=5",
+   "published_at": "2026-12-09T08:48:43+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQRC1uOFl1RGNjd1Z0NlR4M0Q0UFJVaXRGT0xoUnJTdERUOFQyN29yeHFTRFRjZkJMRkRkMVd6X3I1a3dEQWIyZ0hMZ0lqT1NKdjJoa1BjWGJ6NTJ4WWE0Q2pBc0hrR3FJTzU1QmdOdHlTWWV0RTAzZlNPakU1MUtKcHhGUmpIMlhEMzZIZU4zZw?oc=5\" target=\"_blank\">华为回应余承东不再直接负责AI大模型业务传闻：相关说法不实</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">21财经</font>",
+   "fetched_at": "2026-12-13T18:42:28+00:00"
   }
  ]
 }

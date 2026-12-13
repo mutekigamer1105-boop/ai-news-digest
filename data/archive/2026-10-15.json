@@ -12705,6 +12705,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9xS0h0TzdQRV9oNXduY195dHFJRTgxQUF4OGh1V3FiWXJJa3A1QmtQU29VcnltTzVRTkF3RmVQVEdWSU5VRW55Ym1HME96dVRqQjl6S3BsRUFENWk3NEg2NVkwaDFLU1JoUFk5Uy1R?oc=5\" target=\"_blank\">江天骄接受《人民日报海外版》采访：AI大模型技术发展已达到新阶段，“模型失控”风险正转变为行业面临的现实挑战</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">复旦发展研究院</font>",
    "fetched_at": "2026-11-21T11:55:58+00:00"
+  },
+  {
+   "id": "web-998-ad6bf02961",
+   "source_id": "news",
+   "source_name": "中新经纬",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "温宗国：AI大模型开启资源循环智能新实践 - 中新经纬",
+   "summary": "温宗国：AI大模型开启资源循环智能新实践 &nbsp;&nbsp; 中新经纬",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YUTlHWVJoQXRxWElYb1YyaUJJOVhSZUUzQU41OHhQc0xDbXRabHBPdTViYW1HQ2JiQ0RXUGg3SG9DSDAxUEJPNlRvM3k2TDFmT25wOGxRVEtRTnBOQzVVdVkzNlp2RDQ?oc=5",
+   "published_at": "2026-10-15T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YUTlHWVJoQXRxWElYb1YyaUJJOVhSZUUzQU41OHhQc0xDbXRabHBPdTViYW1HQ2JiQ0RXUGg3SG9DSDAxUEJPNlRvM3k2TDFmT25wOGxRVEtRTnBOQzVVdVkzNlp2RDQ?oc=5\" target=\"_blank\">温宗国：AI大模型开启资源循环智能新实践</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中新经纬</font>",
+   "fetched_at": "2026-12-13T18:42:28+00:00"
   }
  ]
 }

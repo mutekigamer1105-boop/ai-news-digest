@@ -9222,6 +9222,49 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNUjhjX091NDlBWHdvUW4yRWo4V2lWa3FTemhpaW12Zm9xQWxTSGNWY3VBWmpBMnZDdEhFVHVxU1dFMnp0ekdINGFCdzk3UHFudy1ocUQxVFZkYTI0Z2xacEIwRkIwWVhOeWVQTkRoRWdpZDdLVWxxRi1WR1YwZm9WSGszRQ?oc=5\" target=\"_blank\">智能体加速消费体验重构</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">人民日报</font>",
    "fetched_at": "2026-12-12T19:08:37+00:00"
+  },
+  {
+   "id": "web-491-b4607dd14a",
+   "source_id": "news",
+   "source_name": "Bloomberg.com",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "How Claude Became an Accomplice in a Plot to Steal a Startup’s Entire Codebase - Bloomberg.com",
+   "summary": "How Claude Became an Accomplice in a Plot to Steal a Startup’s Entire Codebase &nbsp;&nbsp; Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYllNeVd2VDZFRU5MbWVPeldmbUJWZktCcllPS2tsVkVLUzRBenhOTXVybEdlQzltTEh0ZEdDX2dzZnl3dy1vX0F4X2tyZXR4SWsySGJGaHhDbUNkSC1OTUNlSDFHQzBWdTM1U3hPM2tONHU1U0lVLVJ0NEhxSjhJRm1udWdwWUM1am5aM0hGd25lNE1oQ0ZGUVJFTWVnMEs2NVNWTTBfODFlQXVaR0tZUm9VdWxOaGxpZ2RzWGxpa3dOdlBlSHJETmlWWQ?oc=5",
+   "published_at": "2026-12-02T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "融资"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNYllNeVd2VDZFRU5MbWVPeldmbUJWZktCcllPS2tsVkVLUzRBenhOTXVybEdlQzltTEh0ZEdDX2dzZnl3dy1vX0F4X2tyZXR4SWsySGJGaHhDbUNkSC1OTUNlSDFHQzBWdTM1U3hPM2tONHU1U0lVLVJ0NEhxSjhJRm1udWdwWUM1am5aM0hGd25lNE1oQ0ZGUVJFTWVnMEs2NVNWTTBfODFlQXVaR0tZUm9VdWxOaGxpZ2RzWGxpa3dOdlBlSHJETmlWWQ?oc=5\" target=\"_blank\">How Claude Became an Accomplice in a Plot to Steal a Startup’s Entire Codebase</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
+   "fetched_at": "2026-12-13T18:42:28+00:00"
+  },
+  {
+   "id": "web-875-9a7e0112e8",
+   "source_id": "news",
+   "source_name": "UN News",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "【专题报道 I 前方视野】技术超前，保护落后：人工智能如何改变儿童面临的风险 - UN News",
+   "summary": "【专题报道 I 前方视野】技术超前，保护落后：人工智能如何改变儿童面临的风险 &nbsp;&nbsp; UN News",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4TFg5ZW84QUJWTl9fdWlabjh1VXdqUzM2MzdyeDhRZThFRVJQWGtDbTd3OXhFRE90aFJSOGpxQ2pwb0lKelR0bE01UFo4V1c5SmVJbGV0bw?oc=5",
+   "published_at": "2026-12-02T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4TFg5ZW84QUJWTl9fdWlabjh1VXdqUzM2MzdyeDhRZThFRVJQWGtDbTd3OXhFRE90aFJSOGpxQ2pwb0lKelR0bE01UFo4V1c5SmVJbGV0bw?oc=5\" target=\"_blank\">【专题报道 I 前方视野】技术超前，保护落后：人工智能如何改变儿童面临的风险</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN News</font>",
+   "fetched_at": "2026-12-13T18:42:28+00:00"
   }
  ]
 }

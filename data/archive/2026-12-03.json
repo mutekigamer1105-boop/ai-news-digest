@@ -13106,6 +13106,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOVzFxbVdQUEs4SW1hdXV1eWRMcHc1X2RoZFNKeC1mcHNUZGIyWVlUNjdoellEY2Q3dWwzY3FRYnhsTUFOMWc0SUNpSk1ldlNLR1VRSkgzcmJ3VFlSLXVGNElvMVZicGtMeXRQRFRxRFF2dXJ5MWFCQ0V0WlN2dzRRZVUzMDhocm4wVXVfQlBnOFl4Wnc?oc=5\" target=\"_blank\">安全保密提醒：这些事，AI大模型不能做！</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">京报网</font>",
    "fetched_at": "2026-12-12T19:08:37+00:00"
+  },
+  {
+   "id": "web-740-d681182ce6",
+   "source_id": "news",
+   "source_name": "Yahoo Finance",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "China’s MiniMax surges after release of new M4 AI model - Yahoo Finance",
+   "summary": "China’s MiniMax surges after release of new M4 AI model &nbsp;&nbsp; Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNWI4ZWhYY1g4cVBEbWtnN2dZTTVBWVd3dnEzTklVMlI2N0FqRDQ3ZEZFYlg4VjJtWU55Z0Rrc2FoQlliMnVtbDM4T2VfOHQ5MVI2NTMxWlhYU3lCQmpPUGFjWE03RlhzaG1WVXpLNUwyam5QVnlzT0VfQk9TYWZydXM3dkJnTURKOHJfYTBKS3pKWUM1ZFdJMEdBZw?oc=5",
+   "published_at": "2026-12-03T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNNWI4ZWhYY1g4cVBEbWtnN2dZTTVBWVd3dnEzTklVMlI2N0FqRDQ3ZEZFYlg4VjJtWU55Z0Rrc2FoQlliMnVtbDM4T2VfOHQ5MVI2NTMxWlhYU3lCQmpPUGFjWE03RlhzaG1WVXpLNUwyam5QVnlzT0VfQk9TYWZydXM3dkJnTURKOHJfYTBKS3pKWUM1ZFdJMEdBZw?oc=5\" target=\"_blank\">China’s MiniMax surges after release of new M4 AI model</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+   "fetched_at": "2026-12-13T18:42:28+00:00"
   }
  ]
 }

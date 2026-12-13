@@ -12687,6 +12687,51 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkOXdtbE5OVHhpR1dSMzQtOWNTLVpUMW5sY3h6UFI4c1UtU1BYd0hwTk9wRS1BWlByUHB5Yk5ONXJxa1M4WkhvNTBsQk9nMXd4eXJSR1pJcjZRR3ZNZlhwaQ?oc=5\" target=\"_blank\">Meta扩大个人AI智能体Muse全球推广范围 可连接邮件及日历等应用执行任务</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富网</font>",
    "fetched_at": "2026-12-11T20:19:56+00:00"
+  },
+  {
+   "id": "web-921-5d7b0d93cf",
+   "source_id": "news",
+   "source_name": "京报网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "安全保密提醒：这些事，AI大模型不能做！ - 京报网",
+   "summary": "安全保密提醒：这些事，AI大模型不能做！ &nbsp;&nbsp; 京报网",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEWXY2eS1ZcXRxbmZoRDJuZGU0SGJ5aldKRjRSUXFFdTVjVUdPcXR3dnQxNnpRM3NITzdTUGlka05jTGs3S1N3b21LR2dyNGs4eUswT2w4aUtmUUlOVFI5Vi1rbU9BSVFteG5IcU96c1RQdw?oc=5",
+   "published_at": "2026-12-07T23:22:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型",
+    "治理"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBEWXY2eS1ZcXRxbmZoRDJuZGU0SGJ5aldKRjRSUXFFdTVjVUdPcXR3dnQxNnpRM3NITzdTUGlka05jTGs3S1N3b21LR2dyNGs4eUswT2w4aUtmUUlOVFI5Vi1rbU9BSVFteG5IcU96c1RQdw?oc=5\" target=\"_blank\">安全保密提醒：这些事，AI大模型不能做！</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">京报网</font>",
+   "fetched_at": "2026-12-13T18:42:28+00:00"
+  },
+  {
+   "id": "web-1196-2f2fbdadca",
+   "source_id": "news",
+   "source_name": "blockchain.news",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OPENAI 价格预测：$1,236测试20日均线，动量放缓 - blockchain.news",
+   "summary": "OPENAI 价格预测：$1,236测试20日均线，动量放缓 &nbsp;&nbsp; blockchain.news",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeWlZRHJJR2hMTzhqWGdMamNBNUk5c0JzWndGYW9SSG8yUUtUbV9nYXhEOEFPSWJpWlBFbzJYRFotRlNpbDNDb04yMy1yQTVNZFNvY0JsME1xYWFJM0ljM2hmeHJldVcxbzZlSFZZNm1kS1htU3hkOHRsN3VtTWtLVUhGR2cxSXMwYlZKZlAzRUx4T0xldkZfbXlB?oc=5",
+   "published_at": "2026-12-07T08:32:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPeWlZRHJJR2hMTzhqWGdMamNBNUk5c0JzWndGYW9SSG8yUUtUbV9nYXhEOEFPSWJpWlBFbzJYRFotRlNpbDNDb04yMy1yQTVNZFNvY0JsME1xYWFJM0ljM2hmeHJldVcxbzZlSFZZNm1kS1htU3hkOHRsN3VtTWtLVUhGR2cxSXMwYlZKZlAzRUx4T0xldkZfbXlB?oc=5\" target=\"_blank\">OPENAI 价格预测：$1,236测试20日均线，动量放缓</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">blockchain.news</font>",
+   "fetched_at": "2026-12-13T18:42:28+00:00"
   }
  ]
 }

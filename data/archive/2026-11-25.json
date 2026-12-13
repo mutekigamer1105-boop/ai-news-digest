@@ -12736,6 +12736,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOVGgxcnppdHlITjc1a0xfYldHbnA0dlB5d1JoN0Y4N0RYUmt1ZXJSMTF6WmRvX013YkF3Z1lHem5rdUE0QjVJWWhDQi1JbkpsVzd1anNiYkxXRzVCVXprMmd0UjV2eERVU1p2bS1jc0lfU1dlcURqemhXOU5NeHI0Q09FMFZCN0pMVDlMckFBeGc4WHpmei0xOHhVS1V2QQ?oc=5\" target=\"_blank\">Your AI Startup’s Exit Is Being Shaped By The Deals You Sign Today</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Crunchbase News</font>",
    "fetched_at": "2026-12-06T12:46:42+00:00"
+  },
+  {
+   "id": "web-746-623a9e9fd8",
+   "source_id": "news",
+   "source_name": "SemiAnalysis",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Evaluating Recent Model Releases on GDPx - SemiAnalysis",
+   "summary": "Evaluating Recent Model Releases on GDPx &nbsp;&nbsp; SemiAnalysis",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1NUmJpZ09QLUZLUUw4R2RqXzBoMWhkTlotUXBva1ZRNW1YNHhSbFNXcjgzR25wNzJ3VzZ5SEJzVXhoMUZxbnpHV1U4YXprUnA0eW9ac1JGSkFIV19iX3J3aGJqUHM1eFpLMlVHNkFOaTZORjVhNFVIblJB?oc=5",
+   "published_at": "2026-11-25T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1NUmJpZ09QLUZLUUw4R2RqXzBoMWhkTlotUXBva1ZRNW1YNHhSbFNXcjgzR25wNzJ3VzZ5SEJzVXhoMUZxbnpHV1U4YXprUnA0eW9ac1JGSkFIV19iX3J3aGJqUHM1eFpLMlVHNkFOaTZORjVhNFVIblJB?oc=5\" target=\"_blank\">Evaluating Recent Model Releases on GDPx</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SemiAnalysis</font>",
+   "fetched_at": "2026-12-13T18:42:28+00:00"
   }
  ]
 }
