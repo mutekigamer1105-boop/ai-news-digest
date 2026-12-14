@@ -9527,6 +9527,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBmemVUdmdZOU9rSHkyUERNV1dHN1pOczhOZjhXeng1U1hsVzFFdXRyMFRsa25PaDd0TUVkUkJkR1JyQm8tZE9oRUdlYVFrMGNIR0NFMzRjWmtTT2RFbGpDMWNLM3g2bGtEMmZhcHdQUVpuRThZ?oc=5\" target=\"_blank\">外交部部长助理刘彬出席第四期人工智能能力建设研讨班开班式— 中华人民共和国外交部</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中华人民共和国外交部</font>",
    "fetched_at": "2026-10-25T08:51:01+00:00"
+  },
+  {
+   "id": "web-1132-1fc0ebbfdb",
+   "source_id": "news",
+   "source_name": "InfoQ.cn",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI 首曝“AI 造 AI”内部数据，2028 年冲击 AI 研究员！黄仁勋高调祝贺：AGI 已到来 - InfoQ.cn",
+   "summary": "OpenAI 首曝“AI 造 AI”内部数据，2028 年冲击 AI 研究员！黄仁勋高调祝贺：AGI 已到来 &nbsp;&nbsp; InfoQ.cn",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96ems4SEYySDlhdEpSVkpsVmR6MzhiRmdsSzdsN1BDSURzZjN3NVhnRHdxOW94N1lzdi10ZU12S3FNRk5IOWRZMmdsZTFFQzl2LVdvT2liMHJjRGxrMUE?oc=5",
+   "published_at": "2026-09-07T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE96ems4SEYySDlhdEpSVkpsVmR6MzhiRmdsSzdsN1BDSURzZjN3NVhnRHdxOW94N1lzdi10ZU12S3FNRk5IOWRZMmdsZTFFQzl2LVdvT2liMHJjRGxrMUE?oc=5\" target=\"_blank\">OpenAI 首曝“AI 造 AI”内部数据，2028 年冲击 AI 研究员！黄仁勋高调祝贺：AGI 已到来</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">InfoQ.cn</font>",
+   "fetched_at": "2026-12-14T20:15:53+00:00"
   }
  ]
 }

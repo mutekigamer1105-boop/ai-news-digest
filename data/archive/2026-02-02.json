@@ -43,6 +43,29 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNQnBpM2VsVE1FSmtfRzFidG4wcWJwYnZqRE1JZ0hLY0o3VEhuaEZDV2hlcTA3ZmZ5NDVkR2ZOQXlhRVpsWHdHZnZLVTdIS01Mc2lVZEVHZHJwTm9TVzdBWTZFUW1hMGdCNDVsMXE2aW9OSTdkNDNpRnd4QmZMNm1KOA?oc=5\" target=\"_blank\">AI智能体决策不应架空人类“数字主权”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新华网</font>",
    "fetched_at": "2026-10-21T09:00:53+00:00"
+  },
+  {
+   "id": "web-1203-b132018517",
+   "source_id": "news",
+   "source_name": "Cryptopolitan",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI表示对Nvidia推理硬件不满意，现在正在考虑AMD、Cerebras、Groq - Cryptopolitan",
+   "summary": "OpenAI表示对Nvidia推理硬件不满意，现在正在考虑AMD、Cerebras、Groq &nbsp;&nbsp; Cryptopolitan",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HRE5nUFhOa2sxdU9ybmoya2xFaUR6TXY1WE43TmlUT2ljUUxNV09oOGFtWk0yZ0xRZ0FDdHVQd1ZGaDM4X0Ffdms4TTE1ak9ROVZLUmt2YkM5cHpDUERWQWNUczdnZjRQQzVGQ3FOVE5VT0lVdUhEMGI4dHY?oc=5",
+   "published_at": "2026-02-02T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "算力",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE5HRE5nUFhOa2sxdU9ybmoya2xFaUR6TXY1WE43TmlUT2ljUUxNV09oOGFtWk0yZ0xRZ0FDdHVQd1ZGaDM4X0Ffdms4TTE1ak9ROVZLUmt2YkM5cHpDUERWQWNUczdnZjRQQzVGQ3FOVE5VT0lVdUhEMGI4dHY?oc=5\" target=\"_blank\">OpenAI表示对Nvidia推理硬件不满意，现在正在考虑AMD、Cerebras、Groq</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cryptopolitan</font>",
+   "fetched_at": "2026-12-14T20:15:53+00:00"
   }
  ]
 }

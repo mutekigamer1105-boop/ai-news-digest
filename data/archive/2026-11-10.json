@@ -14544,6 +14544,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE94WGhhb0lDWkFmZEZTclZGOF9IZW82Zy1teF9pbmFGQm43cFBpdW1pRTdkU1NGSTJqU2R5a0FiMXZUbGFES09nVXNNTnJydUtIaHFISjJYMlJnSTJsR0F1a3VYWjRZTEFHenZOdnlTNXJQOGU1ZEIzTXAzdw?oc=5\" target=\"_blank\">What affects chain-of-thought monitorability across the model lifecycle?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
    "fetched_at": "2026-12-06T12:46:42+00:00"
+  },
+  {
+   "id": "web-1200-6e3dbb5b6b",
+   "source_id": "news",
+   "source_name": "Cryptopolitan",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "台积电批准10亿美元投资，分别投向Anthropic IPO与OpenAI私募轮 - Cryptopolitan",
+   "summary": "台积电批准10亿美元投资，分别投向Anthropic IPO与OpenAI私募轮 &nbsp;&nbsp; Cryptopolitan",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaXhtY1ZKZU1GM191S2E2RE9sMHRXcUdJTEVmcDdXOVd5STdxbHdhcWxkRi1JZEZUMlVUdlVYNW56TEFxOGFRLXJjSkI3UXoyR2xSUGVJQkNZV2F0Q1F2VDhPZ1h3NlAwTEFvY3ZPUF9Lb01MM1JLQUNKQmFaeUxFWnpmSjJ0dw?oc=5",
+   "published_at": "2026-11-10T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNaXhtY1ZKZU1GM191S2E2RE9sMHRXcUdJTEVmcDdXOVd5STdxbHdhcWxkRi1JZEZUMlVUdlVYNW56TEFxOGFRLXJjSkI3UXoyR2xSUGVJQkNZV2F0Q1F2VDhPZ1h3NlAwTEFvY3ZPUF9Lb01MM1JLQUNKQmFaeUxFWnpmSjJ0dw?oc=5\" target=\"_blank\">台积电批准10亿美元投资，分别投向Anthropic IPO与OpenAI私募轮</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cryptopolitan</font>",
+   "fetched_at": "2026-12-14T20:15:53+00:00"
   }
  ]
 }
