@@ -8930,6 +8930,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9ScVotSFNubUFsUXphSFVPNWQ0UFNoaUlKOFpwejZ2UVh5LWRiUDB3emFhaGZKT0pPSWF3ejMxdnQwZ1JTbFktcGoycTdUNXluZnlpUENvYndkcktiS2xWcFFUVzdNZ0FXQjJHSGRlTDRWbE80ZEY3dFNRdw?oc=5\" target=\"_blank\">Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NVIDIA Blog</font>",
    "fetched_at": "2026-12-13T18:42:28+00:00"
+  },
+  {
+   "id": "web-91-14ec067b81",
+   "source_id": "cnbc-tech",
+   "source_name": "CNBC Tech",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.85,
+   "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap - CNBC",
+   "summary": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap &nbsp;&nbsp; CNBC",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDYU5xV3NBM3R3Y3R4TFB3MnhVMWE3cjNBU1BXSHFQamcycVFzTnJtdk1fdUFwV2xOMUg1V0t5SzN0amtSMnAzS0k3SjYtOGZCLUFRcENWWlBfZ0g0R1QzYS1RRWk3SVVmMzZB0gFwQVVfeXFMTkJhb2xZLVllUEdDM2ZEeG9ITmd3clRDUlJrc3M5dGI5NDZRdGl1c0pCd2ZOdkpNUVVZRWZzTXQ2eXFUUkhsZ25MU2phd3hxY3VIVS1BUlk2c1FwZ3o0WkI5WjlNRGQwaEVRQk1iOVBSdw?oc=5",
+   "published_at": "2026-12-10T07:24:51+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBDYU5xV3NBM3R3Y3R4TFB3MnhVMWE3cjNBU1BXSHFQamcycVFzTnJtdk1fdUFwV2xOMUg1V0t5SzN0amtSMnAzS0k3SjYtOGZCLUFRcENWWlBfZ0g0R1QzYS1RRWk3SVVmMzZB0gFwQVVfeXFMTkJhb2xZLVllUEdDM2ZEeG9ITmd3clRDUlJrc3M5dGI5NDZRdGl1c0pCd2ZOdkpNUVVZRWZzTXQ2eXFUUkhsZ25MU2phd3hxY3VIVS1BUlk2c1FwZ3o0WkI5WjlNRGQwaEVRQk1iOVBSdw?oc=5\" target=\"_blank\">Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+   "fetched_at": "2026-12-15T23:57:40+00:00"
   }
  ]
 }

@@ -21,6 +21,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qT0FkTjhXMzc0RTVETERzeEE1anE3SzY1TFJyLURtcW9UbDJmcjBGcFJHaTFWVDF4TjdDQmRuRUZFWEZzTHZMTDF3ZnV0VEROeW4zVlNUcHpfT1hpOWI0V2lqQk8?oc=5\" target=\"_blank\">Satellite-Text-Prompted Large Language Model for Photovoltaic Power Forecasting</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Association for the Advancement of Artificial Intelligence</font>",
    "fetched_at": "2026-11-01T10:55:34+00:00"
+  },
+  {
+   "id": "web-1171-9e09fc6bbd",
+   "source_id": "news",
+   "source_name": "Financial Times Chinese",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Charting the OpenAI ‘ecosystem’ - Financial Times Chinese",
+   "summary": "Charting the OpenAI ‘ecosystem’ &nbsp;&nbsp; Financial Times Chinese",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wbGRlMVlZcDFmVWQzSlRMNmFDRWdlWUJFUWVDSTBBZVFJMkdRbzdnVTI1Tms0TktXYnN5cHR5ZlBZa3dMaWU5QkkycEtQU2dGOXh3RFR0UmZ1eWs?oc=5",
+   "published_at": "2026-03-28T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wbGRlMVlZcDFmVWQzSlRMNmFDRWdlWUJFUWVDSTBBZVFJMkdRbzdnVTI1Tms0TktXYnN5cHR5ZlBZa3dMaWU5QkkycEtQU2dGOXh3RFR0UmZ1eWs?oc=5\" target=\"_blank\">Charting the OpenAI ‘ecosystem’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times Chinese</font>",
+   "fetched_at": "2026-12-15T23:57:40+00:00"
   }
  ]
 }

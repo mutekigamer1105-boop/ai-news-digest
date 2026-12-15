@@ -12732,6 +12732,27 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPeWlZRHJJR2hMTzhqWGdMamNBNUk5c0JzWndGYW9SSG8yUUtUbV9nYXhEOEFPSWJpWlBFbzJYRFotRlNpbDNDb04yMy1yQTVNZFNvY0JsME1xYWFJM0ljM2hmeHJldVcxbzZlSFZZNm1kS1htU3hkOHRsN3VtTWtLVUhGR2cxSXMwYlZKZlAzRUx4T0xldkZfbXlB?oc=5\" target=\"_blank\">OPENAI 价格预测：$1,236测试20日均线，动量放缓</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">blockchain.news</font>",
    "fetched_at": "2026-12-13T18:42:28+00:00"
+  },
+  {
+   "id": "web-889-74717d23ac",
+   "source_id": "news",
+   "source_name": "联合早报",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "新晶片限制措施或进一步拉大中美AI差距 - 联合早报",
+   "summary": "新晶片限制措施或进一步拉大中美AI差距 &nbsp;&nbsp; 联合早报",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aV1NRUFBhNV93ZjktcElCVzVXbnVVYkd4emFDRnNMYWhrOFBGRDFUX1VHX0R3MFZIUFZKanFOYmctcUVwQUs4RVczbzMzQXNwd0lMWFA3YzBVcXd4RjhDYnYwTFlyRHJzX3Vv?oc=5",
+   "published_at": "2026-12-07T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1aV1NRUFBhNV93ZjktcElCVzVXbnVVYkd4emFDRnNMYWhrOFBGRDFUX1VHX0R3MFZIUFZKanFOYmctcUVwQUs4RVczbzMzQXNwd0lMWFA3YzBVcXd4RjhDYnYwTFlyRHJzX3Vv?oc=5\" target=\"_blank\">新晶片限制措施或进一步拉大中美AI差距</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">联合早报</font>",
+   "fetched_at": "2026-12-15T23:57:40+00:00"
   }
  ]
 }

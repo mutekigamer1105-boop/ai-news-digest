@@ -11990,6 +11990,50 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIZXpXZW9VeEh1bTBKZ2RqSjJrSG9zVEx4b0pXRGRtRndWWVZtWEU3VHEwbzJmQmtnYVk1eEdzQk1ZNVRFdWt3eGRhejEySFNMTEtpTzZsQW5TTkg3NHRVYg?oc=5\" target=\"_blank\">“GPT时刻”临近！物理AI 大佬研判：明年有惊喜！</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富网</font>",
    "fetched_at": "2026-12-14T20:15:53+00:00"
+  },
+  {
+   "id": "web-1124-37d94b57bd",
+   "source_id": "news",
+   "source_name": "mobidevices.com",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI 发布 GPT-6.3 Astra：使用额度是 GPT-6.2 Astra 的三倍 - mobidevices.com",
+   "summary": "OpenAI 发布 GPT-6.3 Astra：使用额度是 GPT-6.2 Astra 的三倍 &nbsp;&nbsp; mobidevices.com",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LMU9XbGZMQWM2cG9BN29haVI4blpSdE1GQnJjdWVtbHVuUldpT2pXOGNlR3NGUEhxejZTbmVXRUwyRWNUVDVzQURQNFo2YVlYak44WmQtRGxvMUE?oc=5",
+   "published_at": "2026-12-11T20:06:27+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LMU9XbGZMQWM2cG9BN29haVI4blpSdE1GQnJjdWVtbHVuUldpT2pXOGNlR3NGUEhxejZTbmVXRUwyRWNUVDVzQURQNFo2YVlYak44WmQtRGxvMUE?oc=5\" target=\"_blank\">OpenAI 发布 GPT-6.3 Astra：使用额度是 GPT-6.2 Astra 的三倍</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">mobidevices.com</font>",
+   "fetched_at": "2026-12-15T23:57:40+00:00"
+  },
+  {
+   "id": "web-112-fd40fb6d24",
+   "source_id": "news",
+   "source_name": "Yahoo Finance",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal - Yahoo Finance",
+   "summary": "AI agent Instinct rolls out its own app ahead of WhatsApp removal &nbsp;&nbsp; Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVFhNMmxteGRocnQtMzdTU3NudDNKNTYyVkZoNXJmdGt1cFJ5RTFQWjBueEJ6aVFIcHRwYnRLYmFJMl9RRFg1X0xBei1FVF8zTktybFVqYmQ0Y1hoRnVsc1NYNktTUW13bEFLX2l0WUktUE84bmw2WXdQRlludFY4V3g1Q25zenBtM09hUlZqeGR3S001TXc?oc=5",
+   "published_at": "2026-12-11T07:41:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPVFhNMmxteGRocnQtMzdTU3NudDNKNTYyVkZoNXJmdGt1cFJ5RTFQWjBueEJ6aVFIcHRwYnRLYmFJMl9RRFg1X0xBei1FVF8zTktybFVqYmQ0Y1hoRnVsc1NYNktTUW13bEFLX2l0WUktUE84bmw2WXdQRlludFY4V3g1Q25zenBtM09hUlZqeGR3S001TXc?oc=5\" target=\"_blank\">AI agent Instinct rolls out its own app ahead of WhatsApp removal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+   "fetched_at": "2026-12-15T23:57:40+00:00"
   }
  ]
 }

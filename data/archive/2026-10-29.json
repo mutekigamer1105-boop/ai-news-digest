@@ -11162,6 +11162,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ0pHTHU4MFBydEw5dVdUUTd3X0kyaDRNUm5LREUtV3JjcENIaDlOd1FSRGZBTG9Ub1E0eFVOc25HdUlxVEkzLUFlbmlHYVlWYWpsSXBESHI2U0RrQnMtLV84eHQzcFVXUTZGbWpMQUlNbzN4b2EyUkVXLU9OX1B6Z1k3X2Qzai1ENEo5a21VQ05CUQ?oc=5\" target=\"_blank\">AI usage, large language model dependence, and critical thinking among university students: the mediating roles of metacognitive awareness and AI literacy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Frontiers</font>",
    "fetched_at": "2026-11-30T14:45:19+00:00"
+  },
+  {
+   "id": "web-290-3b056bddfa",
+   "source_id": "news",
+   "source_name": "HP",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "What Is a Large Language Model? LLMs, Tokens, and Context Windows Explained - HP",
+   "summary": "What Is a Large Language Model? LLMs, Tokens, and Context Windows Explained &nbsp;&nbsp; HP",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IUUtGVk04TFBUekJEYi0xTmJTb3NsSS1lZnJ5dHV6al9DeWFfdzkzMjhkTzFCbWp3OVo3NFRmVjFmOFBkSkpFR1JmQnVsUGRMcWRtWHhCdG1TZDJudFRIdkx4OHF3cUp1ZHVoaldmYk5hUXJESXNJb3N2eWlmNmM?oc=5",
+   "published_at": "2026-10-29T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1IUUtGVk04TFBUekJEYi0xTmJTb3NsSS1lZnJ5dHV6al9DeWFfdzkzMjhkTzFCbWp3OVo3NFRmVjFmOFBkSkpFR1JmQnVsUGRMcWRtWHhCdG1TZDJudFRIdkx4OHF3cUp1ZHVoaldmYk5hUXJESXNJb3N2eWlmNmM?oc=5\" target=\"_blank\">What Is a Large Language Model? LLMs, Tokens, and Context Windows Explained</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">HP</font>",
+   "fetched_at": "2026-12-15T23:57:40+00:00"
   }
  ]
 }
