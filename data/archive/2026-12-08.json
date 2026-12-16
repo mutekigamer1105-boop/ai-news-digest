@@ -12647,6 +12647,48 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBkV29lN3hLVHVITWhBVUllMVNtMTNpbXF0TWV3Q1lScVpXMFBZVFpFNmFYSWlXZlpuOHhaUERfeWFUQ3Q3U0JWVlhPd3V3V3l0THBucEN6SExJX3FNM2xmVWlJUE9OTUdXVmF4cV9DWkdtV0tJRXNvbQ?oc=5\" target=\"_blank\">警惕涉密信息泄露风险！这些事AI大模型不能做</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">央视网</font>",
    "fetched_at": "2026-12-13T18:42:28+00:00"
+  },
+  {
+   "id": "web-348-ed86dbb76c",
+   "source_id": "news",
+   "source_name": "Yahoo Finance",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Anthropic bans Claude usage for cracking 'widely used cryptography' - Yahoo Finance",
+   "summary": "Anthropic bans Claude usage for cracking 'widely used cryptography' &nbsp;&nbsp; Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa2hiWmVHWER4cXlRWUdVcmVlWjM2eGV4Z1ItLVZzU3lkYTV1RWdFUzF4NWNwWEtsX3ljRjdRcVFkN05WMzJ5NGNucFlGSlJWaktCbFUzdndSTl9ZNS05WENwS3lzZ3FuWkRjOHlGWHlJSnRRMWFaazk4WVR0ZElCcl9hdE5NaGFkT2pPMG9ySTIya0hHRVhOWDBzUHJIdk9OYzlRY2RLQnplM09CWEpaU0tWT1NsN2VvXzlDN1BvT3BTOW8?oc=5",
+   "published_at": "2026-12-08T19:03:56+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa2hiWmVHWER4cXlRWUdVcmVlWjM2eGV4Z1ItLVZzU3lkYTV1RWdFUzF4NWNwWEtsX3ljRjdRcVFkN05WMzJ5NGNucFlGSlJWaktCbFUzdndSTl9ZNS05WENwS3lzZ3FuWkRjOHlGWHlJSnRRMWFaazk4WVR0ZElCcl9hdE5NaGFkT2pPMG9ySTIya0hHRVhOWDBzUHJIdk9OYzlRY2RLQnplM09CWEpaU0tWT1NsN2VvXzlDN1BvT3BTOW8?oc=5\" target=\"_blank\">Anthropic bans Claude usage for cracking 'widely used cryptography'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+   "fetched_at": "2026-12-16T14:59:05+00:00"
+  },
+  {
+   "id": "web-337-3e3b5a1898",
+   "source_id": "anthropic",
+   "source_name": "Anthropic",
+   "source_type": "official",
+   "source_lang": "en",
+   "source_credibility": 1.0,
+   "title": "Using Claude to find a new dwarf planet candidate in public telescope data - Anthropic",
+   "summary": "Using Claude to find a new dwarf planet candidate in public telescope data &nbsp;&nbsp; Anthropic",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5",
+   "published_at": "2026-12-08T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5\" target=\"_blank\">Using Claude to find a new dwarf planet candidate in public telescope data</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anthropic</font>",
+   "fetched_at": "2026-12-16T14:59:05+00:00"
   }
  ]
 }

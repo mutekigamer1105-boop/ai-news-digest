@@ -42,6 +42,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2WFBCQUpQRUEtdno4emw5S3RXYmxDSTMxazdScjdpYjZGTGxfbDFvV0xLT0JNcWQxbjdQNU9pd0djNE1WOWMzbmlnbHVfdkpUbEY4Mm4wTjhWYlNiakxoTVdWRVE?oc=5\" target=\"_blank\">Weekly AI Startup Funding: October 5 to October 11, 2025</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AI Funding Tracker</font>",
    "fetched_at": "2026-11-18T12:30:41+00:00"
+  },
+  {
+   "id": "web-1090-e8b063e5e3",
+   "source_id": "news",
+   "source_name": "CoinDesk",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "比特币（BTC）矿工 BITF、CIFR、IREN、MARA 因 OpenAI 合作推动加密股票反弹 - CoinDesk",
+   "summary": "比特币（BTC）矿工 BITF、CIFR、IREN、MARA 因 OpenAI 合作推动加密股票反弹 &nbsp;&nbsp; CoinDesk",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa2ZudjNCcEtHWmgyQldUUHpPSEJCYk9VYWN0VnNPQVY2Q194ZURybDdMS0hoYmR2QWdqcGlWSFBhVTZJRzZvNWZrWnBhckVkU0VLeVpLLUxiQlJIZExaOG9VOExqcUlhQ0xKRUFPWGI0ZDNQZE95SFlrZDZPMk4xQVc4dExpSUlxa1lUVklyb2FHLTlza2RHbGpyREVnMzE0XzNDa3huN2Uya08yMTFyanpyUGM0RUFCSjhnWFBWMjFPWjA?oc=5",
+   "published_at": "2025-10-13T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa2ZudjNCcEtHWmgyQldUUHpPSEJCYk9VYWN0VnNPQVY2Q194ZURybDdMS0hoYmR2QWdqcGlWSFBhVTZJRzZvNWZrWnBhckVkU0VLeVpLLUxiQlJIZExaOG9VOExqcUlhQ0xKRUFPWGI0ZDNQZE95SFlrZDZPMk4xQVc4dExpSUlxa1lUVklyb2FHLTlza2RHbGpyREVnMzE0XzNDa3huN2Uya08yMTFyanpyUGM0RUFCSjhnWFBWMjFPWjA?oc=5\" target=\"_blank\">比特币（BTC）矿工 BITF、CIFR、IREN、MARA 因 OpenAI 合作推动加密股票反弹</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CoinDesk</font>",
+   "fetched_at": "2026-12-16T14:59:05+00:00"
   }
  ]
 }

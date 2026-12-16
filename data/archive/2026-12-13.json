@@ -6994,6 +6994,49 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jOEJiT0tfUnIwQ2dJVTl1UGl3RktiN2Vidlo2aG9FemZOdjR6c2NOajdUZE1ac2VMNFYtd0Npd05LMGRmQndxYmRUNks2Q01DNE1ZbFVrR0w1aVVYcU9B?oc=5\" target=\"_blank\">AI智能体从L1到L5：核心能力、产业格局与落地避坑指南</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
    "fetched_at": "2026-12-15T23:57:40+00:00"
+  },
+  {
+   "id": "web-86-49c1ad5547",
+   "source_id": "news",
+   "source_name": "Yahoo Finance",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Want to Make a Fortune in Artificial Intelligence? Start With These 3 Stocks. - Yahoo Finance",
+   "summary": "Want to Make a Fortune in Artificial Intelligence? Start With These 3 Stocks. &nbsp;&nbsp; Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRzNSNVIzYkc2V1JOQjkyblpoc1N5MFRxdUNFT3U5LWFMalQ1TldRSGVYWGNSbUNIRHB5U3BPRFV4VW8xMlJCbFBaQXppWkJ6a3Rub2JmenRzYkhPcjAzNXFFR2U2bXRIR2ZwRWtMMHNfUUsyLXdVdFMtN3FnNDNGVGxQcnN6WHU3VUg1OThOZVdNNkJEd1Z1YmQtS0N6RlRiMnRXSlBhcjVaUQ?oc=5",
+   "published_at": "2026-12-13T18:50:02+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRzNSNVIzYkc2V1JOQjkyblpoc1N5MFRxdUNFT3U5LWFMalQ1TldRSGVYWGNSbUNIRHB5U3BPRFV4VW8xMlJCbFBaQXppWkJ6a3Rub2JmenRzYkhPcjAzNXFFR2U2bXRIR2ZwRWtMMHNfUUsyLXdVdFMtN3FnNDNGVGxQcnN6WHU3VUg1OThOZVdNNkJEd1Z1YmQtS0N6RlRiMnRXSlBhcjVaUQ?oc=5\" target=\"_blank\">Want to Make a Fortune in Artificial Intelligence? Start With These 3 Stocks.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+   "fetched_at": "2026-12-16T14:59:05+00:00"
+  },
+  {
+   "id": "web-991-023fd4ecbd",
+   "source_id": "news",
+   "source_name": "CSDN",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI智能体五级演进：从会聊天到能干活的工程化路径 - CSDN",
+   "summary": "AI智能体五级演进：从会聊天到能干活的工程化路径 &nbsp;&nbsp; CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fcUtJXzFPdVBlRlVIakNmWDhmbVF2MERONEk3OVFYQ05jQ0ZzQm1IamlzSWRaVUdvRUdQWlhydFZEQU92ckd1b3BrMjlLdlg4SXphZk92VHBKcDJ1VTlz?oc=5",
+   "published_at": "2026-12-13T05:56:23+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fcUtJXzFPdVBlRlVIakNmWDhmbVF2MERONEk3OVFYQ05jQ0ZzQm1IamlzSWRaVUdvRUdQWlhydFZEQU92ckd1b3BrMjlLdlg4SXphZk92VHBKcDJ1VTlz?oc=5\" target=\"_blank\">AI智能体五级演进：从会聊天到能干活的工程化路径</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
+   "fetched_at": "2026-12-16T14:59:05+00:00"
   }
  ]
 }

@@ -5361,6 +5361,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNOUNGcnRPT1FDazQ0LS1mQlFOSk9zbWNDaFFMdnJuNUNYaXJpWEdqWWdlekNmUnJRcHBCOGZ3S1pwZmNRSnB3eDZ3dlNhX3Nkd1pIT045THE0T2dkOXJTdUNid3lOQXJ5bHZaN3BkRF9ieFM0XzRRYm9RdnhBeENkTGNGb0NNUkp3TGd2WUY0Q2pfbWJabndrZXVmTEdBV2xZZjFIeTRn?oc=5\" target=\"_blank\">Large Language Models: How to Choose and Specialize LLMs for Production</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Snowflake</font>",
    "fetched_at": "2026-10-01T04:06:56+00:00"
+  },
+  {
+   "id": "web-141-05182c4d37",
+   "source_id": "news",
+   "source_name": "Nature",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Multilingual large language models do not comprehend all natural languages to equal degrees - Nature",
+   "summary": "Multilingual large language models do not comprehend all natural languages to equal degrees &nbsp;&nbsp; Nature",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqZ2wyWXhHNVU0cFFjMENDUEJ4cllFdFdyR05FNWg5SEZndXprc0diT1A0Y0NwRFA1NnVkX2NrYWt4UmpBTHo2Z2JoT2pfRFI5dXJNdnlvMHRmMWU1MXNZ?oc=5",
+   "published_at": "2026-09-05T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqZ2wyWXhHNVU0cFFjMENDUEJ4cllFdFdyR05FNWg5SEZndXprc0diT1A0Y0NwRFA1NnVkX2NrYWt4UmpBTHo2Z2JoT2pfRFI5dXJNdnlvMHRmMWU1MXNZ?oc=5\" target=\"_blank\">Multilingual large language models do not comprehend all natural languages to equal degrees</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nature</font>",
+   "fetched_at": "2026-12-16T14:59:05+00:00"
   }
  ]
 }

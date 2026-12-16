@@ -11601,6 +11601,246 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE13dDNBN3U5ZHlNaTE1UWo2RUhVZXhmOWtTeVNUamhaQmJiQlhzQnFQVGRBel9GSnUxcWowcGJ5c1ZSR2tkcnlrdUJTVEQ3eDVWVnNZ?oc=5\" target=\"_blank\">MiniMax Bounces Back Strongly with One Standout Model After Dipping Below Its Issue Price</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">36Kr</font>",
    "fetched_at": "2026-12-15T23:57:40+00:00"
+  },
+  {
+   "id": "web-239-25b67ab645",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "en",
+   "source_credibility": 1.0,
+   "title": "How teams across MIXI build software with Codex - OpenAI",
+   "summary": "How teams across MIXI build software with Codex &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40Qi1LbEYzc293QjVDWElKMndVLU5nTElXS3JzaEFBQ1dVam80dmVHYmlzby1KRXZnYlBNb0hJWFZBTW5Tcks0eElPLXJGTUJLSXVRUndzcnd6eFVPU1JVNW9COEhzcDA?oc=5",
+   "published_at": "2026-12-14T23:26:15+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40Qi1LbEYzc293QjVDWElKMndVLU5nTElXS3JzaEFBQ1dVam80dmVHYmlzby1KRXZnYlBNb0hJWFZBTW5Tcks0eElPLXJGTUJLSXVRUndzcnd6eFVPU1JVNW9COEhzcDA?oc=5\" target=\"_blank\">How teams across MIXI build software with Codex</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2026-12-16T14:59:05+00:00"
+  },
+  {
+   "id": "web-1099-2b8a781c3b",
+   "source_id": "news",
+   "source_name": "blockchain.news",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI 在超智能研究中优先考虑人类理解 - blockchain.news",
+   "summary": "OpenAI 在超智能研究中优先考虑人类理解 &nbsp;&nbsp; blockchain.news",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRUU4UHZPa29yVzRSMWV2ZGd6aXZCYVprZGtTVXNxRHQxbDdaZm9naFdFSFpyZnVyY0ZkZ3Z2VklTWnRWYzlLQnpiTm5ZY0ZZei1wNjRHLVdzSmN6TzVQVXUzMDdBTUpHSnJlUDJRWkJjVXVtS3J2RkVHdjlQU1dhZGdn?oc=5",
+   "published_at": "2026-12-14T22:18:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQRUU4UHZPa29yVzRSMWV2ZGd6aXZCYVprZGtTVXNxRHQxbDdaZm9naFdFSFpyZnVyY0ZkZ3Z2VklTWnRWYzlLQnpiTm5ZY0ZZei1wNjRHLVdzSmN6TzVQVXUzMDdBTUpHSnJlUDJRWkJjVXVtS3J2RkVHdjlQU1dhZGdn?oc=5\" target=\"_blank\">OpenAI 在超智能研究中优先考虑人类理解</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">blockchain.news</font>",
+   "fetched_at": "2026-12-16T14:59:05+00:00"
+  },
+  {
+   "id": "web-922-72312d3176",
+   "source_id": "news",
+   "source_name": "OSCHINA",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "虚幻引擎 5.9 发布，将 AI Agent 接进编辑器的工具层 - OSCHINA",
+   "summary": "虚幻引擎 5.9 发布，将 AI Agent 接进编辑器的工具层 &nbsp;&nbsp; OSCHINA",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10Zm1ucy10ZnRyMjNheURGS3RBX00yZ21RRlJUS0RzVzBXSkVuWXNLWlo2aEJueVlZX0lzVVdiS3QzckhfbDJaNUwxQQ?oc=5",
+   "published_at": "2026-12-14T22:04:36+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE10Zm1ucy10ZnRyMjNheURGS3RBX00yZ21RRlJUS0RzVzBXSkVuWXNLWlo2aEJueVlZX0lzVVdiS3QzckhfbDJaNUwxQQ?oc=5\" target=\"_blank\">虚幻引擎 5.9 发布，将 AI Agent 接进编辑器的工具层</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OSCHINA</font>",
+   "fetched_at": "2026-12-16T14:59:05+00:00"
+  },
+  {
+   "id": "web-526-98b4dc12a4",
+   "source_id": "news",
+   "source_name": "Yahoo Finance",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "94% of AI assistant funding is in startups Big Tech could copy today - Yahoo Finance",
+   "summary": "94% of AI assistant funding is in startups Big Tech could copy today &nbsp;&nbsp; Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZklRems1UF9zZWJ5Y2dscGR4c1d0cG1wQ0RHQ1hBOU1fQTJrYk1RbEtJY1B2bEF4aWdYbXBZVTJWYThudlBMaWRsODB0VFZxNXFIenJiYVJ3YXRRaU42dWZISEpDMXhubGNscVFYUkFtbVd1LThmc1Q0Z1F0VzN3Mllwd0tQcHBuSzRzejJkOWwyeEFDcXd0Uk9KbEs?oc=5",
+   "published_at": "2026-12-14T21:29:41+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "融资"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQZklRems1UF9zZWJ5Y2dscGR4c1d0cG1wQ0RHQ1hBOU1fQTJrYk1RbEtJY1B2bEF4aWdYbXBZVTJWYThudlBMaWRsODB0VFZxNXFIenJiYVJ3YXRRaU42dWZISEpDMXhubGNscVFYUkFtbVd1LThmc1Q0Z1F0VzN3Mllwd0tQcHBuSzRzejJkOWwyeEFDcXd0Uk9KbEs?oc=5\" target=\"_blank\">94% of AI assistant funding is in startups Big Tech could copy today</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+   "fetched_at": "2026-12-16T14:59:05+00:00"
+  },
+  {
+   "id": "web-879-c890eff352",
+   "source_id": "news",
+   "source_name": "36Kr",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "物理AI大模型Scaling新突破 群核科技锚定真实场景落地核心路径 - 36Kr",
+   "summary": "物理AI大模型Scaling新突破 群核科技锚定真实场景落地核心路径 &nbsp;&nbsp; 36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFX2F0RlRaQmtMZW9YS2tDblN4Mmt0U21SR0Q0aXM3YTNoRGpmUDNMUWZSREs3cWFSd2d4MzdjQ1g2S2V2N25rV052Sjl0SjdRS0Fj?oc=5",
+   "published_at": "2026-12-14T20:26:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFX2F0RlRaQmtMZW9YS2tDblN4Mmt0U21SR0Q0aXM3YTNoRGpmUDNMUWZSREs3cWFSd2d4MzdjQ1g2S2V2N25rV052Sjl0SjdRS0Fj?oc=5\" target=\"_blank\">物理AI大模型Scaling新突破 群核科技锚定真实场景落地核心路径</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">36Kr</font>",
+   "fetched_at": "2026-12-16T14:59:05+00:00"
+  },
+  {
+   "id": "web-249-9f0c39f48c",
+   "source_id": "news",
+   "source_name": "Axios",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "What if using a computer were as easy as talking? - Axios",
+   "summary": "What if using a computer were as easy as talking? &nbsp;&nbsp; Axios",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hNGI4Tk9hdWlJd3RuQ2hRZXpIYk9jU0J2NkZZbmY0UklSTW1BLUZ6Q09nXzV2djd5MFhiUkd0NFpjSzlLbG9MWVJOd1Q4TFFzbl9KYmtaaHRHUkl6MWlKbUlLLWc4cjZRZzlZd0dhd0NWZw?oc=5",
+   "published_at": "2026-12-14T19:01:55+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE5hNGI4Tk9hdWlJd3RuQ2hRZXpIYk9jU0J2NkZZbmY0UklSTW1BLUZ6Q09nXzV2djd5MFhiUkd0NFpjSzlLbG9MWVJOd1Q4TFFzbl9KYmtaaHRHUkl6MWlKbUlLLWc4cjZRZzlZd0dhd0NWZw?oc=5\" target=\"_blank\">What if using a computer were as easy as talking?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Axios</font>",
+   "fetched_at": "2026-12-16T14:59:05+00:00"
+  },
+  {
+   "id": "web-405-ab8d2f60fd",
+   "source_id": "news",
+   "source_name": "Unite.AI",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Anthropic Launches Auto Model Router in Beta for Claude Enterprise - Unite.AI",
+   "summary": "Anthropic Launches Auto Model Router in Beta for Claude Enterprise &nbsp;&nbsp; Unite.AI",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORzctMzhFd0lBUG5reDdfM1JQVjhMNThzeGtYd0Eyb3BsMFVzVnMxcjhDZVJoMnNXaFFkN2dXTWd6cTRmcGZJd3R1Z21hWVNLamtkc0pGM2toeVM0RUJmdUpMX1RZTlR5Uk13WUtqWkQwM2QxMEphSTZmMlFBVk9ic3BjN2NFNzJNdFMxNTJTaFpLUQ?oc=5",
+   "published_at": "2026-12-14T17:24:05+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxORzctMzhFd0lBUG5reDdfM1JQVjhMNThzeGtYd0Eyb3BsMFVzVnMxcjhDZVJoMnNXaFFkN2dXTWd6cTRmcGZJd3R1Z21hWVNLamtkc0pGM2toeVM0RUJmdUpMX1RZTlR5Uk13WUtqWkQwM2QxMEphSTZmMlFBVk9ic3BjN2NFNzJNdFMxNTJTaFpLUQ?oc=5\" target=\"_blank\">Anthropic Launches Auto Model Router in Beta for Claude Enterprise</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unite.AI</font>",
+   "fetched_at": "2026-12-16T14:59:05+00:00"
+  },
+  {
+   "id": "web-632-a1437def35",
+   "source_id": "news",
+   "source_name": "Interconnects AI",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty - Interconnects AI",
+   "summary": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty &nbsp;&nbsp; Interconnects AI",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CNkNITnVLQjlqa1AzU3pTUjRDcE5FX3VVQUpaRXNfbHBISTdiTzhTYXQyYnBEcnhrQmtrWmFoLU9kcENyNUwyZTVYUjJabTNaTnhPMk1WRmtvV0dsWGNoRlJRYjRISlVESjZGYkd5U3hZdkI1RU44?oc=5",
+   "published_at": "2026-12-14T13:46:03+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE5CNkNITnVLQjlqa1AzU3pTUjRDcE5FX3VVQUpaRXNfbHBISTdiTzhTYXQyYnBEcnhrQmtrWmFoLU9kcENyNUwyZTVYUjJabTNaTnhPMk1WRmtvV0dsWGNoRlJRYjRISlVESjZGYkd5U3hZdkI1RU44?oc=5\" target=\"_blank\">Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Interconnects AI</font>",
+   "fetched_at": "2026-12-16T14:59:05+00:00"
+  },
+  {
+   "id": "web-74-94ab5fa6ab",
+   "source_id": "news",
+   "source_name": "Nature",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Unlocking new opportunities for mRNA technology and delivery using artificial intelligence - Nature",
+   "summary": "Unlocking new opportunities for mRNA technology and delivery using artificial intelligence &nbsp;&nbsp; Nature",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91Qk51cXZSYVFoZEpoN2gtZER3UkYtdktpcTZaLWhzLVZEU2NHTjJDM1E4a2ROYmRxY2IxY0J4QXRlSFcya1NnZ09OUkZjVzhxSkF5NzhIMzc1b1EyVktN?oc=5",
+   "published_at": "2026-12-14T10:02:38+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE91Qk51cXZSYVFoZEpoN2gtZER3UkYtdktpcTZaLWhzLVZEU2NHTjJDM1E4a2ROYmRxY2IxY0J4QXRlSFcya1NnZ09OUkZjVzhxSkF5NzhIMzc1b1EyVktN?oc=5\" target=\"_blank\">Unlocking new opportunities for mRNA technology and delivery using artificial intelligence</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nature</font>",
+   "fetched_at": "2026-12-16T14:59:05+00:00"
+  },
+  {
+   "id": "web-654-cf15c971eb",
+   "source_id": "news",
+   "source_name": "Fello AI",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "DeepSeek V5 Release Date: What We Know So Far - Fello AI",
+   "summary": "DeepSeek V5 Release Date: What We Know So Far &nbsp;&nbsp; Fello AI",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9MZDQ0aF91RzQ2OV8zOWlpcWt5QzItZXgxeGpRTk8wWGZNZmRJX29DUE5nT0VaNEI5cXFkM2ZfSHcyNElHNEhB?oc=5",
+   "published_at": "2026-12-14T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE9MZDQ0aF91RzQ2OV8zOWlpcWt5QzItZXgxeGpRTk8wWGZNZmRJX29DUE5nT0VaNEI5cXFkM2ZfSHcyNElHNEhB?oc=5\" target=\"_blank\">DeepSeek V5 Release Date: What We Know So Far</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fello AI</font>",
+   "fetched_at": "2026-12-16T14:59:05+00:00"
+  },
+  {
+   "id": "web-880-7cde3703f9",
+   "source_id": "news",
+   "source_name": "第一财经",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "全球AI大模型周调用量250万亿Token，DeepSeek连续八周登顶 - 第一财经",
+   "summary": "全球AI大模型周调用量250万亿Token，DeepSeek连续八周登顶 &nbsp;&nbsp; 第一财经",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqUl9kYjJpWEsyT25wWTJmS3RXNmZ0dXM1Q18wSkROZGFtNS0xRklFNmJraGpUOTJmZGdSWWlkTjJsbXJQcUJOS1RZRjJxd1dJ?oc=5",
+   "published_at": "2026-12-14T05:06:37+00:00",
+   "author_handle": null,
+   "builder_id": "jensen-huang",
+   "builder_name": "Jensen Huang",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqUl9kYjJpWEsyT25wWTJmS3RXNmZ0dXM1Q18wSkROZGFtNS0xRklFNmJraGpUOTJmZGdSWWlkTjJsbXJQcUJOS1RZRjJxd1dJ?oc=5\" target=\"_blank\">全球AI大模型周调用量250万亿Token，DeepSeek连续八周登顶</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">第一财经</font>",
+   "fetched_at": "2026-12-16T14:59:05+00:00"
   }
  ]
 }
