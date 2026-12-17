@@ -6247,6 +6247,73 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVERvMTRSQ1N3WUp6T2ZNZS1FMGFqSVNZdDNxR2h6RDNuQkZ3emJVYlE3Q2F6VF9hN2lUcnZ1R01xYTJqZEJrcWl2eXNScERZVEVnVlRiSFUzWFhuZzN4RVVnUHJibkp0WFJTbEhNUmNQd0JyQmRtaFFYMWxoakROQlcxNUtlVWdMM1Ew?oc=5\" target=\"_blank\">The Weekly Notable Startup Funding Report: 12/7/26</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AlleyWatch</font>",
    "fetched_at": "2026-12-14T20:15:53+00:00"
+  },
+  {
+   "id": "web-753-c1e918404f",
+   "source_id": "news",
+   "source_name": "Fello AI",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "GPT-7 Release Date: What We Know, and Why the Next GPT Probably Isn't GPT-7 - Fello AI",
+   "summary": "GPT-7 Release Date: What We Know, and Why the Next GPT Probably Isn't GPT-7 &nbsp;&nbsp; Fello AI",
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1GanMyREtHb3BBR0JCTU5qamxrcGZjS1BvZEE4RU1VWVlMYnJ6eGZnNHNRNFV2VXpUaE9ZWVVkNA?oc=5",
+   "published_at": "2026-12-12T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiP0FVX3lxTE1GanMyREtHb3BBR0JCTU5qamxrcGZjS1BvZEE4RU1VWVlMYnJ6eGZnNHNRNFV2VXpUaE9ZWVVkNA?oc=5\" target=\"_blank\">GPT-7 Release Date: What We Know, and Why the Next GPT Probably Isn't GPT-7</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fello AI</font>",
+   "fetched_at": "2026-12-17T10:42:56+00:00"
+  },
+  {
+   "id": "web-756-5fa40e0287",
+   "source_id": "news",
+   "source_name": "Fello AI",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Claude 6 Release Date: When Will Claude Opus 6 and Fable 6 Come Out? - Fello AI",
+   "summary": "Claude 6 Release Date: When Will Claude Opus 6 and Fable 6 Come Out? &nbsp;&nbsp; Fello AI",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBDOTIyU1lXSE9mNHVFNWJ6QnJFMWwwV3lxa1VlcUxaUHdVTF80MnBRcl84YmlDMnM5WTZKaE1XU0FYTTA?oc=5",
+   "published_at": "2026-12-12T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBDOTIyU1lXSE9mNHVFNWJ6QnJFMWwwV3lxa1VlcUxaUHdVTF80MnBRcl84YmlDMnM5WTZKaE1XU0FYTTA?oc=5\" target=\"_blank\">Claude 6 Release Date: When Will Claude Opus 6 and Fable 6 Come Out?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fello AI</font>",
+   "fetched_at": "2026-12-17T10:42:56+00:00"
+  },
+  {
+   "id": "web-1088-ca8153c3fb",
+   "source_id": "news",
+   "source_name": "东方财富",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI智能体算力需求狂飙！马斯克：两三年后消耗token将达到人类千倍 - 东方财富",
+   "summary": "AI智能体算力需求狂飙！马斯克：两三年后消耗token将达到人类千倍 &nbsp;&nbsp; 东方财富",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJMm1tTjBEbkstOEh5Y2wxTWZBYldMM1ZNNWhWamVGTXE1RWo4UHdCWURXVDNjUkNkTkd3ZkltZ0lpaXB5cU1Ec0xvVkpScHJya2JLYnJEU25IUVA1bXdYNw?oc=5",
+   "published_at": "2026-12-12T01:10:11+00:00",
+   "author_handle": null,
+   "builder_id": "jensen-huang",
+   "builder_name": "Jensen Huang",
+   "tags": [
+    "AI",
+    "算力",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJMm1tTjBEbkstOEh5Y2wxTWZBYldMM1ZNNWhWamVGTXE1RWo4UHdCWURXVDNjUkNkTkd3ZkltZ0lpaXB5cU1Ec0xvVkpScHJya2JLYnJEU25IUVA1bXdYNw?oc=5\" target=\"_blank\">AI智能体算力需求狂飙！马斯克：两三年后消耗token将达到人类千倍</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+   "fetched_at": "2026-12-17T10:42:56+00:00"
   }
  ]
 }

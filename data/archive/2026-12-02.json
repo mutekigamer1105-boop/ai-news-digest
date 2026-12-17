@@ -9265,6 +9265,50 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4TFg5ZW84QUJWTl9fdWlabjh1VXdqUzM2MzdyeDhRZThFRVJQWGtDbTd3OXhFRE90aFJSOGpxQ2pwb0lKelR0bE01UFo4V1c5SmVJbGV0bw?oc=5\" target=\"_blank\">【专题报道 I 前方视野】技术超前，保护落后：人工智能如何改变儿童面临的风险</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN News</font>",
    "fetched_at": "2026-12-13T18:42:28+00:00"
+  },
+  {
+   "id": "web-988-adc8174443",
+   "source_id": "news",
+   "source_name": "Baidu AI Cloud",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI大模型领域新进展：新一代模型发布与开源生态突破 - Baidu AI Cloud",
+   "summary": "AI大模型领域新进展：新一代模型发布与开源生态突破 &nbsp;&nbsp; Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtRVo0Q0JiNV9PTFVSWlllODhHd1Ayd0l0aE1CWEVMbzRjMVpDMGdsYUtRblNmamJTYWlPeGcxN0VTWndpZ1BfMlNnRU5YMVhlVUMzYW1VNDJDNFE?oc=5",
+   "published_at": "2026-12-02T17:54:40+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtRVo0Q0JiNV9PTFVSWlllODhHd1Ayd0l0aE1CWEVMbzRjMVpDMGdsYUtRblNmamJTYWlPeGcxN0VTWndpZ1BfMlNnRU5YMVhlVUMzYW1VNDJDNFE?oc=5\" target=\"_blank\">AI大模型领域新进展：新一代模型发布与开源生态突破</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
+   "fetched_at": "2026-12-17T10:42:56+00:00"
+  },
+  {
+   "id": "web-899-c78744e817",
+   "source_id": "news",
+   "source_name": "新华网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "我国将实施“人工智能+城市治理”行动 - 新华网",
+   "summary": "我国将实施“人工智能+城市治理”行动 &nbsp;&nbsp; 新华网",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Ickp4bWN6NnZFOUcwbjVkTzQ3bWFxTEJkY19rOE42ZkVsRVBrdmJNXzV5VlpsNW9HR1VYOUw0NEJPVEZOVURMV2JYQWg1dEFzZU1Gd3Q1YXR0QnI4WXZlSGplVWxvdlUxWW4zaklTT1FfMV81TF84?oc=5",
+   "published_at": "2026-12-02T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "治理"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9Ickp4bWN6NnZFOUcwbjVkTzQ3bWFxTEJkY19rOE42ZkVsRVBrdmJNXzV5VlpsNW9HR1VYOUw0NEJPVEZOVURMV2JYQWg1dEFzZU1Gd3Q1YXR0QnI4WXZlSGplVWxvdlUxWW4zaklTT1FfMV81TF84?oc=5\" target=\"_blank\">我国将实施“人工智能+城市治理”行动</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新华网</font>",
+   "fetched_at": "2026-12-17T10:42:56+00:00"
   }
  ]
 }

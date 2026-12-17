@@ -194,6 +194,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fbGtBekJzZUdTdWREenUzZnNsOFQwU0VUaFpOM0dOQ25KRUREYnBVbFlWYkVIdk5BWkV2SlZmNnVXMmh2ZkZ3ZTBxNklkMFk5eGFoZy1XZlZBUEJ5ZGhpb2JubU8?oc=5\" target=\"_blank\">An update on recent Claude Code quality reports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anthropic</font>",
    "fetched_at": "2026-11-18T12:30:41+00:00"
+  },
+  {
+   "id": "web-1148-d8c70d6ffa",
+   "source_id": "news",
+   "source_name": "ThePaper.cn",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI深夜王炸！ChatGPT Images 2.0实测：中文稳、细节炸，设计师慌了 - ThePaper.cn",
+   "summary": "OpenAI深夜王炸！ChatGPT Images 2.0实测：中文稳、细节炸，设计师慌了 &nbsp;&nbsp; ThePaper.cn",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uT2FZNzVjRHh5cXc1MDdjd3Robl82U1cwUzlCeEhNTmtlTk5RQXBHY2VxYTZBMGgzR2RUUE5qMXJpVTd1YWZleExaXzdkMmhBV1F4OGZkcmxpYTVHY1hIaA?oc=5",
+   "published_at": "2026-04-23T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uT2FZNzVjRHh5cXc1MDdjd3Robl82U1cwUzlCeEhNTmtlTk5RQXBHY2VxYTZBMGgzR2RUUE5qMXJpVTd1YWZleExaXzdkMmhBV1F4OGZkcmxpYTVHY1hIaA?oc=5\" target=\"_blank\">OpenAI深夜王炸！ChatGPT Images 2.0实测：中文稳、细节炸，设计师慌了</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ThePaper.cn</font>",
+   "fetched_at": "2026-12-17T10:42:56+00:00"
   }
  ]
 }

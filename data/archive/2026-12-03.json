@@ -13149,6 +13149,51 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wSmFKZ1RhcnRjekVUX0phQnloWWFnOEp1akViM3ZfN2VvZ0FjTFk0akR6ZXQyR1UycE5Cc2tuUXBSQVluaUhiZGV3Zk1wN05wY0pRNWpKUDE5NnFP?oc=5\" target=\"_blank\">清华大学成为“人工智能+能源”工作组组长单位</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">清华大学</font>",
    "fetched_at": "2026-12-15T23:57:40+00:00"
+  },
+  {
+   "id": "web-388-4ee4118c8b",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "en",
+   "source_credibility": 1.0,
+   "title": "How we measure alignment - OpenAI",
+   "summary": "How we measure alignment &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xNVBUdmlBTDRLdm45NURXNHZ3cUV6djAzdEV4eHE5ZzRlNy0yMFR6SmN5U2w2dW1PTEpuT29UX1g1MWZEbFZUR0szQjhxYTN5SFA5UTJ4dTNLZnJ6bVI0?oc=5",
+   "published_at": "2026-12-03T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xNVBUdmlBTDRLdm45NURXNHZ3cUV6djAzdEV4eHE5ZzRlNy0yMFR6SmN5U2w2dW1PTEpuT29UX1g1MWZEbFZUR0szQjhxYTN5SFA5UTJ4dTNLZnJ6bVI0?oc=5\" target=\"_blank\">How we measure alignment</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2026-12-17T10:42:56+00:00"
+  },
+  {
+   "id": "web-808-00e91328d1",
+   "source_id": "news",
+   "source_name": "Bloomberg",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "MiniMax Shares Jump 48% on New AI Model That Uses Chinese Chips - Bloomberg",
+   "summary": "MiniMax Shares Jump 48% on New AI Model That Uses Chinese Chips &nbsp;&nbsp; Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLV91MkUweTlUbW9OVTB4em1HTTBJdFJ1R1paaFlrS05vd2VaektBd1ZJMG4wanl0Sk4yV0dOdDZCaHA0T2VIWmh4eERVTmpqVG9OdWJBaGVUN3oyMWhxWTVsUV9pUUhnNk5CTFQ0SnJiMjVYRHRqTVBOcnM5SlFpYWJsckIwTUpaTFFDcDVqdjhCN1pVTjVISkFkd2x1cFZ5NEQ3Z2lxaXJhQUx6c0E?oc=5",
+   "published_at": "2026-12-03T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "算力",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQLV91MkUweTlUbW9OVTB4em1HTTBJdFJ1R1paaFlrS05vd2VaektBd1ZJMG4wanl0Sk4yV0dOdDZCaHA0T2VIWmh4eERVTmpqVG9OdWJBaGVUN3oyMWhxWTVsUV9pUUhnNk5CTFQ0SnJiMjVYRHRqTVBOcnM5SlFpYWJsckIwTUpaTFFDcDVqdjhCN1pVTjVISkFkd2x1cFZ5NEQ3Z2lxaXJhQUx6c0E?oc=5\" target=\"_blank\">MiniMax Shares Jump 48% on New AI Model That Uses Chinese Chips</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
+   "fetched_at": "2026-12-17T10:42:56+00:00"
   }
  ]
 }

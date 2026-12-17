@@ -10361,6 +10361,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CRmF5SVJfQlZHanJTaEFQMXV5aGdUOU1veXFwLWU2dURPR1FwdnE1bkdfQ2dxY0VzRFBWZFVNa3VobmZkSWFJRG1OaWN2bVpxYWVGeDZ6dDdOUWFY?oc=5\" target=\"_blank\">人工智能应用发展学术研讨会举行</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">清华大学</font>",
    "fetched_at": "2026-12-10T19:06:11+00:00"
+  },
+  {
+   "id": "web-773-bb924d07bf",
+   "source_id": "anthropic",
+   "source_name": "Anthropic",
+   "source_type": "official",
+   "source_lang": "en",
+   "source_credibility": 1.0,
+   "title": "Measuring model capabilities for pacing the frontier - Anthropic",
+   "summary": "Measuring model capabilities for pacing the frontier &nbsp;&nbsp; Anthropic",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5",
+   "published_at": "2026-12-04T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5\" target=\"_blank\">Measuring model capabilities for pacing the frontier</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anthropic</font>",
+   "fetched_at": "2026-12-17T10:42:56+00:00"
   }
  ]
 }

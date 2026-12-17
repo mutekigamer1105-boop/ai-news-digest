@@ -11643,6 +11643,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPRmpBNkpVVVNldXk5S0Z4QzNDdkppOVE1Q1FLZW1GSUIyZzNtZWZxRjBodXRPaFNYNVV5MHNGV0d1X0pFVGo0c0RIa0oxODFCUzZaWThHd2EwTk5janBZSGdMRnlIX0Qxb05jVFNTREExc3BTUXZHM0VYRXJhWVMtbzU4V3lMdGthUHVKczRR?oc=5\" target=\"_blank\">The 13 Largest NYC Tech Startup Funding Rounds of September 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AlleyWatch</font>",
    "fetched_at": "2026-11-25T13:45:24+00:00"
+  },
+  {
+   "id": "web-1010-400e1fd720",
+   "source_id": "news",
+   "source_name": "Baidu AI Cloud",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "新一代AI大模型发布：技术突破与应用价值深度解析 - Baidu AI Cloud",
+   "summary": "新一代AI大模型发布：技术突破与应用价值深度解析 &nbsp;&nbsp; Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhWEI4eWRKSWN2NUVUbDBfMENGN2VqeEVCTnZJSjIzM01UM3lHeFJ0NWNPV0FqQkNZNklRQWhRbkhrLWhhNmhBbGZFZDdtMnE2SHoxX1pfNU9LZVk?oc=5",
+   "published_at": "2026-10-28T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhWEI4eWRKSWN2NUVUbDBfMENGN2VqeEVCTnZJSjIzM01UM3lHeFJ0NWNPV0FqQkNZNklRQWhRbkhrLWhhNmhBbGZFZDdtMnE2SHoxX1pfNU9LZVk?oc=5\" target=\"_blank\">新一代AI大模型发布：技术突破与应用价值深度解析</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
+   "fetched_at": "2026-12-17T10:42:56+00:00"
   }
  ]
 }

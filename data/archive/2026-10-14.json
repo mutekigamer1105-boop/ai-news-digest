@@ -12080,6 +12080,50 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNZzBqdkdkSGFzYWRkeXZxWTJtWjRZWUFYeWtubGNaclhzUTlBallwM2J1VHNyWHR2NlJfNF9WNzJjUlQ2V0Q3UFBwdlpBVVIyQUFXZzJMaXdXNU95ZDBGWFBKUEZLdFM5N1VxYUxLV1JxeXdEd194ckZ0a2dKc0JMOVlNdkNEX080N1JIUnhoemtQbGxpSzNYOXREdlEtZExGVC1lRkIxa0JZam1vcHZ4MEhRVkZqZ0ZsLXUxeFpSZGtWVHphRjJJ?oc=5\" target=\"_blank\">Chinese AI startup Manus drums up over $500m in fresh funding</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nikkei Asia</font>",
    "fetched_at": "2026-11-03T11:30:51+00:00"
+  },
+  {
+   "id": "web-679-9bc6e65079",
+   "source_id": "news",
+   "source_name": "kpmg.com",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "AI megadeals dominate venture capital as investors pour billions into fewer startups - kpmg.com",
+   "summary": "AI megadeals dominate venture capital as investors pour billions into fewer startups &nbsp;&nbsp; kpmg.com",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcmZEekZwRHc2am1PdFpiQnpCbTAwdlJUbmxRMjFGSTNLOUJmY0hnNm5UWG8yZzhGNTZhSktmdjEzREZRdmV1cmZmVTBmc0dieVh3NXh6SWZEZ09zblZpOUM2el9ub09neVFfdE14clkySjFMMmtqek1WdjVsOGh6UlpaRzlPSjlXdjVVWjdvejROWmQyNjN5ZFdVd0NndVB3bFlBS0JtSkw4MjhHV1FEcWFlVVR2RGl2WlFpNDhucGg5ekV5aDhMNFZTWHBKeUdiUzdZcVZJWFA?oc=5",
+   "published_at": "2026-10-14T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "融资"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcmZEekZwRHc2am1PdFpiQnpCbTAwdlJUbmxRMjFGSTNLOUJmY0hnNm5UWG8yZzhGNTZhSktmdjEzREZRdmV1cmZmVTBmc0dieVh3NXh6SWZEZ09zblZpOUM2el9ub09neVFfdE14clkySjFMMmtqek1WdjVsOGh6UlpaRzlPSjlXdjVVWjdvejROWmQyNjN5ZFdVd0NndVB3bFlBS0JtSkw4MjhHV1FEcWFlVVR2RGl2WlFpNDhucGg5ekV5aDhMNFZTWHBKeUdiUzdZcVZJWFA?oc=5\" target=\"_blank\">AI megadeals dominate venture capital as investors pour billions into fewer startups</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">kpmg.com</font>",
+   "fetched_at": "2026-12-17T10:42:56+00:00"
+  },
+  {
+   "id": "web-686-0ab912dfe9",
+   "source_id": "news",
+   "source_name": "Skift",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Booking Holdings Plans to Fund New AI Startup Vayo With $100 Million - Skift",
+   "summary": "Booking Holdings Plans to Fund New AI Startup Vayo With $100 Million &nbsp;&nbsp; Skift",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeUVETXFTUWNhTjlFX1hJamxZSDZBLUp2dnFUWWhleUQ4MEJNaWwzNlpzT1VwSW9UNjNJUV9mUVBwSHNqelpxa1gxTjhObVN5SHl6RVBIXzBpYzVaTjVmREpMVkNCQV9kajdNVmtuY3V1ZzNhMWs3eHRQdzBOMnJWRUVfbHVxRVdjM1dMSDJ0MDZmSjAyM2tzMm9B?oc=5",
+   "published_at": "2026-10-14T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "融资"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOeUVETXFTUWNhTjlFX1hJamxZSDZBLUp2dnFUWWhleUQ4MEJNaWwzNlpzT1VwSW9UNjNJUV9mUVBwSHNqelpxa1gxTjhObVN5SHl6RVBIXzBpYzVaTjVmREpMVkNCQV9kajdNVmtuY3V1ZzNhMWs3eHRQdzBOMnJWRUVfbHVxRVdjM1dMSDJ0MDZmSjAyM2tzMm9B?oc=5\" target=\"_blank\">Booking Holdings Plans to Fund New AI Startup Vayo With $100 Million</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Skift</font>",
+   "fetched_at": "2026-12-17T10:42:56+00:00"
   }
  ]
 }
