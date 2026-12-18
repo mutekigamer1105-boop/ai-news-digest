@@ -13755,6 +13755,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzNkNHMWFWZGFjWEtLU3l4ekxPYVpRTktmb3lKUnNEaGF3c0JkVHZsYzUtYmpvZnZpNFpVNVBab1BrMWZZZ2lTOTdid25ZUQ?oc=5\" target=\"_blank\">永信至诚AI大模型测评“数字风洞”护航AI应用安全落地</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">川观新闻</font>",
    "fetched_at": "2026-12-07T14:30:29+00:00"
+  },
+  {
+   "id": "web-683-b8c9b4f086",
+   "source_id": "news",
+   "source_name": "WSJ",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "This Startup Raised $1 Billion to Build AI Faster and With Fewer Humans - WSJ",
+   "summary": "This Startup Raised $1 Billion to Build AI Faster and With Fewer Humans &nbsp;&nbsp; WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObkxPOGVxOXJ1ZHo1Wjh4YjRHamNPWFZUUXhWMG1FSU5EUmZRcHZ2QXRyWk5Va1hiRFEyOHdlZGZkNTkwYjJkVUh6Y3l4TVhuTnFiSDRfa2M4amV6ODc5MnFSVi0xd3ZsTzVEZ2lEdlNfVE1OX2ZKSkJDZDlaUHNFV3JsVHhMX3ZEOGlrdEpRMEtTMGxyck1kbVlPSWhnSmZuelVZRnRNcUR2M0dULWJpd3phaGRoOXc5WXVz?oc=5",
+   "published_at": "2026-11-12T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "融资"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxObkxPOGVxOXJ1ZHo1Wjh4YjRHamNPWFZUUXhWMG1FSU5EUmZRcHZ2QXRyWk5Va1hiRFEyOHdlZGZkNTkwYjJkVUh6Y3l4TVhuTnFiSDRfa2M4amV6ODc5MnFSVi0xd3ZsTzVEZ2lEdlNfVE1OX2ZKSkJDZDlaUHNFV3JsVHhMX3ZEOGlrdEpRMEtTMGxyck1kbVlPSWhnSmZuelVZRnRNcUR2M0dULWJpd3phaGRoOXc5WXVz?oc=5\" target=\"_blank\">This Startup Raised $1 Billion to Build AI Faster and With Fewer Humans</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+   "fetched_at": "2026-12-18T10:12:54+00:00"
   }
  ]
 }

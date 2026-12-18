@@ -175,6 +175,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iaGl0YjVVMFFSYzNKQTUwaFFzcmNzdnhWaWVDRVVzV1Zrd2FGa29kNDhvUWpWV0dVdTEyX21yZVQ4VGl4c3ExMUMxYjl5NFhzbW5MTm1IRUVSamhWNWJNMw?oc=5\" target=\"_blank\">腾讯发布最新一代AI大模型</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
    "fetched_at": "2026-10-28T10:12:56+00:00"
+  },
+  {
+   "id": "web-286-7fba054b22",
+   "source_id": "news",
+   "source_name": "Nature",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Large language models exhibit stigmatizing behaviour in contextual judgements of health conditions - Nature",
+   "summary": "Large language models exhibit stigmatizing behaviour in contextual judgements of health conditions &nbsp;&nbsp; Nature",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzWEs4cWItZm5YZXgwbDNrNHJYSkFiT19uczVlUkpoXzktUzhvVTFWTFBGcTAyTWc0NUlGNmd2WF9tQnNjbEdkVE9CVi1XemZjYy1UNTEyUmVCM0ZRVGhz?oc=5",
+   "published_at": "2026-07-06T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzWEs4cWItZm5YZXgwbDNrNHJYSkFiT19uczVlUkpoXzktUzhvVTFWTFBGcTAyTWc0NUlGNmd2WF9tQnNjbEdkVE9CVi1XemZjYy1UNTEyUmVCM0ZRVGhz?oc=5\" target=\"_blank\">Large language models exhibit stigmatizing behaviour in contextual judgements of health conditions</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nature</font>",
+   "fetched_at": "2026-12-18T10:12:54+00:00"
   }
  ]
 }

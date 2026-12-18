@@ -12201,6 +12201,157 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV2k0M29fNTREaGpMS2lVaEtxN0JhTTFONVJ4TDBYRWl4dHNoOHB6ZHIzcnlTX2FiS0RUR29ZQWZwbVk2djdDcElXNFdOdTc1anFwY3h5ZUoxUnpfNXU0ekxqN1lqN1FBblJTWEM4cEZySW1DZERjVmZnbFI1X05ZNlFMUnM0NllvZW5Zd1M4eUxsbkFtQjdwWE8yOGJwTVpzR19mQ3YyOXdoUQ?oc=5\" target=\"_blank\">如何为智能体AI时代重建企业| World Economic Forum</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">World Economic Forum</font>",
    "fetched_at": "2026-12-17T10:42:56+00:00"
+  },
+  {
+   "id": "web-1179-2c6d561d96",
+   "source_id": "news",
+   "source_name": "blockchain.news",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "Anthropic、OpenAI 和 Meta 使用 AI 工具破坏了俄罗斯招募 - blockchain.news",
+   "summary": "Anthropic、OpenAI 和 Meta 使用 AI 工具破坏了俄罗斯招募 &nbsp;&nbsp; blockchain.news",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSzQ5WDJ1V3hPOXlzZnMtUG1WVFBsNGtFQkR4TURNQUZZRllxMHNTa2Q2X281WmhNYmptMWlYakdhMktpQ0F6UENLOWgzOHlDa2NocW53OC1fbm1kcG16VlNZWmZKQVNnbi1oN3ltaVdyb3laV1RydmpFZTVXcS1WckxBSnNPRGF5?oc=5",
+   "published_at": "2026-12-15T19:14:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSzQ5WDJ1V3hPOXlzZnMtUG1WVFBsNGtFQkR4TURNQUZZRllxMHNTa2Q2X281WmhNYmptMWlYakdhMktpQ0F6UENLOWgzOHlDa2NocW53OC1fbm1kcG16VlNZWmZKQVNnbi1oN3ltaVdyb3laV1RydmpFZTVXcS1WckxBSnNPRGF5?oc=5\" target=\"_blank\">Anthropic、OpenAI 和 Meta 使用 AI 工具破坏了俄罗斯招募</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">blockchain.news</font>",
+   "fetched_at": "2026-12-18T10:12:54+00:00"
+  },
+  {
+   "id": "web-700-6f8660f7ff",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "en",
+   "source_credibility": 1.0,
+   "title": "Introducing GPT-6 Sol and Luna - OpenAI",
+   "summary": "Introducing GPT-6 Sol and Luna &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5",
+   "published_at": "2026-12-15T18:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5\" target=\"_blank\">Introducing GPT-6 Sol and Luna</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2026-12-18T10:12:54+00:00"
+  },
+  {
+   "id": "web-1090-14644a21f3",
+   "source_id": "news",
+   "source_name": "财联社电报",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "海外大厂持续布局AI智能体 个人智能体商业化落地进程有望提速 - 财联社电报",
+   "summary": "海外大厂持续布局AI智能体 个人智能体商业化落地进程有望提速 &nbsp;&nbsp; 财联社电报",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE43c0ZUd2t2ZHJ2VjJmODM0UEdsWXc0OUNuYlBFV3JPRUxHVWluT194N2NCbndJSHBReXFpVUpDa1F4NVdWWFE?oc=5",
+   "published_at": "2026-12-15T08:02:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTE43c0ZUd2t2ZHJ2VjJmODM0UEdsWXc0OUNuYlBFV3JPRUxHVWluT194N2NCbndJSHBReXFpVUpDa1F4NVdWWFE?oc=5\" target=\"_blank\">海外大厂持续布局AI智能体 个人智能体商业化落地进程有望提速</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">财联社电报</font>",
+   "fetched_at": "2026-12-18T10:12:54+00:00"
+  },
+  {
+   "id": "web-97-afddd2a22b",
+   "source_id": "news",
+   "source_name": "La France à l'ONU",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Artificial intelligence | In the face of AI's rapid development, we must own and control this technology to maintain our sovereignty | France at the United Nations - La France à l'ONU",
+   "summary": "Artificial intelligence | In the face of AI's rapid development, we must own and control this technology to maintain our sovereignty | France at the United Nations &nbsp;&nbsp; La France à l'ONU",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUy1ER1BTYmZxNlIwcUx6T2t5Rk5VWXRwc2hsYnR6eXJlNDM2T0dERTZESWxFX3lEM1JCd1IwdklqdW5VOVdvV29oYUg0NWVxNk1LMHRaX3ZWTHQ2VWc0MUJ5ajdJT3lFRUkzUjV4bWkzSU1iQUtLMnAyWGwwU0laSGstc1c0bWJDMVB3LXJxdWhOa1VoWGY2VGpGVWRRVjJVR2JkZTJmSkxSU3had1BFdjVlS0tZQl9OeTlkT3BRQkxObXozSVZJX1VMdzg?oc=5",
+   "published_at": "2026-12-15T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQUy1ER1BTYmZxNlIwcUx6T2t5Rk5VWXRwc2hsYnR6eXJlNDM2T0dERTZESWxFX3lEM1JCd1IwdklqdW5VOVdvV29oYUg0NWVxNk1LMHRaX3ZWTHQ2VWc0MUJ5ajdJT3lFRUkzUjV4bWkzSU1iQUtLMnAyWGwwU0laSGstc1c0bWJDMVB3LXJxdWhOa1VoWGY2VGpGVWRRVjJVR2JkZTJmSkxSU3had1BFdjVlS0tZQl9OeTlkT3BRQkxObXozSVZJX1VMdzg?oc=5\" target=\"_blank\">Artificial intelligence | In the face of AI's rapid development, we must own and control this technology to maintain our sovereignty | France at the United Nations</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">La France à l'ONU</font>",
+   "fetched_at": "2026-12-18T10:12:54+00:00"
+  },
+  {
+   "id": "web-852-8fc54c8c31",
+   "source_id": "news",
+   "source_name": "J.P. Morgan Private Bank",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "人工智能是否存在泡沫？通过 5个思路寻找答案| 摩根大通私人银行亚洲 - J.P. Morgan Private Bank",
+   "summary": "人工智能是否存在泡沫？通过 5个思路寻找答案| 摩根大通私人银行亚洲 &nbsp;&nbsp; J.P. Morgan Private Bank",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR2taUVBMel9CbVZmOWI5c3drU0lHdXVEZHhfSkdraTZPV0licGdabDZBWmtDUklCbXgtN2NCeFJXSU9OQ1Z6eklSV1E0cmNvaHg2MDJBbzR2Y3g2ZjJibER2c20zMmxyczJQMEdmeEhIUVpZazlfY0VnZDZJa0NOT3dBVDM3TEthb3pIcHRLeWNJelQzcVB1djRGYkwxOXdsV2lIeWU3MXhWUGF3YlJveFhzNzM3bEYwSzY1a0ZtLVh4WmhxUDNkSE9sREdQdw?oc=5",
+   "published_at": "2026-12-15T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOR2taUVBMel9CbVZmOWI5c3drU0lHdXVEZHhfSkdraTZPV0licGdabDZBWmtDUklCbXgtN2NCeFJXSU9OQ1Z6eklSV1E0cmNvaHg2MDJBbzR2Y3g2ZjJibER2c20zMmxyczJQMEdmeEhIUVpZazlfY0VnZDZJa0NOT3dBVDM3TEthb3pIcHRLeWNJelQzcVB1djRGYkwxOXdsV2lIeWU3MXhWUGF3YlJveFhzNzM3bEYwSzY1a0ZtLVh4WmhxUDNkSE9sREdQdw?oc=5\" target=\"_blank\">人工智能是否存在泡沫？通过 5个思路寻找答案| 摩根大通私人银行亚洲</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">J.P. Morgan Private Bank</font>",
+   "fetched_at": "2026-12-18T10:12:54+00:00"
+  },
+  {
+   "id": "web-870-03da3c470a",
+   "source_id": "news",
+   "source_name": "Vatican News",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "圣座在联合国强调：人工智能应服务于所有人- 梵蒂冈新闻网 - Vatican News",
+   "summary": "圣座在联合国强调：人工智能应服务于所有人- 梵蒂冈新闻网 &nbsp;&nbsp; Vatican News",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRXFQSmJSdFRpOTVfQVN5MlVHUk9LZjI5S2U3OVc1U2t1OEhLX3kySnlDdUhkRTRVbnMtMWxIeDZTdDVMT0c3dlROdS0wVnVibkF2SExLQ3I4Rnp4TVlKOVZNZEdXYWphZmRrM3pqbVYxbFlhU2pIV0o3VkgwY2tvc2NrSG1rWG5tVzlxdzVMN1JwU2drNlJjUVI5ZG55UFNRbDQwZ1pvUTF4MnJWbDlkYk9NdDVmWDk1ZTU0?oc=5",
+   "published_at": "2026-12-15T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRXFQSmJSdFRpOTVfQVN5MlVHUk9LZjI5S2U3OVc1U2t1OEhLX3kySnlDdUhkRTRVbnMtMWxIeDZTdDVMT0c3dlROdS0wVnVibkF2SExLQ3I4Rnp4TVlKOVZNZEdXYWphZmRrM3pqbVYxbFlhU2pIV0o3VkgwY2tvc2NrSG1rWG5tVzlxdzVMN1JwU2drNlJjUVI5ZG55UFNRbDQwZ1pvUTF4MnJWbDlkYk9NdDVmWDk1ZTU0?oc=5\" target=\"_blank\">圣座在联合国强调：人工智能应服务于所有人- 梵蒂冈新闻网</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vatican News</font>",
+   "fetched_at": "2026-12-18T10:12:54+00:00"
+  },
+  {
+   "id": "web-1014-936bedc3b8",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "zh",
+   "source_credibility": 1.0,
+   "title": "OpenAI B2B Signals：AI 竞争优势正步入复利增长期 - OpenAI",
+   "summary": "OpenAI B2B Signals：AI 竞争优势正步入复利增长期 &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xZUNWeURpTDZoWGI0RGxsWVpxYnZGUTFrTFV6LVNSb3Z5OWh0SU5HZ1I0enBQRUN2X0lLMVNockNYUEJsQktwNzcwdTMyemlfNHpwUXp6dDNXQW0yaHRfaElkMzI?oc=5",
+   "published_at": "2026-12-15T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xZUNWeURpTDZoWGI0RGxsWVpxYnZGUTFrTFV6LVNSb3Z5OWh0SU5HZ1I0enBQRUN2X0lLMVNockNYUEJsQktwNzcwdTMyemlfNHpwUXp6dDNXQW0yaHRfaElkMzI?oc=5\" target=\"_blank\">OpenAI B2B Signals：AI 竞争优势正步入复利增长期</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2026-12-18T10:12:54+00:00"
   }
  ]
 }

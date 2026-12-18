@@ -457,6 +457,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzZBbHlHMHNxOTlfal9mZ3RzdGNuMXBTUzZ3VDNicENBTjFPZE9vMEU0dklUYWh2RGxyVWk1VmIwU3Mybjk3RkxRbjZUZDFwd1VKekRkQWY2ell1bTM1czd2MHpzTi01aF83ejAzRS05N2Y5cXZFc1IyUVdpQThTOTBJa2J5ZW5jd0lRUXIzVTY?oc=5\" target=\"_blank\">The Week’s 10 Biggest Funding Rounds: No Summer Doldrums As Dollars Still Flow To AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Crunchbase News</font>",
    "fetched_at": "2026-10-25T08:51:01+00:00"
+  },
+  {
+   "id": "web-291-76ac612060",
+   "source_id": "news",
+   "source_name": "Frontiers",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "A large language model–based method for improving decision-making in aviation - Frontiers",
+   "summary": "A large language model–based method for improving decision-making in aviation &nbsp;&nbsp; Frontiers",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTUVHVHBZNGMzM0wzRHVoa0pqNFljYnF0cnpQZGR6a0oyYjY0WGRJVU1tZ0hNT0JpU09KeF9DWll3OWRDUnpGR1Z0cllMSWFnWWZaejdVS2xneDVYaGpxUzdwTlFMelBtNnBOTERLOUJMSzMwRjlsNFl4ZHFVZWpnVHZvaG1zUTNZaU81Qm83MFBIS3NiNVlxdnhyODUwOVM4?oc=5",
+   "published_at": "2026-07-17T04:19:34+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPTUVHVHBZNGMzM0wzRHVoa0pqNFljYnF0cnpQZGR6a0oyYjY0WGRJVU1tZ0hNT0JpU09KeF9DWll3OWRDUnpGR1Z0cllMSWFnWWZaejdVS2xneDVYaGpxUzdwTlFMelBtNnBOTERLOUJMSzMwRjlsNFl4ZHFVZWpnVHZvaG1zUTNZaU81Qm83MFBIS3NiNVlxdnhyODUwOVM4?oc=5\" target=\"_blank\">A large language model–based method for improving decision-making in aviation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Frontiers</font>",
+   "fetched_at": "2026-12-18T10:12:54+00:00"
   }
  ]
 }

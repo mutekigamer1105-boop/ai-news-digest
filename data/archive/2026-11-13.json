@@ -14511,6 +14511,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rTlltU2FvV0p4M0FvdmhZVEh3ZFFGQTlSSWtkQXRHd3EtTlJnUHA0bUxvZ2xtYlRwN0N6aGlJRjUxN3hnUThhRGJRb05sUEh0MTlOZ1ByYWtkSkQ5YTJn?oc=5\" target=\"_blank\">GitHub热榜观察：AI智能体与本地生成工具领跑开源生态</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
    "fetched_at": "2026-12-06T12:46:42+00:00"
+  },
+  {
+   "id": "web-676-6ab15cda4c",
+   "source_id": "news",
+   "source_name": "WSJ",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Jensen Huang Was a Cheerleader for AI Startups. Now What? - WSJ",
+   "summary": "Jensen Huang Was a Cheerleader for AI Startups. Now What? &nbsp;&nbsp; WSJ",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeGxtVEFmZTlqUGZiMU0yM3ZBcS1mNG8yTktJYV9vcFBONzQ4UjlkeUpqZlQ4bDVXMDFqM0JHR3NjZW1ISGI3VVR3VWZnVE00M2YweENhajUtS1Z4ektHVFNpZUVQMGFjTmV1ZEppSDlxU0VPTFI3Y1dLV3BEMDJTWksxWms0U1JnLXZDLWxZNy1QR2Y5RkxkY1A0Y1BRSVNwMHlhWEFFQQ?oc=5",
+   "published_at": "2026-11-13T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "jensen-huang",
+   "builder_name": "Jensen Huang",
+   "tags": [
+    "AI",
+    "融资"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPeGxtVEFmZTlqUGZiMU0yM3ZBcS1mNG8yTktJYV9vcFBONzQ4UjlkeUpqZlQ4bDVXMDFqM0JHR3NjZW1ISGI3VVR3VWZnVE00M2YweENhajUtS1Z4ektHVFNpZUVQMGFjTmV1ZEppSDlxU0VPTFI3Y1dLV3BEMDJTWksxWms0U1JnLXZDLWxZNy1QR2Y5RkxkY1A0Y1BRSVNwMHlhWEFFQQ?oc=5\" target=\"_blank\">Jensen Huang Was a Cheerleader for AI Startups. Now What?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+   "fetched_at": "2026-12-18T10:12:54+00:00"
   }
  ]
 }

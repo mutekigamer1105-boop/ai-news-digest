@@ -504,6 +504,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE94cE0tMnZmYVlZOXdtN3BtNTJPZGRNR1pHckM1OThqLUtveFBRbWhFNzZycl9ZVjJsLXZoMGUxbmQ0VC1kSFVSNk1RdkQ5NkN0bkJIaTVFX0FyVllDS2hwWlhNZ0FVLW1teW00VkMxbWx1TWpyRWNmLQ?oc=5\" target=\"_blank\">Meta to open source its most powerful AI model as it takes swipe at OpenAI, Anthropic</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
    "fetched_at": "2026-11-11T11:37:18+00:00"
+  },
+  {
+   "id": "web-252-19c876fb76",
+   "source_id": "news",
+   "source_name": "Frontiers",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Large language models for mental health - Frontiers",
+   "summary": "Large language models for mental health &nbsp;&nbsp; Frontiers",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMlFDcmkwbXNjM3dqWS1lWXNka1hpNTdGdHBaMy1LSE4teWZ1YUZ1RU0tcXQ5VElpZFNmQVJ4ekZRVFk5QU4zazFCc2pHNmk2djRmRm9LX0NYbXlJYVNkR293SEdhbEt5V2t6bUoxNm54VG9yaHFlS3BVU3ZlcG9YTHhXQ09xRFU4dE9mSjNJQzJFNjQzRkVj?oc=5",
+   "published_at": "2026-08-10T08:35:06+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOMlFDcmkwbXNjM3dqWS1lWXNka1hpNTdGdHBaMy1LSE4teWZ1YUZ1RU0tcXQ5VElpZFNmQVJ4ekZRVFk5QU4zazFCc2pHNmk2djRmRm9LX0NYbXlJYVNkR293SEdhbEt5V2t6bUoxNm54VG9yaHFlS3BVU3ZlcG9YTHhXQ09xRFU4dE9mSjNJQzJFNjQzRkVj?oc=5\" target=\"_blank\">Large language models for mental health</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Frontiers</font>",
+   "fetched_at": "2026-12-18T10:12:54+00:00"
   }
  ]
 }

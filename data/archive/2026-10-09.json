@@ -7215,6 +7215,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pNWhjeXRpdHlleUNCclJadjIwRVNxTDBPQnFGa3F6MW5sdXotdFktekZxUXR1cklINXY4N0xvd1hqTnRYTWNubUt2cm1iQzN2NEZJUG5NYzFpT0k?oc=5\" target=\"_blank\">新一代AI大模型发布：技术突破与争议并存</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
    "fetched_at": "2026-12-12T19:08:37+00:00"
+  },
+  {
+   "id": "web-272-e5e6579332",
+   "source_id": "news",
+   "source_name": "AIMultiple",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "10+ Large Language Model Examples - AIMultiple",
+   "summary": "10+ Large Language Model Examples &nbsp;&nbsp; AIMultiple",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5UjFVQl9GY2ZXUUZRVlVZX1BJY2VXcEVWRy1XOExCY2VCU3BaclgtTzNscGhzY0paOU8xSEl0aXZFRmRyb1RhSUdjcEgwS1VLcW9ybUV0bHZ2VG93eThNYThVQQ?oc=5",
+   "published_at": "2026-10-09T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5UjFVQl9GY2ZXUUZRVlVZX1BJY2VXcEVWRy1XOExCY2VCU3BaclgtTzNscGhzY0paOU8xSEl0aXZFRmRyb1RhSUdjcEgwS1VLcW9ybUV0bHZ2VG93eThNYThVQQ?oc=5\" target=\"_blank\">10+ Large Language Model Examples</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AIMultiple</font>",
+   "fetched_at": "2026-12-18T10:12:54+00:00"
   }
  ]
 }
