@@ -8994,6 +8994,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5\" target=\"_blank\">Updating the alignment and AI R&D risk assessments from our August Risk Report</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anthropic</font>",
    "fetched_at": "2026-12-18T10:12:54+00:00"
+  },
+  {
+   "id": "web-1106-7195757592",
+   "source_id": "news",
+   "source_name": "纽约时报中文网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "Anthropic和OpenAI称发现互联网加密技术漏洞 - 纽约时报中文网",
+   "summary": "Anthropic和OpenAI称发现互联网加密技术漏洞 &nbsp;&nbsp; 纽约时报中文网",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRm9ET1A0Rkhsb2dMd0FveEZDQ0NFNXRQb2cxdklLTE5aZURrcHBmeEpqbGtCbjFfVDQ2YzhEcnQ1LTdtYXFRVnB0Y2VNVWpNNFFMbHRabHRYd1VIa0xFb0lQdnFFa21EVEw1N1M0Ml9IaUtTZWJLU0d5aXNhSHRzVUhqY2VuTG1sZk1SRGFn?oc=5",
+   "published_at": "2026-12-10T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPRm9ET1A0Rkhsb2dMd0FveEZDQ0NFNXRQb2cxdklLTE5aZURrcHBmeEpqbGtCbjFfVDQ2YzhEcnQ1LTdtYXFRVnB0Y2VNVWpNNFFMbHRabHRYd1VIa0xFb0lQdnFFa21EVEw1N1M0Ml9IaUtTZWJLU0d5aXNhSHRzVUhqY2VuTG1sZk1SRGFn?oc=5\" target=\"_blank\">Anthropic和OpenAI称发现互联网加密技术漏洞</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">纽约时报中文网</font>",
+   "fetched_at": "2026-12-19T09:46:35+00:00"
   }
  ]
 }

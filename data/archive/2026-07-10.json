@@ -241,6 +241,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPa2FURjJOWm9JYUc2M0FUb0pIRVlqczRTbkVnSERKQlh4TU4tSTRKVjNjZG1DZkF2THpKVHFsYzdyc1RtVVcyUEtFd2tNdGtzOHU3YmI5c29uZkVheG1NWVdEdGlkQQ?oc=5\" target=\"_blank\">福建人工智能产业观察⑦|打造大模型赋能新质生产力的“福建范式”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东南网</font>",
    "fetched_at": "2026-11-01T10:55:34+00:00"
+  },
+  {
+   "id": "web-232-f19c8411ec",
+   "source_id": "news",
+   "source_name": "Nature",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "PsyEval: a comprehensive large language model evaluation benchmark for mental health | npj Mental Health Research - Nature",
+   "summary": "PsyEval: a comprehensive large language model evaluation benchmark for mental health | npj Mental Health Research &nbsp;&nbsp; Nature",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00MHc2XzBnNGxlRFE4Sk9zY0dZQkY4WlJWRnFra3I4dVVzdUw1N2hmQUFoSV9wMk9yMnN5bkFEQ1FzTGpwZG5Ya0JCMHE2Z2lDNXhzcEt6V1VWVHBkTWVr?oc=5",
+   "published_at": "2026-07-10T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE00MHc2XzBnNGxlRFE4Sk9zY0dZQkY4WlJWRnFra3I4dVVzdUw1N2hmQUFoSV9wMk9yMnN5bkFEQ1FzTGpwZG5Ya0JCMHE2Z2lDNXhzcEt6V1VWVHBkTWVr?oc=5\" target=\"_blank\">PsyEval: a comprehensive large language model evaluation benchmark for mental health | npj Mental Health Research</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nature</font>",
+   "fetched_at": "2026-12-19T09:46:35+00:00"
   }
  ]
 }

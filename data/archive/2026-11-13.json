@@ -14533,6 +14533,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPeGxtVEFmZTlqUGZiMU0yM3ZBcS1mNG8yTktJYV9vcFBONzQ4UjlkeUpqZlQ4bDVXMDFqM0JHR3NjZW1ISGI3VVR3VWZnVE00M2YweENhajUtS1Z4ektHVFNpZUVQMGFjTmV1ZEppSDlxU0VPTFI3Y1dLV3BEMDJTWksxWms0U1JnLXZDLWxZNy1QR2Y5RkxkY1A0Y1BRSVNwMHlhWEFFQQ?oc=5\" target=\"_blank\">Jensen Huang Was a Cheerleader for AI Startups. Now What?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
    "fetched_at": "2026-12-18T10:12:54+00:00"
+  },
+  {
+   "id": "web-1118-070e810f2e",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "zh",
+   "source_credibility": 1.0,
+   "title": "ChatGPT 钱包正式上线 - OpenAI",
+   "summary": "ChatGPT 钱包正式上线 &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ra2NFM0hTM2pNRFlibzJfRzE3TElfbkhHNjYxMnFiTjYtVjVnMUpxUWw2eU44MXh4dlE0T0MxakZsVzlhSWtaT3RULXpZNHg5d0ZtaExOcHJpT2dSalg0VXZmV1N1Ykh3T2Eyb1F6Zms?oc=5",
+   "published_at": "2026-11-13T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ra2NFM0hTM2pNRFlibzJfRzE3TElfbkhHNjYxMnFiTjYtVjVnMUpxUWw2eU44MXh4dlE0T0MxakZsVzlhSWtaT3RULXpZNHg5d0ZtaExOcHJpT2dSalg0VXZmV1N1Ykh3T2Eyb1F6Zms?oc=5\" target=\"_blank\">ChatGPT 钱包正式上线</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2026-12-19T09:46:35+00:00"
   }
  ]
 }

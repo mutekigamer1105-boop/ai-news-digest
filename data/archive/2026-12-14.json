@@ -11994,6 +11994,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pWW1rZmFrbzltSVAtUG05clg3alk5TENRQTd5TmVmRWQwV0N4LVJmbXRqSWpQRnY0bGNncjlKVXpvcGpQczJOUVdrRDZFSUtNcnBkaTFB?oc=5\" target=\"_blank\">Best Chinese AI Models in 2026: Ranked and Compared</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fello AI</font>",
    "fetched_at": "2026-12-18T10:12:54+00:00"
+  },
+  {
+   "id": "web-1102-afc7faca38",
+   "source_id": "news",
+   "source_name": "CSDN",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI智能体平台如何实现自主执行闭环 - CSDN",
+   "summary": "AI智能体平台如何实现自主执行闭环 &nbsp;&nbsp; CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tR2dabGR2YVVTdGwyUGI4Zy12X0tRY2Y4VHFtdV9xNnJaU2o3V1lYSU1UNElsczljTUI5R0hTNHlrV09seWg1ekJPRnJkZUZnYVRoOXNFcWlZQks2SWZv?oc=5",
+   "published_at": "2026-12-14T10:39:01+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tR2dabGR2YVVTdGwyUGI4Zy12X0tRY2Y4VHFtdV9xNnJaU2o3V1lYSU1UNElsczljTUI5R0hTNHlrV09seWg1ekJPRnJkZUZnYVRoOXNFcWlZQks2SWZv?oc=5\" target=\"_blank\">AI智能体平台如何实现自主执行闭环</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
+   "fetched_at": "2026-12-19T09:46:35+00:00"
   }
  ]
 }

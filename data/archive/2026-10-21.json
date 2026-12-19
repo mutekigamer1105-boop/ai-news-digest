@@ -13108,6 +13108,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mbFFnajlGaDRtR2dPbzlJeS1zSlZSY2V5SE5xeWJmZWZCaWxidlZJTVd4NlVtUi1LOFFKUGJqeHRMWG9DVFNFT1ludkZlYlBYWkE4?oc=5\" target=\"_blank\">中国民企AI大模型全球“圈粉” 调用量连续24周霸榜！</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新湖南</font>",
    "fetched_at": "2026-11-29T12:49:41+00:00"
+  },
+  {
+   "id": "web-1119-869abe49bd",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "zh",
+   "source_credibility": 1.0,
+   "title": "OpenAI 如何在工作中使用 ChatGPT Atlas - OpenAI",
+   "summary": "OpenAI 如何在工作中使用 ChatGPT Atlas &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSEtjNVZHSWZra3JtRFpuc1NzMWwycnpVNTV0ZVJQLUJ4aHJDVERCWGtQblFHTHhXRWJYamhkTHlMb0YtSktfTHVjR1VUSGR0bG5BYUloVFdBbVJZMTFZZHRkQ1o3MUphaW9kN2oxZHB6MTdhVDhJMEU3RW9MUGowc0hVSkRuNjF4amkw?oc=5",
+   "published_at": "2026-10-21T08:51:32+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSEtjNVZHSWZra3JtRFpuc1NzMWwycnpVNTV0ZVJQLUJ4aHJDVERCWGtQblFHTHhXRWJYamhkTHlMb0YtSktfTHVjR1VUSGR0bG5BYUloVFdBbVJZMTFZZHRkQ1o3MUphaW9kN2oxZHB6MTdhVDhJMEU3RW9MUGowc0hVSkRuNjF4amkw?oc=5\" target=\"_blank\">OpenAI 如何在工作中使用 ChatGPT Atlas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2026-12-19T09:46:35+00:00"
   }
  ]
 }

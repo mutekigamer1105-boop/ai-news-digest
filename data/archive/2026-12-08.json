@@ -12710,6 +12710,50 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnJiT2p5dlM3cGxvQ3R3S0ZSZTN6dzk4WmJxQkYtT0pQZ0o1NXdCbjhEWml1Ym5FWWMzMUQ1Q0kyZ25NbmVaQTRyYVVud0xoTTlKdlBPZFNOZXBMY1E0Z2JXM0d4ZlAyOE12YmMxYVhEck1rMjJDUFdfbGZZZ3d6R3c3X29SMVhNYm5GSHl5WUJoVmRQN2phY3U3MnA5Y2IxMHc?oc=5\" target=\"_blank\">Claude helped find dwarf planet candidate, Anthropic says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
    "fetched_at": "2026-12-17T10:42:56+00:00"
+  },
+  {
+   "id": "web-457-4b98076656",
+   "source_id": "cnbc-tech",
+   "source_name": "CNBC Tech",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.85,
+   "title": "Anthropic restricts Claude AI models from being used to break cryptography - CNBC",
+   "summary": "Anthropic restricts Claude AI models from being used to break cryptography &nbsp;&nbsp; CNBC",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KVUF1VGw1UVpaQXNMSmVzTzlOME5NbVpaaWliTEY1cVhWWTVxUGpSZjRuMUNCaWE3bWdrT1ZMY2QzMWN6cGJpRTZlUlJxZEVEMmNMdUhTcURXVnk3Ujh5QnZLelhkZWFzMlA4RTdNVy1kN2RmSk1BTA?oc=5",
+   "published_at": "2026-12-08T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1KVUF1VGw1UVpaQXNMSmVzTzlOME5NbVpaaWliTEY1cVhWWTVxUGpSZjRuMUNCaWE3bWdrT1ZMY2QzMWN6cGJpRTZlUlJxZEVEMmNMdUhTcURXVnk3Ujh5QnZLelhkZWFzMlA4RTdNVy1kN2RmSk1BTA?oc=5\" target=\"_blank\">Anthropic restricts Claude AI models from being used to break cryptography</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+   "fetched_at": "2026-12-19T09:46:35+00:00"
+  },
+  {
+   "id": "web-989-ca323731a4",
+   "source_id": "news",
+   "source_name": "中国网新闻中心",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "警惕涉密信息泄露风险！这些事AI大模型不能做 - 中国网新闻中心",
+   "summary": "警惕涉密信息泄露风险！这些事AI大模型不能做 &nbsp;&nbsp; 中国网新闻中心",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xZDRDNnJ2VVEzbDdBRW1YazNSdHhKaUxDdDIyN3Y5NlBpN0tQQ2dGbU9na0Vmc0wtdVpPQzZzZ0szeTRWa3dGbzNKZm50Qy1ZTlNDc3FnVnhCYXZaVmdRVkJxZjZkUXYycTdZ?oc=5",
+   "published_at": "2026-12-08T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5xZDRDNnJ2VVEzbDdBRW1YazNSdHhKaUxDdDIyN3Y5NlBpN0tQQ2dGbU9na0Vmc0wtdVpPQzZzZ0szeTRWa3dGbzNKZm50Qy1ZTlNDc3FnVnhCYXZaVmdRVkJxZjZkUXYycTdZ?oc=5\" target=\"_blank\">警惕涉密信息泄露风险！这些事AI大模型不能做</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中国网新闻中心</font>",
+   "fetched_at": "2026-12-19T09:46:35+00:00"
   }
  ]
 }

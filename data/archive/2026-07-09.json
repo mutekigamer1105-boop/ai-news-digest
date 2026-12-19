@@ -437,6 +437,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNdkQ5WTVSc2JIbE9wOXg3OUNnMEdsalMwQmVXMng2Z3pueDh0NVpDTGlCSjJrSFQ5ejNWM2NnSS1kTkl2TTFXOEZwX3Y1eWZUTTJ6VzVkR3N1QXphNHhnZjVIYlRFRlZPVlgySUdiOUZ0TkFkR2NkcGx6dmFNU2VVa3QyZkNXR3IyQ19PcWhVc2JPU1oxQVBB?oc=5\" target=\"_blank\">Large language models in healthcare: applications, evaluation frameworks, and governance pathways — a scoping review and multidimensional framework</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Frontiers</font>",
    "fetched_at": "2026-10-20T09:01:42+00:00"
+  },
+  {
+   "id": "web-1120-f0fed2c7b8",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "zh",
+   "source_credibility": 1.0,
+   "title": "ChatGPT 现已成为你攻坚克难的得力伙伴 - OpenAI",
+   "summary": "ChatGPT 现已成为你攻坚克难的得力伙伴 &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lQk1OOUxfX1BicERtOWVCZEFfcGgwTFBSUVUzQnYwSkM0a0s0SW9wYURnbmxrSWpHOHhuZ0RMREJlVjB2bUlnNEZnbGYzSmRldkFqU2VvczRMRnRSbUxpZDlFOUY4Yl8zUjY4aXlaSTlDS1lqS2hhX3YtRlFNZw?oc=5",
+   "published_at": "2026-07-09T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1lQk1OOUxfX1BicERtOWVCZEFfcGgwTFBSUVUzQnYwSkM0a0s0SW9wYURnbmxrSWpHOHhuZ0RMREJlVjB2bUlnNEZnbGYzSmRldkFqU2VvczRMRnRSbUxpZDlFOUY4Yl8zUjY4aXlaSTlDS1lqS2hhX3YtRlFNZw?oc=5\" target=\"_blank\">ChatGPT 现已成为你攻坚克难的得力伙伴</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2026-12-19T09:46:35+00:00"
   }
  ]
 }

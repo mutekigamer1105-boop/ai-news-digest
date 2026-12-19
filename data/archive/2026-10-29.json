@@ -11184,6 +11184,50 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1IUUtGVk04TFBUekJEYi0xTmJTb3NsSS1lZnJ5dHV6al9DeWFfdzkzMjhkTzFCbWp3OVo3NFRmVjFmOFBkSkpFR1JmQnVsUGRMcWRtWHhCdG1TZDJudFRIdkx4OHF3cUp1ZHVoaldmYk5hUXJESXNJb3N2eWlmNmM?oc=5\" target=\"_blank\">What Is a Large Language Model? LLMs, Tokens, and Context Windows Explained</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">HP</font>",
    "fetched_at": "2026-12-15T23:57:40+00:00"
+  },
+  {
+   "id": "web-1002-98a4ce84b6",
+   "source_id": "news",
+   "source_name": "Baidu AI Cloud",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI大模型多模态能力对比：技术架构与应用场景深度解析 - Baidu AI Cloud",
+   "summary": "AI大模型多模态能力对比：技术架构与应用场景深度解析 &nbsp;&nbsp; Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XclcxU1ZFczdSTVJ0cm1vV3otYTZ5VDQ3V3lmLUFIbTlvUFM2SXpvdGZPZmNYLTBkejJXY3pXSkZDX3Yxcm9pYTdYZlAwLUZMcmNpU0RQNW80Yzg?oc=5",
+   "published_at": "2026-10-29T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XclcxU1ZFczdSTVJ0cm1vV3otYTZ5VDQ3V3lmLUFIbTlvUFM2SXpvdGZPZmNYLTBkejJXY3pXSkZDX3Yxcm9pYTdYZlAwLUZMcmNpU0RQNW80Yzg?oc=5\" target=\"_blank\">AI大模型多模态能力对比：技术架构与应用场景深度解析</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
+   "fetched_at": "2026-12-19T09:46:35+00:00"
+  },
+  {
+   "id": "web-1003-fd37e5a415",
+   "source_id": "news",
+   "source_name": "Baidu AI Cloud",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "2026年AI大模型技术突破：GPT-6级模型的演进与行业影响 - Baidu AI Cloud",
+   "summary": "2026年AI大模型技术突破：GPT-6级模型的演进与行业影响 &nbsp;&nbsp; Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHUFNVR05Qa3I3LWdvTWh5V2ZRSGpzeC14Z0ZuM1RHZmJFNmxpN2x1TENNSG96R1ItRDVVYklTWnp4NmhVWWR5TDdWY3dsdGJnOFlJV0NTaGQzQ3M?oc=5",
+   "published_at": "2026-10-29T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHUFNVR05Qa3I3LWdvTWh5V2ZRSGpzeC14Z0ZuM1RHZmJFNmxpN2x1TENNSG96R1ItRDVVYklTWnp4NmhVWWR5TDdWY3dsdGJnOFlJV0NTaGQzQ3M?oc=5\" target=\"_blank\">2026年AI大模型技术突破：GPT-6级模型的演进与行业影响</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
+   "fetched_at": "2026-12-19T09:46:35+00:00"
   }
  ]
 }

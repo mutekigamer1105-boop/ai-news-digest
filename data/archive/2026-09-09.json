@@ -11693,6 +11693,50 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1MTUh6ZFpGQmFFbWxnMTYtUEhBanhTbEd0TXduNWZiLUVyMlRQNm16bTIwQThMcF9jOGhteF9IX0FTeXZkd29sWW9IblVla3ZfUGt2R1c5NG92MVc2YjFRNmtWbEFGUTdnUVdUTw?oc=5\" target=\"_blank\">保罗·克里斯蒂亚诺加入OpenAI基金会董事会，专注于AI安全</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">blockchain.news</font>",
    "fetched_at": "2026-10-31T10:04:13+00:00"
+  },
+  {
+   "id": "web-978-6dc608748a",
+   "source_id": "news",
+   "source_name": "Baidu AI Cloud",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "2026年9月AI大模型技术榜单解析：国产模型突围与行业新趋势 - Baidu AI Cloud",
+   "summary": "2026年9月AI大模型技术榜单解析：国产模型突围与行业新趋势 &nbsp;&nbsp; Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mcWt3aVNrMnJQbFZRNkZxR29FSUstdzFISmtCWnRIbDkzcE44NlJWYklRcldRdi1hNDFyRFdEeklnQ3RBYzZlOHFFSG9Ncm82OV9VSHRRdzduclk?oc=5",
+   "published_at": "2026-09-09T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mcWt3aVNrMnJQbFZRNkZxR29FSUstdzFISmtCWnRIbDkzcE44NlJWYklRcldRdi1hNDFyRFdEeklnQ3RBYzZlOHFFSG9Ncm82OV9VSHRRdzduclk?oc=5\" target=\"_blank\">2026年9月AI大模型技术榜单解析：国产模型突围与行业新趋势</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
+   "fetched_at": "2026-12-19T09:46:35+00:00"
+  },
+  {
+   "id": "web-1004-1a0a306589",
+   "source_id": "news",
+   "source_name": "Baidu AI Cloud",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "主流AI大模型技术对比：开源与闭源模型的性能、成本及适用场景分析 - Baidu AI Cloud",
+   "summary": "主流AI大模型技术对比：开源与闭源模型的性能、成本及适用场景分析 &nbsp;&nbsp; Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5cGdGTlJBSUZGSURVcTBXYkEzUldvOXFQcjhjNjdNUTgyUEFkdXJheXFpX3YyTUJ5MVdxV3dVakxqVGY3N2hfSnIzMFQzcnctMzRGRXR3WGN6VFk?oc=5",
+   "published_at": "2026-09-09T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5cGdGTlJBSUZGSURVcTBXYkEzUldvOXFQcjhjNjdNUTgyUEFkdXJheXFpX3YyTUJ5MVdxV3dVakxqVGY3N2hfSnIzMFQzcnctMzRGRXR3WGN6VFk?oc=5\" target=\"_blank\">主流AI大模型技术对比：开源与闭源模型的性能、成本及适用场景分析</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
+   "fetched_at": "2026-12-19T09:46:35+00:00"
   }
  ]
 }

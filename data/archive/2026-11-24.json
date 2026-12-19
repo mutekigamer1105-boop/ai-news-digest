@@ -14040,6 +14040,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FSGoyTkZPOWtOb0xLUld6QTBoamp3MGg0b2pjcURBaXk2dllWN3B6SlNvYUMxZzdIUnM2UG5JRlVvcDhoY1QxcVlBVQ?oc=5\" target=\"_blank\">Best Free AI Models 2026: What's Free and Where to Use It</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fello AI</font>",
    "fetched_at": "2026-12-01T22:06:41+00:00"
+  },
+  {
+   "id": "web-596-b636c672af",
+   "source_id": "news",
+   "source_name": "NVIDIA Developer",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "What’s New for Game Developers: AI Animation and RTX Tools - NVIDIA Developer",
+   "summary": "What’s New for Game Developers: AI Animation and RTX Tools &nbsp;&nbsp; NVIDIA Developer",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcFhsNUdXbTQtOHBJMTV2bHg4VUtLb3BEbTVTQ29DVGVhUXk4ZEU3OXFzZFVKTTRVVGE2dUpwS2FqaWFrcmhzdmc2VC1rRXdyUXNaTlAwSFdKRXZyZUgtUEtVRV9lYkdkYlNvQkg4VlpMM3JDVHA4cDFUV1pBWXFuRUJKX1lVcUp2cHNrX0JkMTdyS2NlS3BPeQ?oc=5",
+   "published_at": "2026-11-24T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "jensen-huang",
+   "builder_name": "Jensen Huang",
+   "tags": [
+    "AI",
+    "算力"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPcFhsNUdXbTQtOHBJMTV2bHg4VUtLb3BEbTVTQ29DVGVhUXk4ZEU3OXFzZFVKTTRVVGE2dUpwS2FqaWFrcmhzdmc2VC1rRXdyUXNaTlAwSFdKRXZyZUgtUEtVRV9lYkdkYlNvQkg4VlpMM3JDVHA4cDFUV1pBWXFuRUJKX1lVcUp2cHNrX0JkMTdyS2NlS3BPeQ?oc=5\" target=\"_blank\">What’s New for Game Developers: AI Animation and RTX Tools</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NVIDIA Developer</font>",
+   "fetched_at": "2026-12-19T09:46:35+00:00"
   }
  ]
 }

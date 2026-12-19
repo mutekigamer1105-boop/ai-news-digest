@@ -12352,6 +12352,72 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xZUNWeURpTDZoWGI0RGxsWVpxYnZGUTFrTFV6LVNSb3Z5OWh0SU5HZ1I0enBQRUN2X0lLMVNockNYUEJsQktwNzcwdTMyemlfNHpwUXp6dDNXQW0yaHRfaElkMzI?oc=5\" target=\"_blank\">OpenAI B2B Signals：AI 竞争优势正步入复利增长期</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
    "fetched_at": "2026-12-18T10:12:54+00:00"
+  },
+  {
+   "id": "web-789-6391a06548",
+   "source_id": "news",
+   "source_name": "blog.google",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Lyria 4: Evolving music generation into co-production - blog.google",
+   "summary": "Lyria 4: Evolving music generation into co-production &nbsp;&nbsp; blog.google",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd193Zm5ERmxUYTFibkVSamZUOGZMT2hpbXVFTEJFWWJ5Z1JiQmNlcGtiMGpfcTJxRGs1V0FkUXpZa1hPT3lFelZCVU9HdEppM0ZDTDJQbjZoXzFYLU04NkFLTW4yR0ZEdkVqZkxFTzlLMDB0Si0yRWdoUmw1NV9LRVJ4czZFNmkzVHc?oc=5",
+   "published_at": "2026-12-15T18:04:40+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPd193Zm5ERmxUYTFibkVSamZUOGZMT2hpbXVFTEJFWWJ5Z1JiQmNlcGtiMGpfcTJxRGs1V0FkUXpZa1hPT3lFelZCVU9HdEppM0ZDTDJQbjZoXzFYLU04NkFLTW4yR0ZEdkVqZkxFTzlLMDB0Si0yRWdoUmw1NV9LRVJ4czZFNmkzVHc?oc=5\" target=\"_blank\">Lyria 4: Evolving music generation into co-production</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">blog.google</font>",
+   "fetched_at": "2026-12-19T09:46:35+00:00"
+  },
+  {
+   "id": "web-1082-d53a0cf81a",
+   "source_id": "news",
+   "source_name": "上观新闻",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "涉嫌泄露隐私 AI智能体“缪斯”遭美国佛州调查 - 上观新闻",
+   "summary": "涉嫌泄露隐私 AI智能体“缪斯”遭美国佛州调查 &nbsp;&nbsp; 上观新闻",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42WmFTaFUzWXM3SV9WOUlrWDFhX2VEZ0FnWnZJRUlSNDloMVZlYnpqR194ckdOZ3lJdVBoa3djc2FPU2pueU1sM2wtZXFZVS16RTZyY0NvdmVsQQ?oc=5",
+   "published_at": "2026-12-15T04:51:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE42WmFTaFUzWXM3SV9WOUlrWDFhX2VEZ0FnWnZJRUlSNDloMVZlYnpqR194ckdOZ3lJdVBoa3djc2FPU2pueU1sM2wtZXFZVS16RTZyY0NvdmVsQQ?oc=5\" target=\"_blank\">涉嫌泄露隐私 AI智能体“缪斯”遭美国佛州调查</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">上观新闻</font>",
+   "fetched_at": "2026-12-19T09:46:35+00:00"
+  },
+  {
+   "id": "web-1055-a80dc1a5b7",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "zh",
+   "source_credibility": 1.0,
+   "title": "Ollive AI 借助 Decisions API 和 Codex 规范智能体行为 - OpenAI",
+   "summary": "Ollive AI 借助 Decisions API 和 Codex 规范智能体行为 &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbmxLQUZVNWRZb3ZsRXI5T3RTYmpkY1JDR2pBaHdNdERxYzBhZURhYWVKUGgxRmFCU05NS3NqN1pwWmRCc1pwdkN3cHpkcFVVUF96TndnUzVxNm14MERTbVJxZVdlNE1hS1F6S3VMWGdmbk04Vm5QNC1tNVF2MWIwaFRDaTBtU1k?oc=5",
+   "published_at": "2026-12-15T01:08:44+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPbmxLQUZVNWRZb3ZsRXI5T3RTYmpkY1JDR2pBaHdNdERxYzBhZURhYWVKUGgxRmFCU05NS3NqN1pwWmRCc1pwdkN3cHpkcFVVUF96TndnUzVxNm14MERTbVJxZVdlNE1hS1F6S3VMWGdmbk04Vm5QNC1tNVF2MWIwaFRDaTBtU1k?oc=5\" target=\"_blank\">Ollive AI 借助 Decisions API 和 Codex 规范智能体行为</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2026-12-19T09:46:35+00:00"
   }
  ]
 }

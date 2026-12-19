@@ -7191,6 +7191,139 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LYV9oVUNfUDljcFVUM0NOd3I2Z3RGOF8xZ1EtalFYQjhYU1ptbDNqd1ZGXzFLZTIxZGdCbnBXY0FHdHdDOWVXbWU1T0xINVNtcjYwb1ItakJVYmFDajFN?oc=5\" target=\"_blank\">AI智能体落地必备的20个高星工程级技能库</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
    "fetched_at": "2026-12-18T10:12:54+00:00"
+  },
+  {
+   "id": "web-1056-c5064ddd25",
+   "source_id": "news",
+   "source_name": "CSDN",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI智能体五级演进：从聊天机器人到能干活的多智能体协作 - CSDN",
+   "summary": "AI智能体五级演进：从聊天机器人到能干活的多智能体协作 &nbsp;&nbsp; CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XVHRyTXFTcTIwbHprRmVaaGI4RkxESHV2WUxZei1UUUExRVRUbkRuVHpFYVRWX2dnajBnUFJzT0Y0bnpQQ2thYjdyNTVjM3dROHhTVjBFS3N5OXIzVklN?oc=5",
+   "published_at": "2026-12-13T17:26:46+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XVHRyTXFTcTIwbHprRmVaaGI4RkxESHV2WUxZei1UUUExRVRUbkRuVHpFYVRWX2dnajBnUFJzT0Y0bnpQQ2thYjdyNTVjM3dROHhTVjBFS3N5OXIzVklN?oc=5\" target=\"_blank\">AI智能体五级演进：从聊天机器人到能干活的多智能体协作</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
+   "fetched_at": "2026-12-19T09:46:35+00:00"
+  },
+  {
+   "id": "web-1060-598526f13f",
+   "source_id": "news",
+   "source_name": "CSDN",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI智能体开发实战：从架构设计到落地避坑指南 - CSDN",
+   "summary": "AI智能体开发实战：从架构设计到落地避坑指南 &nbsp;&nbsp; CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rbElfb2Z2U05nSnVjY0g0X0J4TmJSVVMzQkZsb2lfdGxmckljQVdVVlZQa3NHR0ZOVDRTOEdCcFZZNTBZTHpWOHNhN2hhczJaUWJGWGRucVFhdGQzS3hZ?oc=5",
+   "published_at": "2026-12-13T09:06:30+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rbElfb2Z2U05nSnVjY0g0X0J4TmJSVVMzQkZsb2lfdGxmckljQVdVVlZQa3NHR0ZOVDRTOEdCcFZZNTBZTHpWOHNhN2hhczJaUWJGWGRucVFhdGQzS3hZ?oc=5\" target=\"_blank\">AI智能体开发实战：从架构设计到落地避坑指南</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
+   "fetched_at": "2026-12-19T09:46:35+00:00"
+  },
+  {
+   "id": "web-1101-52819b4ab5",
+   "source_id": "news",
+   "source_name": "CSDN",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "企业级AI智能体平台：四层架构与AgentOps工程实践 - CSDN",
+   "summary": "企业级AI智能体平台：四层架构与AgentOps工程实践 &nbsp;&nbsp; CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oTHRxY1BCLU9NVGNuQk0tM2FEN2c5QU5JSUpLZ1VSUWhYeGZCUHBwdGg3c1BkM1E3MldjaEZqMWNqN3JIRFBpZ2dxVmpvMy10clBjRGVrVjZyTlFQelZZ?oc=5",
+   "published_at": "2026-12-13T05:57:05+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oTHRxY1BCLU9NVGNuQk0tM2FEN2c5QU5JSUpLZ1VSUWhYeGZCUHBwdGg3c1BkM1E3MldjaEZqMWNqN3JIRFBpZ2dxVmpvMy10clBjRGVrVjZyTlFQelZZ?oc=5\" target=\"_blank\">企业级AI智能体平台：四层架构与AgentOps工程实践</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
+   "fetched_at": "2026-12-19T09:46:35+00:00"
+  },
+  {
+   "id": "web-1078-5dbe36e979",
+   "source_id": "news",
+   "source_name": "CSDN",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI智能体五级演进：从聊天机器人到多智能体协作的实战指南 - CSDN",
+   "summary": "AI智能体五级演进：从聊天机器人到多智能体协作的实战指南 &nbsp;&nbsp; CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WVjNGdjJ0SzFaZGZzVHJQb2J6WTc2TXlXZnB5T08tNmRmeHROQnNCeExMRXcyaTUyZXYtQ1poWk9sV3VtcEpzcXNPN2o1UlI1bnlJRjl3VHFSa1d5aHpj?oc=5",
+   "published_at": "2026-12-13T05:19:29+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WVjNGdjJ0SzFaZGZzVHJQb2J6WTc2TXlXZnB5T08tNmRmeHROQnNCeExMRXcyaTUyZXYtQ1poWk9sV3VtcEpzcXNPN2o1UlI1bnlJRjl3VHFSa1d5aHpj?oc=5\" target=\"_blank\">AI智能体五级演进：从聊天机器人到多智能体协作的实战指南</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
+   "fetched_at": "2026-12-19T09:46:35+00:00"
+  },
+  {
+   "id": "web-1100-1e7bcceb8e",
+   "source_id": "news",
+   "source_name": "CSDN",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenClaw：面向AI智能体的操作系统设计与实践 - CSDN",
+   "summary": "OpenClaw：面向AI智能体的操作系统设计与实践 &nbsp;&nbsp; CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tNUdlRW1rWWJ0OFRUT21VVFlZNzVwb243NFZmUUxPeWtCZ21XVmhUOVIyTUs0bTZRUFFycldXWkNzR19tUTZHZUlQVU9XN0Y4WlZSd0hLV1ZoXzl1dkFF?oc=5",
+   "published_at": "2026-12-13T04:46:22+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tNUdlRW1rWWJ0OFRUT21VVFlZNzVwb243NFZmUUxPeWtCZ21XVmhUOVIyTUs0bTZRUFFycldXWkNzR19tUTZHZUlQVU9XN0Y4WlZSd0hLV1ZoXzl1dkFF?oc=5\" target=\"_blank\">OpenClaw：面向AI智能体的操作系统设计与实践</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
+   "fetched_at": "2026-12-19T09:46:35+00:00"
+  },
+  {
+   "id": "web-1103-af9ba1193c",
+   "source_id": "news",
+   "source_name": "CSDN",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI智能体从L1到L5：演进路径、核心技术与落地实践 - CSDN",
+   "summary": "AI智能体从L1到L5：演进路径、核心技术与落地实践 &nbsp;&nbsp; CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hN0RrbXhvLURpeW9qdTFXSC1PbS1pVlJ1dEV0MEhiYm4yRmN4cjRIcW5FcDZuejBKWUtuZHpxSHB2ME83UXBCa1ZGOTc0clJuVGtYZnZsektBdVBLT1RV?oc=5",
+   "published_at": "2026-12-13T04:07:33+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hN0RrbXhvLURpeW9qdTFXSC1PbS1pVlJ1dEV0MEhiYm4yRmN4cjRIcW5FcDZuejBKWUtuZHpxSHB2ME83UXBCa1ZGOTc0clJuVGtYZnZsektBdVBLT1RV?oc=5\" target=\"_blank\">AI智能体从L1到L5：演进路径、核心技术与落地实践</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
+   "fetched_at": "2026-12-19T09:46:35+00:00"
   }
  ]
 }

@@ -1,0 +1,26 @@
+{
+ "items": [
+  {
+   "id": "web-1172-0a478847e0",
+   "source_id": "news",
+   "source_name": "QQ News",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "拿下SOTA！最强中文Embedding模型对标OpenAI，技术路线公开 - QQ News",
+   "summary": "拿下SOTA！最强中文Embedding模型对标OpenAI，技术路线公开 &nbsp;&nbsp; QQ News",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90R3dQbHJWQUJGaUF3ZTRBYVNwVG1ydlVOS3c2WnVtb21jbzlDMEZGLVlLUUlNRmJ6U013YTJ6WXhtTm1mTUNiajcwS1dRSW9fdkF2TUdB?oc=5",
+   "published_at": "2024-06-11T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE90R3dQbHJWQUJGaUF3ZTRBYVNwVG1ydlVOS3c2WnVtb21jbzlDMEZGLVlLUUlNRmJ6U013YTJ6WXhtTm1mTUNiajcwS1dRSW9fdkF2TUdB?oc=5\" target=\"_blank\">拿下SOTA！最强中文Embedding模型对标OpenAI，技术路线公开</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">QQ News</font>",
+   "fetched_at": "2026-12-19T09:46:35+00:00"
+  }
+ ]
+}

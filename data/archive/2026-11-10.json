@@ -14566,6 +14566,27 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNaXhtY1ZKZU1GM191S2E2RE9sMHRXcUdJTEVmcDdXOVd5STdxbHdhcWxkRi1JZEZUMlVUdlVYNW56TEFxOGFRLXJjSkI3UXoyR2xSUGVJQkNZV2F0Q1F2VDhPZ1h3NlAwTEFvY3ZPUF9Lb01MM1JLQUNKQmFaeUxFWnpmSjJ0dw?oc=5\" target=\"_blank\">台积电批准10亿美元投资，分别投向Anthropic IPO与OpenAI私募轮</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cryptopolitan</font>",
    "fetched_at": "2026-12-14T20:15:53+00:00"
+  },
+  {
+   "id": "web-93-3542490bd4",
+   "source_id": "news",
+   "source_name": "American Medical Association | AMA",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "AMA: Artificial intelligence can augment physicians but don’t call it doctor - American Medical Association | AMA",
+   "summary": "AMA: Artificial intelligence can augment physicians but don’t call it doctor &nbsp;&nbsp; American Medical Association | AMA",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMTJBWEM3b2VHTU85Z1NKeXp2cEJvLWJ1MlVoQ1c1YWtXQ0FMU3FNTUFMSHlMTW5xZUNlaTcycmN6RzdGUUkzVW5qVXl5YTlfM3d6NmVTMmJwTzFvUVNMOGhtMVR0MlV3cnppM3BqWi13aXlfdVpMb0lvbmFMYm5pWTRoajhfR1l0ZkNpYVpxejRDaGg5Z3FvRVpESlRTSFZILS13dEtTWVFpQUVDeVBqUHRXQUNDVkU2QnZ5TkpB?oc=5",
+   "published_at": "2026-11-10T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOMTJBWEM3b2VHTU85Z1NKeXp2cEJvLWJ1MlVoQ1c1YWtXQ0FMU3FNTUFMSHlMTW5xZUNlaTcycmN6RzdGUUkzVW5qVXl5YTlfM3d6NmVTMmJwTzFvUVNMOGhtMVR0MlV3cnppM3BqWi13aXlfdVpMb0lvbmFMYm5pWTRoajhfR1l0ZkNpYVpxejRDaGg5Z3FvRVpESlRTSFZILS13dEtTWVFpQUVDeVBqUHRXQUNDVkU2QnZ5TkpB?oc=5\" target=\"_blank\">AMA: Artificial intelligence can augment physicians but don’t call it doctor</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">American Medical Association | AMA</font>",
+   "fetched_at": "2026-12-19T09:46:35+00:00"
   }
  ]
 }

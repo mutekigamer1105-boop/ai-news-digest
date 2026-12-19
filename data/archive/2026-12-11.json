@@ -12034,6 +12034,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPVFhNMmxteGRocnQtMzdTU3NudDNKNTYyVkZoNXJmdGt1cFJ5RTFQWjBueEJ6aVFIcHRwYnRLYmFJMl9RRFg1X0xBei1FVF8zTktybFVqYmQ0Y1hoRnVsc1NYNktTUW13bEFLX2l0WUktUE84bmw2WXdQRlludFY4V3g1Q25zenBtM09hUlZqeGR3S001TXc?oc=5\" target=\"_blank\">AI agent Instinct rolls out its own app ahead of WhatsApp removal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
    "fetched_at": "2026-12-15T23:57:40+00:00"
+  },
+  {
+   "id": "web-1181-39fd551370",
+   "source_id": "news",
+   "source_name": "blockchain.news",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI 发布 GPT-6.3 Astra，推动复杂任务的人工智能发展 - blockchain.news",
+   "summary": "OpenAI 发布 GPT-6.3 Astra，推动复杂任务的人工智能发展 &nbsp;&nbsp; blockchain.news",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aS0VEampHWmMxd2I2c09Hc1NnTW1MdlIwX1J4VXlpd3JnUFM2Z0NXTmZSZ1l5b0tfNTZwSkRtekxfWnl0eEtoUEp6dEZHWG9sNEVfa19TU1lTUmZncDBvcHoxQVAxUmR1Z3Fz?oc=5",
+   "published_at": "2026-12-11T19:40:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9aS0VEampHWmMxd2I2c09Hc1NnTW1MdlIwX1J4VXlpd3JnUFM2Z0NXTmZSZ1l5b0tfNTZwSkRtekxfWnl0eEtoUEp6dEZHWG9sNEVfa19TU1lTUmZncDBvcHoxQVAxUmR1Z3Fz?oc=5\" target=\"_blank\">OpenAI 发布 GPT-6.3 Astra，推动复杂任务的人工智能发展</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">blockchain.news</font>",
+   "fetched_at": "2026-12-19T09:46:35+00:00"
   }
  ]
 }
