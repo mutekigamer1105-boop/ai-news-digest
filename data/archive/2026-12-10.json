@@ -9016,6 +9016,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPRm9ET1A0Rkhsb2dMd0FveEZDQ0NFNXRQb2cxdklLTE5aZURrcHBmeEpqbGtCbjFfVDQ2YzhEcnQ1LTdtYXFRVnB0Y2VNVWpNNFFMbHRabHRYd1VIa0xFb0lQdnFFa21EVEw1N1M0Ml9IaUtTZWJLU0d5aXNhSHRzVUhqY2VuTG1sZk1SRGFn?oc=5\" target=\"_blank\">Anthropic和OpenAI称发现互联网加密技术漏洞</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">纽约时报中文网</font>",
    "fetched_at": "2026-12-19T09:46:35+00:00"
+  },
+  {
+   "id": "web-91-41c2b33577",
+   "source_id": "techcrunch",
+   "source_name": "TechCrunch",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.95,
+   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal - TechCrunch",
+   "summary": "AI agent Instinct rolls out its own app ahead of WhatsApp removal &nbsp;&nbsp; TechCrunch",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRGZfeFdJOW5GS0JsNFZ0SFZWLUJrUVdQTkhVNUVmem1tN0NZQXZDTXlsc1JFVFpKdGs4VzN4d0M5ZUZ4YkEwSERzR2ZMRUIxZWpvS1IxbFRGbnRRRWNwSUN6SHZqVEg1a1RkYkdJTzdQX0lycDhGeXZiRGhqV3RmejgwME1xUTZiOWtmd0lRNGRlNTJTV3hEMXl5Q0Y0SkVlSGc?oc=5",
+   "published_at": "2026-12-10T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNRGZfeFdJOW5GS0JsNFZ0SFZWLUJrUVdQTkhVNUVmem1tN0NZQXZDTXlsc1JFVFpKdGs4VzN4d0M5ZUZ4YkEwSERzR2ZMRUIxZWpvS1IxbFRGbnRRRWNwSUN6SHZqVEg1a1RkYkdJTzdQX0lycDhGeXZiRGhqV3RmejgwME1xUTZiOWtmd0lRNGRlNTJTV3hEMXl5Q0Y0SkVlSGc?oc=5\" target=\"_blank\">AI agent Instinct rolls out its own app ahead of WhatsApp removal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
+   "fetched_at": "2026-12-20T09:50:56+00:00"
   }
  ]
 }

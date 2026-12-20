@@ -12159,6 +12159,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOR0JMOWN0d19OVjFVbXBmaU85c2FjYzdKdGwxYU1Sc1dPVDlwWkNqX2xkNi03SmJONnM3XzJLbGJYX2RTbkw5amx6U0pBb1lqejh0UEQ3RFcwOWxuWDY4eFJJZUkwUFNxelIwSG4tMWlVbGxzLXF6clBqMFdUTTR5dTVEYXBsU3RIUkhpUnNQUQ?oc=5\" target=\"_blank\">OpenAI：Astra GPT 6 接管 GPT 投资组合| 快讯详情</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">blockchain.news</font>",
    "fetched_at": "2026-10-14T09:10:25+00:00"
+  },
+  {
+   "id": "web-124-7a9fa7525f",
+   "source_id": "news",
+   "source_name": "Nature",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Applications of large language models in anxiety and depression patient care: a cross-model comparative analysis of dialogue quality - Nature",
+   "summary": "Applications of large language models in anxiety and depression patient care: a cross-model comparative analysis of dialogue quality &nbsp;&nbsp; Nature",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXRW9kaFZqRmRXeEQwVHo5OENCZk5Yc0JyMVRGMzdSYUlCdnMydnhxbVRmYThyVzFKRkUzNlpsejhRWUVUSGFFZGxWUzl4WGpkSmY3dkZSdHc3OU5LSnEw?oc=5",
+   "published_at": "2026-09-10T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXRW9kaFZqRmRXeEQwVHo5OENCZk5Yc0JyMVRGMzdSYUlCdnMydnhxbVRmYThyVzFKRkUzNlpsejhRWUVUSGFFZGxWUzl4WGpkSmY3dkZSdHc3OU5LSnEw?oc=5\" target=\"_blank\">Applications of large language models in anxiety and depression patient care: a cross-model comparative analysis of dialogue quality</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nature</font>",
+   "fetched_at": "2026-12-20T09:50:56+00:00"
   }
  ]
 }

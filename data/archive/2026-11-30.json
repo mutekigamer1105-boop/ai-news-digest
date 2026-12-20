@@ -13256,6 +13256,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5XWTlUSWVVaE9uSGtkSWlFZDdvZ0YzUXBMV25TQlBaYmNRYTBJSXpTVm4zMEQzdmZXanhNVzA4R183M1lSaUpaU2VNWTZxaXVQOThqbFhIaWl6Mk42akZhZnBHT2dkY3ZIREw0TER4MEtCeC15WVpSZg?oc=5\" target=\"_blank\">People must remain in control of the future</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
    "fetched_at": "2026-12-12T19:08:37+00:00"
+  },
+  {
+   "id": "web-95-12a6b370b1",
+   "source_id": "news",
+   "source_name": "The New Stack",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "AWS’s Kiro Crew goes multiplayer with shared AI agent crews - The New Stack",
+   "summary": "AWS’s Kiro Crew goes multiplayer with shared AI agent crews &nbsp;&nbsp; The New Stack",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lQnQzbm5LT1psaFBhSlVDaG5ET09tSTd0UmxiMEtaSlluZjU4eHMyNjQ3YlMzTWtucVdPeVZGOUE2RGVvbHdNRzJTdk92XzBvMjd3QkhhV3B3ejR0UnFn?oc=5",
+   "published_at": "2026-11-30T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lQnQzbm5LT1psaFBhSlVDaG5ET09tSTd0UmxiMEtaSlluZjU4eHMyNjQ3YlMzTWtucVdPeVZGOUE2RGVvbHdNRzJTdk92XzBvMjd3QkhhV3B3ejR0UnFn?oc=5\" target=\"_blank\">AWS’s Kiro Crew goes multiplayer with shared AI agent crews</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New Stack</font>",
+   "fetched_at": "2026-12-20T09:50:56+00:00"
   }
  ]
 }

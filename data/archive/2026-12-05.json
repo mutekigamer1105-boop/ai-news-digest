@@ -6680,6 +6680,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTE5YY0o4TDJtc29VX0pxWU1yOEtNNm8xNjEtVU9FaXE5cHNiLVY3Nnh0N0tSZHlqQ2pNdUhlMXI4ZGY2d0FUUGc?oc=5\" target=\"_blank\">事关AI大模型，字节罕见发声！</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">财联社电报</font>",
    "fetched_at": "2026-12-18T10:12:54+00:00"
+  },
+  {
+   "id": "web-898-b8f3eabba9",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "zh",
+   "source_credibility": 1.0,
+   "title": "OpenAI 和 Anthropic 关于密码学近期进展的联合声明 - OpenAI",
+   "summary": "OpenAI 和 Anthropic 关于密码学近期进展的联合声明 &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOXBfMWR1QklOVzJFQ3ZFRTdkbFVmTzE0MllXTkdCZWRfRFlCeXBZMG54bU15d1gxeHVaZkFLcm56LVBTcGJrdFRVYUhSU3dObDM4a1RNVC1ZdG9DZS1mQ2tvZDlkUVhhUEhIN0NuZGV5ZWx0ckhoRDVQUjI3ZjNfMnRYODR5VnRR?oc=5",
+   "published_at": "2026-12-05T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOXBfMWR1QklOVzJFQ3ZFRTdkbFVmTzE0MllXTkdCZWRfRFlCeXBZMG54bU15d1gxeHVaZkFLcm56LVBTcGJrdFRVYUhSU3dObDM4a1RNVC1ZdG9DZS1mQ2tvZDlkUVhhUEhIN0NuZGV5ZWx0ckhoRDVQUjI3ZjNfMnRYODR5VnRR?oc=5\" target=\"_blank\">OpenAI 和 Anthropic 关于密码学近期进展的联合声明</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2026-12-20T09:50:56+00:00"
   }
  ]
 }

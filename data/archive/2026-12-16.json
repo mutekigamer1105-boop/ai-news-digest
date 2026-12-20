@@ -12122,6 +12122,50 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTFBuX0ZJYkZ6amtXQl80MkJ4cXN4ZFJKMVBfaFhGNV9WVzZZV29ycGg5aXZVTWFlODBEMXd1Vm9sOThKTnFINlpyRA?oc=5\" target=\"_blank\">海外大厂持续布局AI智能体 个人智能体商业化落地进程有望提速</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">财联社</font>",
    "fetched_at": "2026-12-19T09:46:35+00:00"
+  },
+  {
+   "id": "web-813-bb02415807",
+   "source_id": "news",
+   "source_name": "World Economic Forum",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI 智能体可在应对风险的同时释放人类潜力 - World Economic Forum",
+   "summary": "AI 智能体可在应对风险的同时释放人类潜力 &nbsp;&nbsp; World Economic Forum",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSFFsOEVodzZfcHh5ZVRna3Z5MWVDVWV1SV8xYUlDM3Y2REM4TFlvaFVoQnJOUmh0Q3hRS0FiWVJET1pfbGY5NWNJWXhrZjFaYkhudGQzRk42R1FPcUV3ZW93ZUtFZnBPaUhwUHVKN25LQ2V1bzNJeXpmT0x6S3NlR0RxeDZYQTVrWFkyeFB1dDlYbWxSU2l6bVlScDhHcWdQNzV0TzVrSmhMdk9ZU1ExQw?oc=5",
+   "published_at": "2026-12-16T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOSFFsOEVodzZfcHh5ZVRna3Z5MWVDVWV1SV8xYUlDM3Y2REM4TFlvaFVoQnJOUmh0Q3hRS0FiWVJET1pfbGY5NWNJWXhrZjFaYkhudGQzRk42R1FPcUV3ZW93ZUtFZnBPaUhwUHVKN25LQ2V1bzNJeXpmT0x6S3NlR0RxeDZYQTVrWFkyeFB1dDlYbWxSU2l6bVlScDhHcWdQNzV0TzVrSmhMdk9ZU1ExQw?oc=5\" target=\"_blank\">AI 智能体可在应对风险的同时释放人类潜力</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">World Economic Forum</font>",
+   "fetched_at": "2026-12-20T09:50:56+00:00"
+  },
+  {
+   "id": "web-856-5dd97e1184",
+   "source_id": "news",
+   "source_name": "东方财富",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "Anthropic：公司内部公共频道97%的消息由AI智能体发出 - 东方财富",
+   "summary": "Anthropic：公司内部公共频道97%的消息由AI智能体发出 &nbsp;&nbsp; 东方财富",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lUXUtck9FMjVhZHphVFNXdk9wNVR4eVhMLW14VFNDdjJva0lRdmpveTZjRDA1RjV6WkI5YTNHa09SUlYycEYxbTFvdzBMMjRfNlZIQkwzbUU1ajJrdXFNbg?oc=5",
+   "published_at": "2026-12-16T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lUXUtck9FMjVhZHphVFNXdk9wNVR4eVhMLW14VFNDdjJva0lRdmpveTZjRDA1RjV6WkI5YTNHa09SUlYycEYxbTFvdzBMMjRfNlZIQkwzbUU1ajJrdXFNbg?oc=5\" target=\"_blank\">Anthropic：公司内部公共频道97%的消息由AI智能体发出</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+   "fetched_at": "2026-12-20T09:50:56+00:00"
   }
  ]
 }

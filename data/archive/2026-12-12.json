@@ -6314,6 +6314,51 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJMm1tTjBEbkstOEh5Y2wxTWZBYldMM1ZNNWhWamVGTXE1RWo4UHdCWURXVDNjUkNkTkd3ZkltZ0lpaXB5cU1Ec0xvVkpScHJya2JLYnJEU25IUVA1bXdYNw?oc=5\" target=\"_blank\">AI智能体算力需求狂飙！马斯克：两三年后消耗token将达到人类千倍</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
    "fetched_at": "2026-12-17T10:42:56+00:00"
+  },
+  {
+   "id": "web-884-bef2fe13fb",
+   "source_id": "news",
+   "source_name": "CSDN",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI智能体演进全解析：从聊天机器人到自主协作的数字员工 - CSDN",
+   "summary": "AI智能体演进全解析：从聊天机器人到自主协作的数字员工 &nbsp;&nbsp; CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yaFNmNVFDS0F5VDZGWV9Xd09OZ0R4TklVTUJUU3R6UndQcEY2bnAtU09XYVRpWm9zT3RMczlfa29qNGREd01XSnQ1NklWaVoxdjVQRzkzbU40dHRRUkpj?oc=5",
+   "published_at": "2026-12-12T14:39:01+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yaFNmNVFDS0F5VDZGWV9Xd09OZ0R4TklVTUJUU3R6UndQcEY2bnAtU09XYVRpWm9zT3RMczlfa29qNGREd01XSnQ1NklWaVoxdjVQRzkzbU40dHRRUkpj?oc=5\" target=\"_blank\">AI智能体演进全解析：从聊天机器人到自主协作的数字员工</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
+   "fetched_at": "2026-12-20T09:50:56+00:00"
+  },
+  {
+   "id": "web-896-439f8e9a9e",
+   "source_id": "news",
+   "source_name": "CSDN",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI智能体演进之路：从对话模型到数字员工的五级能力跃迁 - CSDN",
+   "summary": "AI智能体演进之路：从对话模型到数字员工的五级能力跃迁 &nbsp;&nbsp; CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IbEYtaVpMN0hxaTN6S3VoaVFlMUN6SDBwVkRnd1UwV3YzbU9KTlJSZGdpd21XXzNucmcwTXpPeFdIY3NtbUF1UjBURmZ3UzZiWWVqWnVqdjFZVTFBcEFj?oc=5",
+   "published_at": "2026-12-12T09:52:52+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IbEYtaVpMN0hxaTN6S3VoaVFlMUN6SDBwVkRnd1UwV3YzbU9KTlJSZGdpd21XXzNucmcwTXpPeFdIY3NtbUF1UjBURmZ3UzZiWWVqWnVqdjFZVTFBcEFj?oc=5\" target=\"_blank\">AI智能体演进之路：从对话模型到数字员工的五级能力跃迁</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
+   "fetched_at": "2026-12-20T09:50:56+00:00"
   }
  ]
 }
