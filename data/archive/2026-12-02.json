@@ -9309,6 +9309,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9Ickp4bWN6NnZFOUcwbjVkTzQ3bWFxTEJkY19rOE42ZkVsRVBrdmJNXzV5VlpsNW9HR1VYOUw0NEJPVEZOVURMV2JYQWg1dEFzZU1Gd3Q1YXR0QnI4WXZlSGplVWxvdlUxWW4zaklTT1FfMV81TF84?oc=5\" target=\"_blank\">我国将实施“人工智能+城市治理”行动</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新华网</font>",
    "fetched_at": "2026-12-17T10:42:56+00:00"
+  },
+  {
+   "id": "web-635-e5c8d81560",
+   "source_id": "news",
+   "source_name": "The Business Journals",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "With $60 million in hand, S.F. startup builds browsers for the next internet - San Francisco Business Times - The Business Journals",
+   "summary": "With $60 million in hand, S.F. startup builds browsers for the next internet - San Francisco Business Times &nbsp;&nbsp; The Business Journals",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQblJEVUs4U3Z4WS16UU1OSXRoLXYwSnpIMzY2RmZEY3ZYeW9Sd1RfUDBrQkxBUHFjbzhlSldkNThCOTlLWjdqSldZNlo3OHMybjE2dXlJVklpWXo1cEZnckV0UFlKenA3dlR4UVUxbkFIWEZreWIwVksyNTF0eUJqRlhiaDV2NEJyYXhXTDYyeko2X2ZLSnhZU2JLeklDa2lQQXc?oc=5",
+   "published_at": "2026-12-02T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "融资"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQblJEVUs4U3Z4WS16UU1OSXRoLXYwSnpIMzY2RmZEY3ZYeW9Sd1RfUDBrQkxBUHFjbzhlSldkNThCOTlLWjdqSldZNlo3OHMybjE2dXlJVklpWXo1cEZnckV0UFlKenA3dlR4UVUxbkFIWEZreWIwVksyNTF0eUJqRlhiaDV2NEJyYXhXTDYyeko2X2ZLSnhZU2JLeklDa2lQQXc?oc=5\" target=\"_blank\">With $60 million in hand, S.F. startup builds browsers for the next internet - San Francisco Business Times</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Business Journals</font>",
+   "fetched_at": "2026-12-21T11:24:57+00:00"
   }
  ]
 }

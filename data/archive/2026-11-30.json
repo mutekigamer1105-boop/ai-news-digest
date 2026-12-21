@@ -13278,6 +13278,50 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lQnQzbm5LT1psaFBhSlVDaG5ET09tSTd0UmxiMEtaSlluZjU4eHMyNjQ3YlMzTWtucVdPeVZGOUE2RGVvbHdNRzJTdk92XzBvMjd3QkhhV3B3ejR0UnFn?oc=5\" target=\"_blank\">AWS’s Kiro Crew goes multiplayer with shared AI agent crews</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New Stack</font>",
    "fetched_at": "2026-12-20T09:50:56+00:00"
+  },
+  {
+   "id": "web-776-fdae1da1d8",
+   "source_id": "venturebeat",
+   "source_name": "VentureBeat",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.88,
+   "title": "Anthropic CEO says next major AI model will be delayed for 6 weeks to improve safety: what does it mean for customers? - VentureBeat",
+   "summary": "Anthropic CEO says next major AI model will be delayed for 6 weeks to improve safety: what does it mean for customers? &nbsp;&nbsp; VentureBeat",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOVNicEhyaEFRTGRCTlRnM1dOci1qWDBhdk5XbzFrSTJ2SG0xR2Q3YVhzT2Zyek8tQmZYRmxhZFNVQWVndk9pXzFHUU9fWkZPeVlXWkJ3T0MzNjRHNThIbmx0VldGZXBjTVJoc05IM0ZaTklqOEFjcHZMb19aZkxiQzNpaFdoeUJUSEZ1OFVPMm5oS3VIak44X3VnaFNVQ2Ntbnh6ek1jSzR0RlhCeXZrYWxFNEJVcDlZTGE3c0tFZWpUdDliaGxlLUc5MDJVTjRyNVB4d2w5R3U2b2xjNlYyWjE1UQ?oc=5",
+   "published_at": "2026-11-30T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOVNicEhyaEFRTGRCTlRnM1dOci1qWDBhdk5XbzFrSTJ2SG0xR2Q3YVhzT2Zyek8tQmZYRmxhZFNVQWVndk9pXzFHUU9fWkZPeVlXWkJ3T0MzNjRHNThIbmx0VldGZXBjTVJoc05IM0ZaTklqOEFjcHZMb19aZkxiQzNpaFdoeUJUSEZ1OFVPMm5oS3VIak44X3VnaFNVQ2Ntbnh6ek1jSzR0RlhCeXZrYWxFNEJVcDlZTGE3c0tFZWpUdDliaGxlLUc5MDJVTjRyNVB4d2w5R3U2b2xjNlYyWjE1UQ?oc=5\" target=\"_blank\">Anthropic CEO says next major AI model will be delayed for 6 weeks to improve safety: what does it mean for customers?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
+   "fetched_at": "2026-12-21T11:24:57+00:00"
+  },
+  {
+   "id": "web-785-1aef89a2b6",
+   "source_id": "news",
+   "source_name": "Financial Times",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Anthropic delays next model to improve safety - Financial Times",
+   "summary": "Anthropic delays next model to improve safety &nbsp;&nbsp; Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbm1NaVZNeG1yTUxlb1hFUEF3RTZuNHFCd1c5XzFqTlNNZTk4TkRjeHU3b3piclpDWEdSc29jc1I4M252LV9jUnh6anNUX1FURTlGeVNQMmE3YmlFSWdNSGNla3U5WEE1VEk5eFkzdUFhdEtwZHFzZExhQVVPV1Y3UTJUa2E?oc=5",
+   "published_at": "2026-11-30T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNbm1NaVZNeG1yTUxlb1hFUEF3RTZuNHFCd1c5XzFqTlNNZTk4TkRjeHU3b3piclpDWEdSc29jc1I4M252LV9jUnh6anNUX1FURTlGeVNQMmE3YmlFSWdNSGNla3U5WEE1VEk5eFkzdUFhdEtwZHFzZExhQVVPV1Y3UTJUa2E?oc=5\" target=\"_blank\">Anthropic delays next model to improve safety</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+   "fetched_at": "2026-12-21T11:24:57+00:00"
   }
  ]
 }

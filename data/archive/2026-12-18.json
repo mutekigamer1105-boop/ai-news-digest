@@ -11370,6 +11370,51 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE1NOTJkOTNWekVnSlNLWFhKYU4yMDA4NHExOUNrU2xnVmRvd1U2YjYweno5Y2NCYUVCRXN0S3JDcklVNnVNWWZ5Vw?oc=5\" target=\"_blank\">AI智能体杀入家庭，全屋智能牌局怎么变？对话萤石团队</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">智东西</font>",
    "fetched_at": "2026-12-20T09:50:56+00:00"
+  },
+  {
+   "id": "web-719-fd54416b20",
+   "source_id": "meta-ai",
+   "source_name": "Meta AI",
+   "source_type": "official",
+   "source_lang": "en",
+   "source_credibility": 0.97,
+   "title": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models - Meta AI",
+   "summary": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models &nbsp;&nbsp; Meta AI",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvX19hSEpkOE1kQklndTdEUjhUankycWRINnlfbE10eTQzN2hPQkcySGRtWkNIa3RCS2FQS29wZGtSWTVZWHlmZ0lYZ0hTNURvOG5reGJxTUdhQQ?oc=5",
+   "published_at": "2026-12-18T21:07:33+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvX19hSEpkOE1kQklndTdEUjhUankycWRINnlfbE10eTQzN2hPQkcySGRtWkNIa3RCS2FQS29wZGtSWTVZWHlmZ0lYZ0hTNURvOG5reGJxTUdhQQ?oc=5\" target=\"_blank\">Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Meta AI</font>",
+   "fetched_at": "2026-12-21T11:24:57+00:00"
+  },
+  {
+   "id": "web-711-75c68ecf54",
+   "source_id": "news",
+   "source_name": "shattered.io",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "AI Models Ranking: Build Your Own in 12 Steps, 75 Min - shattered.io",
+   "summary": "AI Models Ranking: Build Your Own in 12 Steps, 75 Min &nbsp;&nbsp; shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lN24wVEFUY2REbDRzdlJtUlpNbXVqS2RHQW1WZVRYYS1WS19qN21Cd3FNUTMwYmFxOThhTld0a1VIM01nQzlrTXpJSExvai1RMkZBNTZrWGh3bS1VYm84UXFocE82YzF4VmxZcDE4ODlidEFwbVNsckFwMmFGQQ?oc=5",
+   "published_at": "2026-12-18T14:57:57+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE9lN24wVEFUY2REbDRzdlJtUlpNbXVqS2RHQW1WZVRYYS1WS19qN21Cd3FNUTMwYmFxOThhTld0a1VIM01nQzlrTXpJSExvai1RMkZBNTZrWGh3bS1VYm84UXFocE82YzF4VmxZcDE4ODlidEFwbVNsckFwMmFGQQ?oc=5\" target=\"_blank\">AI Models Ranking: Build Your Own in 12 Steps, 75 Min</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">shattered.io</font>",
+   "fetched_at": "2026-12-21T11:24:57+00:00"
   }
  ]
 }

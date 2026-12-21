@@ -12016,6 +12016,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tR2dabGR2YVVTdGwyUGI4Zy12X0tRY2Y4VHFtdV9xNnJaU2o3V1lYSU1UNElsczljTUI5R0hTNHlrV09seWg1ekJPRnJkZUZnYVRoOXNFcWlZQks2SWZv?oc=5\" target=\"_blank\">AI智能体平台如何实现自主执行闭环</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
    "fetched_at": "2026-12-19T09:46:35+00:00"
+  },
+  {
+   "id": "web-349-8300ce865c",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "en",
+   "source_credibility": 1.0,
+   "title": "Preserving human understanding in the age of superintelligence - OpenAI",
+   "summary": "Preserving human understanding in the age of superintelligence &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14cHk3WUkxSmFCLUduWExxQ1pLVlZxUk1sbjgzM05mclNMOHE5M01TeVlPaVA0WjlkTU44SUg3WVI1X1BpU2pWNC0ySzZTWk1OMVQzWXNaZWJsaWo1Y01MOFlHcFlWTVU?oc=5",
+   "published_at": "2026-12-14T23:04:01+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14cHk3WUkxSmFCLUduWExxQ1pLVlZxUk1sbjgzM05mclNMOHE5M01TeVlPaVA0WjlkTU44SUg3WVI1X1BpU2pWNC0ySzZTWk1OMVQzWXNaZWJsaWo1Y01MOFlHcFlWTVU?oc=5\" target=\"_blank\">Preserving human understanding in the age of superintelligence</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2026-12-21T11:24:57+00:00"
   }
  ]
 }

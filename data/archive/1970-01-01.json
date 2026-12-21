@@ -21,6 +21,27 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GZ3RFZHA4UjY2cVNiNmREdGFBclA1SE1XMnVSTGpKYzZZalE3QV9nUW5vNEV0a1hJOVgyNDdPRTlMemdqSE5kaEgwVG4zT2RuVkFHbDk4UUJFWGtwOXhyQXJteWw?oc=5\" target=\"_blank\">Can LLM Replace Stack Overflow? A Study on Robustness and Reliability of Large Language Model Code Generation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Association for the Advancement of Artificial Intelligence</font>",
    "fetched_at": "2026-09-18T04:05:23+00:00"
+  },
+  {
+   "id": "web-865-954e5d4d55",
+   "source_id": "news",
+   "source_name": "IBM",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "什么是人工智能 (AI)？ - IBM",
+   "summary": "什么是人工智能 (AI)？ &nbsp;&nbsp; IBM",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHYXB5UENrZnNTYmhNaUZZY2l3dHdrb2lsNlVxVjBidFhEVmw3WjZoVlNtZUt5dlR0ZGhfSjRlallXQzlHRURXSUJqaTZKZzN3d0Z6dGFjV2swa0IyMnpxcXRXUHotUTNvT1cwaDJYcw?oc=5",
+   "published_at": "1970-01-01T00:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBHYXB5UENrZnNTYmhNaUZZY2l3dHdrb2lsNlVxVjBidFhEVmw3WjZoVlNtZUt5dlR0ZGhfSjRlallXQzlHRURXSUJqaTZKZzN3d0Z6dGFjV2swa0IyMnpxcXRXUHotUTNvT1cwaDJYcw?oc=5\" target=\"_blank\">什么是人工智能 (AI)？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IBM</font>",
+   "fetched_at": "2026-12-21T11:24:57+00:00"
   }
  ]
 }

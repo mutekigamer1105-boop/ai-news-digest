@@ -6052,6 +6052,264 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1wVGdST2lpeU42OFNNYVVEd1piSDdBclVXTkk2bm1KaE83NlA5LWg2WWE1eWFGN25ZcFpHM3ZxdU1lRlhCT1Z4SW1SaWFTczlRbVpFR2JTZE92SzI5ekc1WjQ4S1EyTkhwczVUTkRLUWdVbE9Zb250amM4ZWdJdw?oc=5\" target=\"_blank\">How a small wealth firm puts ChatGPT, Codex, and dots to work</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
    "fetched_at": "2026-12-20T09:50:56+00:00"
+  },
+  {
+   "id": "web-156-4100e02fd6",
+   "source_id": "news",
+   "source_name": "9to5Mac",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Apple is building Siri AI agents to run on your device - 9to5Mac",
+   "summary": "Apple is building Siri AI agents to run on your device &nbsp;&nbsp; 9to5Mac",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hRnd6cWFtRHN6YTNEWUlOR2taZW5TTHZCa29kd2djeVJPdEdxUmY5WUdxSmRyNUxmRkhnMVdxVU1fT0lFZXhKbXl1dDg0eDZ5RjAtYnQ5TlRCem9xRFNsXzk5bm83cm5VZS1Cb1RZZw?oc=5",
+   "published_at": "2026-12-19T22:11:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5hRnd6cWFtRHN6YTNEWUlOR2taZW5TTHZCa29kd2djeVJPdEdxUmY5WUdxSmRyNUxmRkhnMVdxVU1fT0lFZXhKbXl1dDg0eDZ5RjAtYnQ5TlRCem9xRFNsXzk5bm83cm5VZS1Cb1RZZw?oc=5\" target=\"_blank\">Apple is building Siri AI agents to run on your device</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">9to5Mac</font>",
+   "fetched_at": "2026-12-21T11:24:57+00:00"
+  },
+  {
+   "id": "web-402-f50e9f8fa1",
+   "source_id": "news",
+   "source_name": "Business Insider",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision' - Business Insider",
+   "summary": "A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision' &nbsp;&nbsp; Business Insider",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzdBSzRhRnZySV9tODROTFFYWm5BZHAzR2FfZU1wNlJoZm1uV3RRd1ZWcEw0TF9wYVBPT2hjbGl0WDJlSXo1RGpMaUFGcm1fblEyLVptWGFKUmU1Y2ppZHBjbnFnaWlzdHBUWlhrMUhVNWx4MGI3bkdnT0NWWEdLc0FEWFJFZnN4YWxDZU5ZcEZIcEVqZ0FHLUNPT0tUdkduY2ZVN25yNS1jUmdlT2c?oc=5",
+   "published_at": "2026-12-19T18:36:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzdBSzRhRnZySV9tODROTFFYWm5BZHAzR2FfZU1wNlJoZm1uV3RRd1ZWcEw0TF9wYVBPT2hjbGl0WDJlSXo1RGpMaUFGcm1fblEyLVptWGFKUmU1Y2ppZHBjbnFnaWlzdHBUWlhrMUhVNWx4MGI3bkdnT0NWWEdLc0FEWFJFZnN4YWxDZU5ZcEZIcEVqZ0FHLUNPT0tUdkduY2ZVN25yNS1jUmdlT2c?oc=5\" target=\"_blank\">A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Insider</font>",
+   "fetched_at": "2026-12-21T11:24:57+00:00"
+  },
+  {
+   "id": "web-1015-9f5e0ea3d0",
+   "source_id": "news",
+   "source_name": "Baidu AI Cloud",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "多模型协同架构：AI智能体的任务优化与混合调用实践 - Baidu AI Cloud",
+   "summary": "多模型协同架构：AI智能体的任务优化与混合调用实践 &nbsp;&nbsp; Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZQkRFRGc1MWZLQTlhOGEtSTJ2d0hvX3NYaTJnNXVKQk9RVUR0UzhsMDFNMGZsZTJ3OGFzWVdxbGxXUXlmYk00M0gzOTRJT3ViVVZmSkhXTnZlalk?oc=5",
+   "published_at": "2026-12-19T17:50:48+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZQkRFRGc1MWZLQTlhOGEtSTJ2d0hvX3NYaTJnNXVKQk9RVUR0UzhsMDFNMGZsZTJ3OGFzWVdxbGxXUXlmYk00M0gzOTRJT3ViVVZmSkhXTnZlalk?oc=5\" target=\"_blank\">多模型协同架构：AI智能体的任务优化与混合调用实践</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
+   "fetched_at": "2026-12-21T11:24:57+00:00"
+  },
+  {
+   "id": "web-196-4fa8d9d04f",
+   "source_id": "news",
+   "source_name": "Analytics India Magazine",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Anthropic Wants to Stop Claude From Building Better AI Models - Analytics India Magazine",
+   "summary": "Anthropic Wants to Stop Claude From Building Better AI Models &nbsp;&nbsp; Analytics India Magazine",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZTJGdmhmckM5QTlHSGFISHVTMXlpRUxvTExkTWsxbk9qOExtVWtWMVNjVklIc3ZqWnVhZEhpU3dIT0o1RDhzbW9NMTJsdnYzUW02WkE1SGhTQXNVdld3a2pRb3NobFZaVHEyekl3UG12aUpZNExCYkdUT0RBWFA2dGxOZFZiY0Z2Q1VuTjEwRnVzdHNjRVF6T3JjTmREbTgz?oc=5",
+   "published_at": "2026-12-19T15:19:12+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOZTJGdmhmckM5QTlHSGFISHVTMXlpRUxvTExkTWsxbk9qOExtVWtWMVNjVklIc3ZqWnVhZEhpU3dIT0o1RDhzbW9NMTJsdnYzUW02WkE1SGhTQXNVdld3a2pRb3NobFZaVHEyekl3UG12aUpZNExCYkdUT0RBWFA2dGxOZFZiY0Z2Q1VuTjEwRnVzdHNjRVF6T3JjTmREbTgz?oc=5\" target=\"_blank\">Anthropic Wants to Stop Claude From Building Better AI Models</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Analytics India Magazine</font>",
+   "fetched_at": "2026-12-21T11:24:57+00:00"
+  },
+  {
+   "id": "web-48-ff54ab262e",
+   "source_id": "news",
+   "source_name": "ABC7 Chicago",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Google AI news: Neel Nanda, Google engineer, resigns amid artificial intelligence concerns following Jeff Klingner's departure - ABC7 Chicago",
+   "summary": "Google AI news: Neel Nanda, Google engineer, resigns amid artificial intelligence concerns following Jeff Klingner's departure &nbsp;&nbsp; ABC7 Chicago",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONjh0NkRBQ2x2aVBrYTF2T2RrNklVMWFSZ0hyY1QxWU45emRzLThjcmY5ME1HbGFZMnpHaUhZUWdqdjN0ajdiaFBaVTFESm1RbFdjQklBajVsX2xXakJpT3VyY2RQU3JPVy14NkNCWHg2ekgzVVJvOWxrLW9CanRiTVJBMUUxczNreVZMOGNPQ2Q1bndXR0lsNjJ6MmZWQUkzRzF0ZEJHU0pjMmxfRXExcVlYdmlfMWJpMjFUV05FWFNHTmxsSEFLM00xYjFrVThUdklPa1dSdWZTa3Z1U1FzNzJWaEdGQjgtcXfSAe8BQVVfeXFMTWc3dkNRUTJ6Ry1PQTZlSk1SR1B4bzJraHdvalpFUHpGdWtZNzFHemtYWFFhOE5hQWJsT2VVZEJJQ3VmcjlKWmMxUzlHTmhSQUZSSVgyemotN2lwY2p3VUlaZHlPdmx3UDRuRFlMV2k2NEU4YlhVclFBNDJRaXNPMkJtVEUxNnprQWZ0SEtkNkF2b0x4WFlaTk8yY1hIM2drME9UVG52cjBmVS1BdWZqdDFGVUZENTliRGdLZ3l0OUZ3R1RWdXcyZmJkeUd5RjdvQzRGdFNtaXRxTHhGNFZzY1VqRDJKeVNDLUpNUnI2OWM?oc=5",
+   "published_at": "2026-12-19T14:27:25+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxONjh0NkRBQ2x2aVBrYTF2T2RrNklVMWFSZ0hyY1QxWU45emRzLThjcmY5ME1HbGFZMnpHaUhZUWdqdjN0ajdiaFBaVTFESm1RbFdjQklBajVsX2xXakJpT3VyY2RQU3JPVy14NkNCWHg2ekgzVVJvOWxrLW9CanRiTVJBMUUxczNreVZMOGNPQ2Q1bndXR0lsNjJ6MmZWQUkzRzF0ZEJHU0pjMmxfRXExcVlYdmlfMWJpMjFUV05FWFNHTmxsSEFLM00xYjFrVThUdklPa1dSdWZTa3Z1U1FzNzJWaEdGQjgtcXfSAe8BQVVfeXFMTWc3dkNRUTJ6Ry1PQTZlSk1SR1B4bzJraHdvalpFUHpGdWtZNzFHemtYWFFhOE5hQWJsT2VVZEJJQ3VmcjlKWmMxUzlHTmhSQUZSSVgyemotN2lwY2p3VUlaZHlPdmx3UDRuRFlMV2k2NEU4YlhVclFBNDJRaXNPMkJtVEUxNnprQWZ0SEtkNkF2b0x4WFlaTk8yY1hIM2drME9UVG52cjBmVS1BdWZqdDFGVUZENTliRGdLZ3l0OUZ3R1RWdXcyZmJkeUd5RjdvQzRGdFNtaXRxTHhGNFZzY1VqRDJKeVNDLUpNUnI2OWM?oc=5\" target=\"_blank\">Google AI news: Neel Nanda, Google engineer, resigns amid artificial intelligence concerns following Jeff Klingner's departure</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC7 Chicago</font>",
+   "fetched_at": "2026-12-21T11:24:57+00:00"
+  },
+  {
+   "id": "web-43-ec7c1f074a",
+   "source_id": "news",
+   "source_name": "ABC7 Los Angeles",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties - ABC7 Los Angeles",
+   "summary": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties &nbsp;&nbsp; ABC7 Los Angeles",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTi01RFowQTNCWU1OTWxtVEtObkNESXBJRmh4Vjd6emt1Vk1rWk42WmRjNVZIalJiaXJyQjM3dXN5dXpOdkt3VnZrbzlFM0toNVBvYXdJRUlTZFJoNE5qQWpYWWhXeElTbC03ZDYwcDR4enpmeWdBUDZ0TEo5R2toVm1uS3hGSVRXQWlQeGtTb3A1MzZZZzhOYTJpNkl1SWdCSUc0UGFCcUZVN0VVYkU5ZWtsaVEwbzBDM2xDNXU0a2M3LWQycnZBR0tyNS0zU0JfUzVRLUNFSEtwN3VtV0w00gHkAUFVX3lxTFBTQ29fbHZkeHRXaWhyZ1Q5WldVMXJldVc4aDg4VzF1djZJVU51b19TekZhMEhGal8tM3ZoUzUwOUhBZXZVSkw3MUZYbUEzbWRaSkNod3IzSV9nS3JNVWcwcDl6LWVaelAxSm1BV0FOUGMtbWpGVDBGUlpJWUo1QktUZ2dNS3lHbS14ZzVWLXEtQzhmU2JHZTYzVmdEaFpnck0tOHhyYXU0UlNwTWxlZ3ZFWG9rVllmMDRZbENRSTJmSkFfanNJbEZIUG45cVlIdGd6YTZTZ3NBUTBTNmZfc1RDS3g3TQ?oc=5",
+   "published_at": "2026-12-19T12:23:17+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTi01RFowQTNCWU1OTWxtVEtObkNESXBJRmh4Vjd6emt1Vk1rWk42WmRjNVZIalJiaXJyQjM3dXN5dXpOdkt3VnZrbzlFM0toNVBvYXdJRUlTZFJoNE5qQWpYWWhXeElTbC03ZDYwcDR4enpmeWdBUDZ0TEo5R2toVm1uS3hGSVRXQWlQeGtTb3A1MzZZZzhOYTJpNkl1SWdCSUc0UGFCcUZVN0VVYkU5ZWtsaVEwbzBDM2xDNXU0a2M3LWQycnZBR0tyNS0zU0JfUzVRLUNFSEtwN3VtV0w00gHkAUFVX3lxTFBTQ29fbHZkeHRXaWhyZ1Q5WldVMXJldVc4aDg4VzF1djZJVU51b19TekZhMEhGal8tM3ZoUzUwOUhBZXZVSkw3MUZYbUEzbWRaSkNod3IzSV9nS3JNVWcwcDl6LWVaelAxSm1BV0FOUGMtbWpGVDBGUlpJWUo1QktUZ2dNS3lHbS14ZzVWLXEtQzhmU2JHZTYzVmdEaFpnck0tOHhyYXU0UlNwTWxlZ3ZFWG9rVllmMDRZbENRSTJmSkFfanNJbEZIUG45cVlIdGd6YTZTZ3NBUTBTNmZfc1RDS3g3TQ?oc=5\" target=\"_blank\">FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC7 Los Angeles</font>",
+   "fetched_at": "2026-12-21T11:24:57+00:00"
+  },
+  {
+   "id": "web-848-362336d106",
+   "source_id": "news",
+   "source_name": "中华人民共和国外交部",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "为我们共同的事业不懈努力 - 中华人民共和国外交部",
+   "summary": "为我们共同的事业不懈努力 &nbsp;&nbsp; 中华人民共和国外交部",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qcFN2TnpHVzZfaktfYWw2SnVZWENQVm9qM0tQLTRITFRxU0txM2MwYmxCOGtqM3FUdFprdlhaQjM5OHV0SndjUDdWRXJLVEJndkdkTUczaW1iOExYN1lybklkN2Zjb0wxbG1nZW53?oc=5",
+   "published_at": "2026-12-19T11:17:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1qcFN2TnpHVzZfaktfYWw2SnVZWENQVm9qM0tQLTRITFRxU0txM2MwYmxCOGtqM3FUdFprdlhaQjM5OHV0SndjUDdWRXJLVEJndkdkTUczaW1iOExYN1lybklkN2Zjb0wxbG1nZW53?oc=5\" target=\"_blank\">为我们共同的事业不懈努力</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中华人民共和国外交部</font>",
+   "fetched_at": "2026-12-21T11:24:57+00:00"
+  },
+  {
+   "id": "web-1072-5aab29aeeb",
+   "source_id": "news",
+   "source_name": "东方财富",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI智能体商业化撞上成本墙：Skydive“时薪”达1200美元，比美国平均薪酬高30倍；Anthropic市值突破2万亿美元；SpaceX星舰下周挑战飞船、助推器“双回收” | 一周国际财经 - 东方财富",
+   "summary": "AI智能体商业化撞上成本墙：Skydive“时薪”达1200美元，比美国平均薪酬高30倍；Anthropic市值突破2万亿美元；SpaceX星舰下周挑战飞船、助推器“双回收” | 一周国际财经 &nbsp;&nbsp; 东方财富",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14dkJmd01UaW5KajhkMWdVOVVNSzF5dU9CWXh6V19sTlczYWFqT1lIYmNNZlk3THNneTNPS2ZrZ1g2Nm1QZ3ZZN0hQb0ZmSy1KM3puYU0tWGpkNVgtLXFIcg?oc=5",
+   "published_at": "2026-12-19T09:56:15+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE14dkJmd01UaW5KajhkMWdVOVVNSzF5dU9CWXh6V19sTlczYWFqT1lIYmNNZlk3THNneTNPS2ZrZ1g2Nm1QZ3ZZN0hQb0ZmSy1KM3puYU0tWGpkNVgtLXFIcg?oc=5\" target=\"_blank\">AI智能体商业化撞上成本墙：Skydive“时薪”达1200美元，比美国平均薪酬高30倍；Anthropic市值突破2万亿美元；SpaceX星舰下周挑战飞船、助推器“双回收” | 一周国际财经</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+   "fetched_at": "2026-12-21T11:24:57+00:00"
+  },
+  {
+   "id": "web-90-fd2946e3d7",
+   "source_id": "news",
+   "source_name": "Yahoo Sports",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Adam Silver unveils ‘holy grail’ plans for the NBA using artificial intelligence - Yahoo Sports",
+   "summary": "Adam Silver unveils ‘holy grail’ plans for the NBA using artificial intelligence &nbsp;&nbsp; Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcEdyRF9CcHUzbWYyT1NjVTdIRy1mbTJSRjJydExYdXNRS2dpSHhTMFEwMUg4M0J3cUFtcF8wbVg4bDZwM0I0Q0dISTdUNUNzRzl0b2NzcXdabmc0c2pHNTBZclN2cWh1NEVBa2U5NC1YRE5Ga2Y4UTk4aXBEZEVUUjBSUnVPdXduTGY4?oc=5",
+   "published_at": "2026-12-19T09:53:21+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcEdyRF9CcHUzbWYyT1NjVTdIRy1mbTJSRjJydExYdXNRS2dpSHhTMFEwMUg4M0J3cUFtcF8wbVg4bDZwM0I0Q0dISTdUNUNzRzl0b2NzcXdabmc0c2pHNTBZclN2cWh1NEVBa2U5NC1YRE5Ga2Y4UTk4aXBEZEVUUjBSUnVPdXduTGY4?oc=5\" target=\"_blank\">Adam Silver unveils ‘holy grail’ plans for the NBA using artificial intelligence</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Sports</font>",
+   "fetched_at": "2026-12-21T11:24:57+00:00"
+  },
+  {
+   "id": "web-701-eb3eb0509d",
+   "source_id": "news",
+   "source_name": "Fello AI",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Google Gemini 5 Release Date: What We Know So Far - Fello AI",
+   "summary": "Google Gemini 5 Release Date: What We Know So Far &nbsp;&nbsp; Fello AI",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFByR0hiYkpFcWsyUDd0dEhidzlxSVRvRjFEYWgyWUZIM1lrWnZMTzdrVUFrNTZ4TDc0QnZfbGU1RzhRcGs?oc=5",
+   "published_at": "2026-12-19T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "demis-hassabis",
+   "builder_name": "Demis Hassabis",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiQ0FVX3lxTFByR0hiYkpFcWsyUDd0dEhidzlxSVRvRjFEYWgyWUZIM1lrWnZMTzdrVUFrNTZ4TDc0QnZfbGU1RzhRcGs?oc=5\" target=\"_blank\">Google Gemini 5 Release Date: What We Know So Far</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fello AI</font>",
+   "fetched_at": "2026-12-21T11:24:57+00:00"
+  },
+  {
+   "id": "web-789-68e34d2859",
+   "source_id": "news",
+   "source_name": "36Kr",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "为什么说2030年前通用人工智能（AGI）就将实现？ - 36Kr",
+   "summary": "为什么说2030年前通用人工智能（AGI）就将实现？ &nbsp;&nbsp; 36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ibGFOamxZZXBBOThZcGVxNFMyLUJYbldQVWx4MzVPUXBVYlNnS2EyZ1BsSnllMTJwRF8yYjZFNTdpWXc2UzJ3OEU2UzZhQQ?oc=5",
+   "published_at": "2026-12-19T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ibGFOamxZZXBBOThZcGVxNFMyLUJYbldQVWx4MzVPUXBVYlNnS2EyZ1BsSnllMTJwRF8yYjZFNTdpWXc2UzJ3OEU2UzZhQQ?oc=5\" target=\"_blank\">为什么说2030年前通用人工智能（AGI）就将实现？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">36Kr</font>",
+   "fetched_at": "2026-12-21T11:24:57+00:00"
+  },
+  {
+   "id": "web-728-95509057b6",
+   "source_id": "news",
+   "source_name": "Prime Intellect",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "INTELLECT-4 - Prime Intellect",
+   "summary": "INTELLECT-4 &nbsp;&nbsp; Prime Intellect",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZLUpCVjZoVXN1QTZnZmlOMGtaQnpPa1dTNW10WnRwa1lVQ2c2a3ZPNGJub3V1NWhST3U1c1FwUEpXM05jb2dCbWJ0bGRseTdfaUJtRk1rMWF4dw?oc=5",
+   "published_at": "2026-12-19T04:15:55+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZLUpCVjZoVXN1QTZnZmlOMGtaQnpPa1dTNW10WnRwa1lVQ2c2a3ZPNGJub3V1NWhST3U1c1FwUEpXM05jb2dCbWJ0bGRseTdfaUJtRk1rMWF4dw?oc=5\" target=\"_blank\">INTELLECT-4</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Prime Intellect</font>",
+   "fetched_at": "2026-12-21T11:24:57+00:00"
   }
  ]
 }
