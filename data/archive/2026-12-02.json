@@ -9331,6 +9331,29 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQblJEVUs4U3Z4WS16UU1OSXRoLXYwSnpIMzY2RmZEY3ZYeW9Sd1RfUDBrQkxBUHFjbzhlSldkNThCOTlLWjdqSldZNlo3OHMybjE2dXlJVklpWXo1cEZnckV0UFlKenA3dlR4UVUxbkFIWEZreWIwVksyNTF0eUJqRlhiaDV2NEJyYXhXTDYyeko2X2ZLSnhZU2JLeklDa2lQQXc?oc=5\" target=\"_blank\">With $60 million in hand, S.F. startup builds browsers for the next internet - San Francisco Business Times</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Business Journals</font>",
    "fetched_at": "2026-12-21T11:24:57+00:00"
+  },
+  {
+   "id": "web-974-da53a2edf2",
+   "source_id": "news",
+   "source_name": "World Economic Forum",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI智能体评估与治理的坚实基础如何构建 | World Economic Forum - World Economic Forum",
+   "summary": "AI智能体评估与治理的坚实基础如何构建 | World Economic Forum &nbsp;&nbsp; World Economic Forum",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORkNTUmR6NXRCVktzajZ2Njk1WEowTWk4dUtCdEhPQXdycnB1Yk14U0hqTzhpeV9JZnZUNVN6Y3ZKcmgtM25JNnIxYzNRSFoxUC1BNWxCQXhTQTJWZnBZYXNKakNkSFA1Y3FxN0hQLWk3eVpiZG1VRFBvb2RlRzlrRy1IQ3loeFQzekZNUzNoVQ?oc=5",
+   "published_at": "2026-12-02T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent",
+    "治理"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxORkNTUmR6NXRCVktzajZ2Njk1WEowTWk4dUtCdEhPQXdycnB1Yk14U0hqTzhpeV9JZnZUNVN6Y3ZKcmgtM25JNnIxYzNRSFoxUC1BNWxCQXhTQTJWZnBZYXNKakNkSFA1Y3FxN0hQLWk3eVpiZG1VRFBvb2RlRzlrRy1IQ3loeFQzekZNUzNoVQ?oc=5\" target=\"_blank\">AI智能体评估与治理的坚实基础如何构建 | World Economic Forum</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">World Economic Forum</font>",
+   "fetched_at": "2026-12-22T10:55:58+00:00"
   }
  ]
 }

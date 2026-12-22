@@ -4907,6 +4907,50 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQaDhUVDdfNDc3a3Q5ZWRMVlJLSUJPWXdGellCeWFxQWE4bEdVTDNLdFlxZHpjRmlpdnMyemNidWxkV3hYd0hQdHk2ZjZxQTVtSW1EM09sUFl5SUpRdGZHSGFLalkxT082U0s0RnpYVmtEdjFaZGpsWXN5ci1oUG11VnVuYkt2QXMzcHBqbjNmSWc2dm50VWJZQjFnUEpqc05w0gG0AUFVX3lxTE04SzltMUVTcjdvU0N0aFRyYVp2MllfRzB2dDdaaXBrMk5hcTJNNUYtVDg3UjVrNHlYUkI5aEJGZjdZS1JSalIzekVnaU1mbV9FM0U5SzhsZTVYeWplY2wyemFIcWZpa2F5bXllTGh4SXVHQ0NUbWRkR3FMZFZrQW0xQTJ6YjN4OVFra3R4VjhUeGoxVFJvcERkNm5zbXEySDdMUklkd0ptalRwNk40YllSOFJBeQ?oc=5\" target=\"_blank\">FAA officials push for AI to take over some air traffic controller duties</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WJHG</font>",
    "fetched_at": "2026-12-21T11:24:57+00:00"
+  },
+  {
+   "id": "web-451-1f87a9362c",
+   "source_id": "news",
+   "source_name": "Digital Trends",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Anthropic is limiting Claude for research, and Nvidia and Elon Musk aren’t happy - Digital Trends",
+   "summary": "Anthropic is limiting Claude for research, and Nvidia and Elon Musk aren’t happy &nbsp;&nbsp; Digital Trends",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcUdWUjZpczUxMFE2T1ktZ2dORTlGQzkwMlNodE42WHYwdTBZemc4ZjM4S1N4X2tPWTFVZXVTa2lpaHlsVFlYdmp0WGNNUkdPZUtrcTgyUWdlUFE0VE53Y3NDeFM3ZDgzNl92S2RYSlAxY0hha3pjYWNTZ0dIS2dhcWdMenBuLVR5Z1o5YVV1NWx0LTNjcDJfLXZmMnEyeUNHRmJQaU5LYVludlJIdWRLOUFWSTlsNllMZ1RB?oc=5",
+   "published_at": "2026-12-20T19:19:56+00:00",
+   "author_handle": null,
+   "builder_id": "elon-musk",
+   "builder_name": "Elon Musk",
+   "tags": [
+    "AI",
+    "算力"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcUdWUjZpczUxMFE2T1ktZ2dORTlGQzkwMlNodE42WHYwdTBZemc4ZjM4S1N4X2tPWTFVZXVTa2lpaHlsVFlYdmp0WGNNUkdPZUtrcTgyUWdlUFE0VE53Y3NDeFM3ZDgzNl92S2RYSlAxY0hha3pjYWNTZ0dIS2dhcWdMenBuLVR5Z1o5YVV1NWx0LTNjcDJfLXZmMnEyeUNHRmJQaU5LYVludlJIdWRLOUFWSTlsNllMZ1RB?oc=5\" target=\"_blank\">Anthropic is limiting Claude for research, and Nvidia and Elon Musk aren’t happy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Digital Trends</font>",
+   "fetched_at": "2026-12-22T10:55:58+00:00"
+  },
+  {
+   "id": "web-415-53c928b43b",
+   "source_id": "cnbc-tech",
+   "source_name": "CNBC Tech",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.85,
+   "title": "Anthropic to block Claude from being used to pretrain new AI models - CNBC",
+   "summary": "Anthropic to block Claude from being used to pretrain new AI models &nbsp;&nbsp; CNBC",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FLWxFX1paa0gxRnU5RGNtT1hvMUJhc29sdnItU3k0OUNuZFNVUElZVWNZV0lobWhQQW0yY1Rwc2h2Z2JKV212d21ac2lrTHE0c0ZiUk1rQXVXTVhRNmlvdEhZaFphWGPSAWxBVV95cUxNOEJIWXg3RkR5TkVQREkxc3BQWFliTzEwVFpUZ1lMZkEzdlBVWks1UkkyY1R5TUJGcUFKejJIUlBMUlpwRXhNRTR4QVBTTmJTSWdVa2JMdTc3d01SbHI0Wk8xM1BfMnVlcUowRXM?oc=5",
+   "published_at": "2026-12-20T18:14:56+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FLWxFX1paa0gxRnU5RGNtT1hvMUJhc29sdnItU3k0OUNuZFNVUElZVWNZV0lobWhQQW0yY1Rwc2h2Z2JKV212d21ac2lrTHE0c0ZiUk1rQXVXTVhRNmlvdEhZaFphWGPSAWxBVV95cUxNOEJIWXg3RkR5TkVQREkxc3BQWFliTzEwVFpUZ1lMZkEzdlBVWks1UkkyY1R5TUJGcUFKejJIUlBMUlpwRXhNRTR4QVBTTmJTSWdVa2JMdTc3d01SbHI0Wk8xM1BfMnVlcUowRXM?oc=5\" target=\"_blank\">Anthropic to block Claude from being used to pretrain new AI models</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+   "fetched_at": "2026-12-22T10:55:58+00:00"
   }
  ]
 }

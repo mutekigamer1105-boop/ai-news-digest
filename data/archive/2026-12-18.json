@@ -11415,6 +11415,27 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE9lN24wVEFUY2REbDRzdlJtUlpNbXVqS2RHQW1WZVRYYS1WS19qN21Cd3FNUTMwYmFxOThhTld0a1VIM01nQzlrTXpJSExvai1RMkZBNTZrWGh3bS1VYm84UXFocE82YzF4VmxZcDE4ODlidEFwbVNsckFwMmFGQQ?oc=5\" target=\"_blank\">AI Models Ranking: Build Your Own in 12 Steps, 75 Min</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">shattered.io</font>",
    "fetched_at": "2026-12-21T11:24:57+00:00"
+  },
+  {
+   "id": "web-751-cd618ce586",
+   "source_id": "ars-technica",
+   "source_name": "Ars Technica",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.9,
+   "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen - Ars Technica",
+   "summary": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen &nbsp;&nbsp; Ars Technica",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcGYtbFBVQmtETDZ4MjBZNGJFQjhBUXRwNE5fbGtidnRJRlVYSDFxYXI2d0l3OWhNeEVYYm5PT2MxSzlhUTBtdnVIX1BDVjlHZzdKYW5VZl9EWkt1bzBqWG1aVlRGSmJkOGl0SkZMV0tVNlNXNUJhZ1dKRlNXejBNYXo1NEtXd29RTDA1eU9ZWlFiVHBOUUJTSDRfaU83dVlZZDBDcUFxLTZFdjBDajEwOEJsUWZ0MjZS?oc=5",
+   "published_at": "2026-12-18T16:33:45+00:00",
+   "author_handle": null,
+   "builder_id": "demis-hassabis",
+   "builder_name": "Demis Hassabis",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcGYtbFBVQmtETDZ4MjBZNGJFQjhBUXRwNE5fbGtidnRJRlVYSDFxYXI2d0l3OWhNeEVYYm5PT2MxSzlhUTBtdnVIX1BDVjlHZzdKYW5VZl9EWkt1bzBqWG1aVlRGSmJkOGl0SkZMV0tVNlNXNUJhZ1dKRlNXejBNYXo1NEtXd29RTDA1eU9ZWlFiVHBOUUJTSDRfaU83dVlZZDBDcUFxLTZFdjBDajEwOEJsUWZ0MjZS?oc=5\" target=\"_blank\">Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ars Technica</font>",
+   "fetched_at": "2026-12-22T10:55:58+00:00"
   }
  ]
 }
