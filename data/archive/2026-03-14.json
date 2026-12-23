@@ -221,6 +221,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kRHAxcl9wV19tdHlsaUpka1FpQ2VPTVZ2ejZDbmwxLXVmS29vcmNfXzlzUFV5YnFKcTBaRWxfdGZ4Ry1qeGFMQ1hfcjh1Tk9nUGdHbV9DMzRkSUVFd0JhZGQzUXY?oc=5\" target=\"_blank\">Query-Efficient Domain Knowledge Stealing Against Large Language Models</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Association for the Advancement of Artificial Intelligence</font>",
    "fetched_at": "2026-11-03T11:30:51+00:00"
+  },
+  {
+   "id": "web-302-ead1f7bac5",
+   "source_id": "news",
+   "source_name": "The Association for the Advancement of Artificial Intelligence",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Two Heads Are Better than One: Distilling Large Language Model Features into Small Models with Feature Decomposition and Mixture | Proceedings of the AAAI Conference on Artificial Intelligence - The Association for the Advancement of Artificial Intelligence",
+   "summary": "Two Heads Are Better than One: Distilling Large Language Model Features into Small Models with Feature Decomposition and Mixture | Proceedings of the AAAI Conference on Artificial Intelligence &nbsp;&",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pUWZqWElwcWUxTGMySWlHN1p0ZkQtSkNmbmRkTWRzb0ppNW14NmgxWDVab3h3ZkQwMEtTSFdza0tsQXNQSTRGc1J2ckdBLWNVLXNTeDJISkF6c1dURGNoZ01IQUw?oc=5",
+   "published_at": "2026-03-14T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pUWZqWElwcWUxTGMySWlHN1p0ZkQtSkNmbmRkTWRzb0ppNW14NmgxWDVab3h3ZkQwMEtTSFdza0tsQXNQSTRGc1J2ckdBLWNVLXNTeDJISkF6c1dURGNoZ01IQUw?oc=5\" target=\"_blank\">Two Heads Are Better than One: Distilling Large Language Model Features into Small Models with Feature Decomposition and Mixture | Proceedings of the AAAI Conference on Artificial Intelligence</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Association for the Advancement of Artificial Intelligence</font>",
+   "fetched_at": "2026-12-23T11:04:44+00:00"
   }
  ]
 }

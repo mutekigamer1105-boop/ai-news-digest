@@ -12708,6 +12708,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrTW15NkZhcGJzLVFGUU1BaWtXN2g5b3NlVng1MVBDU0NsbGpYdnJoY3hpclQ0eHEtWjR4eUVYVkh6anE4RWR1NzVldnJoYk1GRXdzN000ZWh1VVNMc1E?oc=5\" target=\"_blank\">OpenAI 推出分级处理框架及案例研究，用于报告模型失调问题</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">InfoQ.cn</font>",
    "fetched_at": "2026-12-21T11:24:57+00:00"
+  },
+  {
+   "id": "web-1131-8fbfed08bb",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "zh",
+   "source_credibility": 1.0,
+   "title": "隆重推出 GPT-6 Sol 和 Luna - OpenAI",
+   "summary": "隆重推出 GPT-6 Sol 和 Luna &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlM2NrMUY4MnZ1NUVpXzVWYkozUDNBQ1plVWtFLWlQQkpnVTdzVnhmd2ptZTVTeGpBWGZXLVlWUmFiZVMzTExFeEJ1UVZSWVRBRVg2RE5YVDlyUGlPQlJvclBPNzZBN1lUazAtdEVQSXVwRVRwZkE?oc=5",
+   "published_at": "2026-09-23T22:47:40+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBlM2NrMUY4MnZ1NUVpXzVWYkozUDNBQ1plVWtFLWlQQkpnVTdzVnhmd2ptZTVTeGpBWGZXLVlWUmFiZVMzTExFeEJ1UVZSWVRBRVg2RE5YVDlyUGlPQlJvclBPNzZBN1lUazAtdEVQSXVwRVRwZkE?oc=5\" target=\"_blank\">隆重推出 GPT-6 Sol 和 Luna</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2026-12-23T11:04:44+00:00"
   }
  ]
 }

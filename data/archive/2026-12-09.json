@@ -11827,6 +11827,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9tLURkYkpDaWNZRkNleklmaU1yNTJrdHNwam1pUER6LVdBU3FyUnNoZDBaY2ZkQnB6M0RpZEZBVUhYdGl4VnhiZHVNSGJXdUNnempLRmVFeUEwVm9LSDZzNzctMjNfZDNPNGhj?oc=5\" target=\"_blank\">Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
    "fetched_at": "2026-12-15T23:57:40+00:00"
+  },
+  {
+   "id": "web-967-f2c9989df5",
+   "source_id": "news",
+   "source_name": "Baidu AI Cloud",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI大模型双周动态：多版本迭代与开源生态新进展 - Baidu AI Cloud",
+   "summary": "AI大模型双周动态：多版本迭代与开源生态新进展 &nbsp;&nbsp; Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GTVowU0lSQUJGemJvUExiSEtUalJucVZRTnVuS3F4cWUzeDJBWUNSbVlmRWd6SEk5X3ZFQXpKcG1zN05FTzNLUV96NG9VdXRjWTRXY1RJdkFmR0E?oc=5",
+   "published_at": "2026-12-09T17:43:12+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GTVowU0lSQUJGemJvUExiSEtUalJucVZRTnVuS3F4cWUzeDJBWUNSbVlmRWd6SEk5X3ZFQXpKcG1zN05FTzNLUV96NG9VdXRjWTRXY1RJdkFmR0E?oc=5\" target=\"_blank\">AI大模型双周动态：多版本迭代与开源生态新进展</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
+   "fetched_at": "2026-12-23T11:04:44+00:00"
   }
  ]
 }

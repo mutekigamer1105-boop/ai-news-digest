@@ -12418,6 +12418,27 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPbmxLQUZVNWRZb3ZsRXI5T3RTYmpkY1JDR2pBaHdNdERxYzBhZURhYWVKUGgxRmFCU05NS3NqN1pwWmRCc1pwdkN3cHpkcFVVUF96TndnUzVxNm14MERTbVJxZVdlNE1hS1F6S3VMWGdmbk04Vm5QNC1tNVF2MWIwaFRDaTBtU1k?oc=5\" target=\"_blank\">Ollive AI 借助 Decisions API 和 Codex 规范智能体行为</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
    "fetched_at": "2026-12-19T09:46:35+00:00"
+  },
+  {
+   "id": "web-416-4402621190",
+   "source_id": "news",
+   "source_name": "Financial Times",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Bootleggers sell access to Anthropic’s Claude in China - Financial Times",
+   "summary": "Bootleggers sell access to Anthropic’s Claude in China &nbsp;&nbsp; Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcHh6cGVLUW9uNjFHaWpqMjlUSXFJZHAxQjJPTVZCdlIxbW9ZOGFoa21ja1dyMlhEaE1wUi1mYmlldVJpMG5XQS1tbDg4Y25yQWVNNDc2Ym5xMTFQbEFqX0JUSUg1RnA4Zm9MVUlwN2poamNPdllZY2hZY2VKOUIta2tTSXY?oc=5",
+   "published_at": "2026-12-15T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQcHh6cGVLUW9uNjFHaWpqMjlUSXFJZHAxQjJPTVZCdlIxbW9ZOGFoa21ja1dyMlhEaE1wUi1mYmlldVJpMG5XQS1tbDg4Y25yQWVNNDc2Ym5xMTFQbEFqX0JUSUg1RnA4Zm9MVUlwN2poamNPdllZY2hZY2VKOUIta2tTSXY?oc=5\" target=\"_blank\">Bootleggers sell access to Anthropic’s Claude in China</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+   "fetched_at": "2026-12-23T11:04:44+00:00"
   }
  ]
 }

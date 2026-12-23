@@ -4951,6 +4951,203 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FLWxFX1paa0gxRnU5RGNtT1hvMUJhc29sdnItU3k0OUNuZFNVUElZVWNZV0lobWhQQW0yY1Rwc2h2Z2JKV212d21ac2lrTHE0c0ZiUk1rQXVXTVhRNmlvdEhZaFphWGPSAWxBVV95cUxNOEJIWXg3RkR5TkVQREkxc3BQWFliTzEwVFpUZ1lMZkEzdlBVWks1UkkyY1R5TUJGcUFKejJIUlBMUlpwRXhNRTR4QVBTTmJTSWdVa2JMdTc3d01SbHI0Wk8xM1BfMnVlcUowRXM?oc=5\" target=\"_blank\">Anthropic to block Claude from being used to pretrain new AI models</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
    "fetched_at": "2026-12-22T10:55:58+00:00"
+  },
+  {
+   "id": "web-458-81045733ef",
+   "source_id": "news",
+   "source_name": "Forbes",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "New Claude Restrictions on AI Research Prompt ‘Declaude’ Backlash Against Anthropic - Forbes",
+   "summary": "New Claude Restrictions on AI Research Prompt ‘Declaude’ Backlash Against Anthropic &nbsp;&nbsp; Forbes",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUnRjUC1HNFAteHdKT3ZRcENKN1JHOHhGNG9acjh6ZDNmN184MF9Pb3pETVR6MjFVQ0tYZUJCSW56cDEwQXFoNlYxN292aE9WVFJYTUpWa1N3SHd6RkkwWlVheWNjTC1hQm5MSXRaaHhxUXlNQlBycHFUVTBrNDRieWJtM2YyZ0lvTVAxNVRjdTgxSjhkMlhvMmlEdHdGdWhJV2U3bWVlbVljOTgyU1BMR3k0Vlo2ZXlKVndzRmlld0taZU1peTNXZkdWMDlvcnM?oc=5",
+   "published_at": "2026-12-20T22:14:08+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPUnRjUC1HNFAteHdKT3ZRcENKN1JHOHhGNG9acjh6ZDNmN184MF9Pb3pETVR6MjFVQ0tYZUJCSW56cDEwQXFoNlYxN292aE9WVFJYTUpWa1N3SHd6RkkwWlVheWNjTC1hQm5MSXRaaHhxUXlNQlBycHFUVTBrNDRieWJtM2YyZ0lvTVAxNVRjdTgxSjhkMlhvMmlEdHdGdWhJV2U3bWVlbVljOTgyU1BMR3k0Vlo2ZXlKVndzRmlld0taZU1peTNXZkdWMDlvcnM?oc=5\" target=\"_blank\">New Claude Restrictions on AI Research Prompt ‘Declaude’ Backlash Against Anthropic</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forbes</font>",
+   "fetched_at": "2026-12-23T11:04:44+00:00"
+  },
+  {
+   "id": "web-939-62590d8ce3",
+   "source_id": "news",
+   "source_name": "36Kr",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "雷军赶上AI大模型的末班车 - 36Kr",
+   "summary": "雷军赶上AI大模型的末班车 &nbsp;&nbsp; 36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5DbXIyN3hnR1pfNmJHSndyOTN4b1lFVnZYNEQ2d1NzT3hXMXlicl91SjNldk0tdDBMdnFHYVV5d0dzZEVRWlhjX0d0MVZpUQ?oc=5",
+   "published_at": "2026-12-20T21:26:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE5DbXIyN3hnR1pfNmJHSndyOTN4b1lFVnZYNEQ2d1NzT3hXMXlicl91SjNldk0tdDBMdnFHYVV5d0dzZEVRWlhjX0d0MVZpUQ?oc=5\" target=\"_blank\">雷军赶上AI大模型的末班车</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">36Kr</font>",
+   "fetched_at": "2026-12-23T11:04:44+00:00"
+  },
+  {
+   "id": "web-536-bf70ca50ee",
+   "source_id": "news",
+   "source_name": "PBS",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations - PBS",
+   "summary": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations &nbsp;&nbsp; PBS",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRGZMNGM4VmtfTmtQM1R1czlwUzNfZlJNSjNWMm5nOWZvRk5HMGszcHBscVdVdUE0X0J5cjNpZC1xVWNYN1doLXZ0Q0V4LXpyLVlfaXpUOVpKZFpoSDgzUUJuNThaNnN6eHlEZGpEQlR5R0FScThUZTFCUldPaXlKMHlIRWZibWtpREc0UHVFcl9MM2paRDU2c1lDc05xTmwwdUxPYkdsbnlXUEl0enRnRjF5c3RwaHRVQ3V3Q0hn?oc=5",
+   "published_at": "2026-12-20T21:03:37+00:00",
+   "author_handle": null,
+   "builder_id": "jensen-huang",
+   "builder_name": "Jensen Huang",
+   "tags": [
+    "AI",
+    "算力"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPRGZMNGM4VmtfTmtQM1R1czlwUzNfZlJNSjNWMm5nOWZvRk5HMGszcHBscVdVdUE0X0J5cjNpZC1xVWNYN1doLXZ0Q0V4LXpyLVlfaXpUOVpKZFpoSDgzUUJuNThaNnN6eHlEZGpEQlR5R0FScThUZTFCUldPaXlKMHlIRWZibWtpREc0UHVFcl9MM2paRDU2c1lDc05xTmwwdUxPYkdsbnlXUEl0enRnRjF5c3RwaHRVQ3V3Q0hn?oc=5\" target=\"_blank\">Congress rushes to tighten AI export controls in aftermath of Nvidia investigations</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PBS</font>",
+   "fetched_at": "2026-12-23T11:04:44+00:00"
+  },
+  {
+   "id": "web-323-a4e2e02c2b",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "en",
+   "source_credibility": 1.0,
+   "title": "GPT-Ada helps physicists make progress on decades-old problems - OpenAI",
+   "summary": "GPT-Ada helps physicists make progress on decades-old problems &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82R3N3UFBXemo3UnFfVlNxaGMwcWE5dzhmRkZRdkNhNjB0TC1jdVBmM3czS0llcnBuaHAwNFlQRk5DZUhVcllYS255aWlSRHNfRnM4?oc=5",
+   "published_at": "2026-12-20T18:19:15+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE82R3N3UFBXemo3UnFfVlNxaGMwcWE5dzhmRkZRdkNhNjB0TC1jdVBmM3czS0llcnBuaHAwNFlQRk5DZUhVcllYS255aWlSRHNfRnM4?oc=5\" target=\"_blank\">GPT-Ada helps physicists make progress on decades-old problems</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2026-12-23T11:04:44+00:00"
+  },
+  {
+   "id": "web-925-31e82062b5",
+   "source_id": "news",
+   "source_name": "Baidu AI Cloud",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "全球AI大模型技术突破：开源生态与工程化实践双轮驱动 - Baidu AI Cloud",
+   "summary": "全球AI大模型技术突破：开源生态与工程化实践双轮驱动 &nbsp;&nbsp; Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mR3lZZFF4U1NpeFlaVmJGUEhLTzNDMlB3cGlxa2wtX3FHZDlLVmZOcUFXdnkwYlNoWGg1MkVXcXZpNlRqT2k3UlIyQWJKRzNBd2t6cWhzOUZ2NW8?oc=5",
+   "published_at": "2026-12-20T18:08:28+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mR3lZZFF4U1NpeFlaVmJGUEhLTzNDMlB3cGlxa2wtX3FHZDlLVmZOcUFXdnkwYlNoWGg1MkVXcXZpNlRqT2k3UlIyQWJKRzNBd2t6cWhzOUZ2NW8?oc=5\" target=\"_blank\">全球AI大模型技术突破：开源生态与工程化实践双轮驱动</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
+   "fetched_at": "2026-12-23T11:04:44+00:00"
+  },
+  {
+   "id": "web-923-77644f39b1",
+   "source_id": "news",
+   "source_name": "Baidu AI Cloud",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI大模型安全管控与技术突破：开发者视角下的能力演进与工程实践 - Baidu AI Cloud",
+   "summary": "AI大模型安全管控与技术突破：开发者视角下的能力演进与工程实践 &nbsp;&nbsp; Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FNnQtYk5GYlQ0dl9xV3pEcGhaX0NpMVY2ZEtTejYxcThlcUl1aTJTMzM3WFBDTzdhcmRmRE9zSjQxSHppeFZIV1ZfcE8wbVlHN2YzbWhwMnRJTWs?oc=5",
+   "published_at": "2026-12-20T17:58:54+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型",
+    "治理"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FNnQtYk5GYlQ0dl9xV3pEcGhaX0NpMVY2ZEtTejYxcThlcUl1aTJTMzM3WFBDTzdhcmRmRE9zSjQxSHppeFZIV1ZfcE8wbVlHN2YzbWhwMnRJTWs?oc=5\" target=\"_blank\">AI大模型安全管控与技术突破：开发者视角下的能力演进与工程实践</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
+   "fetched_at": "2026-12-23T11:04:44+00:00"
+  },
+  {
+   "id": "web-529-fda0744a97",
+   "source_id": "cnbc-tech",
+   "source_name": "CNBC Tech",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.85,
+   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House - CNBC",
+   "summary": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House &nbsp;&nbsp; CNBC",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
+   "published_at": "2026-12-20T17:39:54+00:00",
+   "author_handle": null,
+   "builder_id": "jensen-huang",
+   "builder_name": "Jensen Huang",
+   "tags": [
+    "AI",
+    "算力"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5\" target=\"_blank\">Senate approves AI chip export control bills amid Nvidia scandal, sends to House</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+   "fetched_at": "2026-12-23T11:04:44+00:00"
+  },
+  {
+   "id": "web-926-fa229cc83a",
+   "source_id": "news",
+   "source_name": "Baidu AI Cloud",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "2026年9月AI大模型技术评估：30款主流模型性能解析与行业应用趋势 - Baidu AI Cloud",
+   "summary": "2026年9月AI大模型技术评估：30款主流模型性能解析与行业应用趋势 &nbsp;&nbsp; Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZUzR6TlpwOFVyMEozbi1oYTIxQzhlb2dRV0J1VXpkMVU0SzNnRV9ublNDU19NOWwyNFR1enVjQnl1TXRzX0VKSUc3NmIwTVdLQjluVFJhOVRJWTA?oc=5",
+   "published_at": "2026-12-20T11:58:38+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZUzR6TlpwOFVyMEozbi1oYTIxQzhlb2dRV0J1VXpkMVU0SzNnRV9ublNDU19NOWwyNFR1enVjQnl1TXRzX0VKSUc3NmIwTVdLQjluVFJhOVRJWTA?oc=5\" target=\"_blank\">2026年9月AI大模型技术评估：30款主流模型性能解析与行业应用趋势</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
+   "fetched_at": "2026-12-23T11:04:44+00:00"
+  },
+  {
+   "id": "web-809-68e34d2859",
+   "source_id": "news",
+   "source_name": "36Kr",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "为什么说2030年前通用人工智能（AGI）就将实现？ - 36Kr",
+   "summary": "为什么说2030年前通用人工智能（AGI）就将实现？ &nbsp;&nbsp; 36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ibGFOamxZZXBBOThZcGVxNFMyLUJYbldQVWx4MzVPUXBVYlNnS2EyZ1BsSnllMTJwRF8yYjZFNTdpWXc2UzJ3OEU2UzZhQQ?oc=5",
+   "published_at": "2026-12-20T00:07:37+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ibGFOamxZZXBBOThZcGVxNFMyLUJYbldQVWx4MzVPUXBVYlNnS2EyZ1BsSnllMTJwRF8yYjZFNTdpWXc2UzJ3OEU2UzZhQQ?oc=5\" target=\"_blank\">为什么说2030年前通用人工智能（AGI）就将实现？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">36Kr</font>",
+   "fetched_at": "2026-12-23T11:04:44+00:00"
   }
  ]
 }

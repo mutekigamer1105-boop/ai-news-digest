@@ -219,6 +219,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5vSlN6dUswQTFqaDFEd3hzOTRkcDI5TlNWRUM2TzhiMEtVc3JZb3ZYLXJJZnRzYlU0UHg0T2YwNnhMQmtJQUhYZDd2YXpSSmdSWjhPd1F5WHBIZWhDVTVJWDJZN291NktrX2s5eQ?oc=5\" target=\"_blank\">Emotion concepts and their function in a large language model</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anthropic</font>",
    "fetched_at": "2026-11-05T11:44:47+00:00"
+  },
+  {
+   "id": "web-1140-b8cc9ac1a7",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "zh",
+   "source_credibility": 1.0,
+   "title": "Codex 现已面向团队推出即用即付模式 - OpenAI",
+   "summary": "Codex 现已面向团队推出即用即付模式 &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CelNiSGdiM1BhYXVjLUticlBpWDE0ZWphTEVJaXQxSElDNDk5R3VtZFpyYktKbl9HQng0dG9MV3lXQnZFd2xMUTNEckUyWnFTRWljNV9qVGVKM20tWmdVUE40UkZlcTNKclQ3Mk9sVWtKem1TdE5nag?oc=5",
+   "published_at": "2026-04-02T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1CelNiSGdiM1BhYXVjLUticlBpWDE0ZWphTEVJaXQxSElDNDk5R3VtZFpyYktKbl9HQng0dG9MV3lXQnZFd2xMUTNEckUyWnFTRWljNV9qVGVKM20tWmdVUE40UkZlcTNKclQ3Mk9sVWtKem1TdE5nag?oc=5\" target=\"_blank\">Codex 现已面向团队推出即用即付模式</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2026-12-23T11:04:44+00:00"
   }
  ]
 }

@@ -65,6 +65,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNWDZUQUt5SkFkYjJjT0s3Sk9keFJGemhRRF9RajNoRjk0bmZwa0FpN2o4UWNpczNhTzQwZmtNOFZSLTlCZ3pXMnpBTnhlc210MUwzRVhGOVlVQWNzdlNtQlU1Mm5kRTdSQ1F1N2dWY1daNlVpREliN3BUWlVkVkhuQWpFbW8za3hUZk9VNmd4Ylc1TjdhNlJkLUk5Yk53UkRh?oc=5\" target=\"_blank\">This couple (literally) married AI and filmmaking. Read the pitch deck they used to raise $6 million for their startup.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Insider</font>",
    "fetched_at": "2026-09-21T04:05:02+00:00"
+  },
+  {
+   "id": "web-1136-f1006a1c71",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "zh",
+   "source_credibility": 1.0,
+   "title": "随时随地使用 Codex - OpenAI",
+   "summary": "随时随地使用 Codex &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ueW5haElpLTBUU3ZoWWNueXE4WF9fQ2lNNFFKVEdIZ1p6QUdvUjhRWmxQaXlRamVKMi1lSmltVnRfUGpMWkpnWHRFTFZVbU1iVmVLc040Rl81LUpPczFTQ2VBNlhuc0g3N0ZqUzdSMTRlTjdC?oc=5",
+   "published_at": "2026-05-14T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1ueW5haElpLTBUU3ZoWWNueXE4WF9fQ2lNNFFKVEdIZ1p6QUdvUjhRWmxQaXlRamVKMi1lSmltVnRfUGpMWkpnWHRFTFZVbU1iVmVLc040Rl81LUpPczFTQ2VBNlhuc0g3N0ZqUzdSMTRlTjdC?oc=5\" target=\"_blank\">随时随地使用 Codex</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2026-12-23T11:04:44+00:00"
   }
  ]
 }

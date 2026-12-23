@@ -11077,6 +11077,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UOHRuRWFwR2ttWW5HOVk2WDd6SU9LZk56dExQSjRfaEZkNW9yZ0tWV25rTDB4U0JfdDFqeTdZZFpqbkk1NXBZWEVBdXEySXhqUzdQMmd4Q0pMUFE?oc=5\" target=\"_blank\">AI智能体在知识处理中的创新应用与实践</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
    "fetched_at": "2026-12-22T10:55:58+00:00"
+  },
+  {
+   "id": "web-958-492846d11f",
+   "source_id": "news",
+   "source_name": "Baidu AI Cloud",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "新一代AI大模型成本优势解析：如何重构企业级AI应用经济模型 - Baidu AI Cloud",
+   "summary": "新一代AI大模型成本优势解析：如何重构企业级AI应用经济模型 &nbsp;&nbsp; Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13bG5tMGloelZKUWZMQTJmUjlMMWxrYzVLdDJ0dzVsQ2l6UWhxRDJtdDNxN0JvaHUyX1pXTTQ2YTBjZmdLdWp6ZDUyRXF0WW83TjNyam9pYjNkOGs?oc=5",
+   "published_at": "2026-12-17T07:41:58+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE13bG5tMGloelZKUWZMQTJmUjlMMWxrYzVLdDJ0dzVsQ2l6UWhxRDJtdDNxN0JvaHUyX1pXTTQ2YTBjZmdLdWp6ZDUyRXF0WW83TjNyam9pYjNkOGs?oc=5\" target=\"_blank\">新一代AI大模型成本优势解析：如何重构企业级AI应用经济模型</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
+   "fetched_at": "2026-12-23T11:04:44+00:00"
   }
  ]
 }

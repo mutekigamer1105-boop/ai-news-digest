@@ -1,0 +1,25 @@
+{
+ "items": [
+  {
+   "id": "web-1195-821a504d1e",
+   "source_id": "news",
+   "source_name": "纽约时报中文网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "Anthropic称中国黑客利用该公司AI技术发起网络攻击 - 纽约时报中文网",
+   "summary": "Anthropic称中国黑客利用该公司AI技术发起网络攻击 &nbsp;&nbsp; 纽约时报中文网",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcEttckdvNGsyd25FNlNPZXFTY1BIaFBXZWZGeFlQYnIwYU1RdzhwYzg0MmNJZGxJMXBYTjZSTTFFSG0wOEtYZ3kxWVAzckpndTBFNXZBYU9DNllhYzV0LTVreEkyUWhXSzc5TmN0ck5sY2RvMTJBV1FzU2hNYkFlWHEybmR4cHZG?oc=5",
+   "published_at": "2025-11-17T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcEttckdvNGsyd25FNlNPZXFTY1BIaFBXZWZGeFlQYnIwYU1RdzhwYzg0MmNJZGxJMXBYTjZSTTFFSG0wOEtYZ3kxWVAzckpndTBFNXZBYU9DNllhYzV0LTVreEkyUWhXSzc5TmN0ck5sY2RvMTJBV1FzU2hNYkFlWHEybmR4cHZG?oc=5\" target=\"_blank\">Anthropic称中国黑客利用该公司AI技术发起网络攻击</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">纽约时报中文网</font>",
+   "fetched_at": "2026-12-23T11:04:44+00:00"
+  }
+ ]
+}

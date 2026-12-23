@@ -108,6 +108,27 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE11MHFsNWVpV3hocThzWUJTemw2bWYyNlZWdnZLcnJZUjg2d1poZUFlQ1JtcVBDSGxjbXhVVi1GZG1pb21nYVpySXp3ZGtwYjRadmhMNC03cWhrZ3BNb1dzdUJyNVJBc25UZzA4?oc=5\" target=\"_blank\">涨十周后连降两周！全球AI大模型Token调用量遭遇逆转，谁在为AI算力涨价买单？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">华龙网</font>",
    "fetched_at": "2026-12-06T12:46:42+00:00"
+  },
+  {
+   "id": "web-1155-23e1a9b812",
+   "source_id": "news",
+   "source_name": "腾讯云",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "GPT-Image-2 实测：中文排版准确率 99%，50+ 案例拆解十大生图方向 - 腾讯云",
+   "summary": "GPT-Image-2 实测：中文排版准确率 99%，50+ 案例拆解十大生图方向 &nbsp;&nbsp; 腾讯云",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81NG1OYS0zRTNaTk5PZFRWTzFNVkJwYlZtNHBpdVRNcThaYlh2N25yeGFrdzVUOTMzZUZ2anNIV3IzdkljN3V6SDdnY0JlY2RYa2xtX0czbUl4aERPUzh6dg?oc=5",
+   "published_at": "2026-04-21T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE81NG1OYS0zRTNaTk5PZFRWTzFNVkJwYlZtNHBpdVRNcThaYlh2N25yeGFrdzVUOTMzZUZ2anNIV3IzdkljN3V6SDdnY0JlY2RYa2xtX0czbUl4aERPUzh6dg?oc=5\" target=\"_blank\">GPT-Image-2 实测：中文排版准确率 99%，50+ 案例拆解十大生图方向</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">腾讯云</font>",
+   "fetched_at": "2026-12-23T11:04:44+00:00"
   }
  ]
 }

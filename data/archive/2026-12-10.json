@@ -9038,6 +9038,50 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNRGZfeFdJOW5GS0JsNFZ0SFZWLUJrUVdQTkhVNUVmem1tN0NZQXZDTXlsc1JFVFpKdGs4VzN4d0M5ZUZ4YkEwSERzR2ZMRUIxZWpvS1IxbFRGbnRRRWNwSUN6SHZqVEg1a1RkYkdJTzdQX0lycDhGeXZiRGhqV3RmejgwME1xUTZiOWtmd0lRNGRlNTJTV3hEMXl5Q0Y0SkVlSGc?oc=5\" target=\"_blank\">AI agent Instinct rolls out its own app ahead of WhatsApp removal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
    "fetched_at": "2026-12-20T09:50:56+00:00"
+  },
+  {
+   "id": "web-685-2b8a8cc091",
+   "source_id": "news",
+   "source_name": "TheStreet",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "VCs may suffer catastrophic losses as the AI race heats up - TheStreet",
+   "summary": "VCs may suffer catastrophic losses as the AI race heats up &nbsp;&nbsp; TheStreet",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaHJsUTNDLWxQOThOanNlV3VBU1llYTJGUXBkMVZQSjF5ekRndWFaVDVWWDFiRVcyMVk3SmVCbEV2eXZpRXVPX0dObHAteVdYb3F3dmd1UENER1lKUkZUeGxwamtVbWtJRzM4RXlabDZPVndjZHpEWlBZVHQzTjZDVHNZaWZSSms?oc=5",
+   "published_at": "2026-12-10T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNaHJsUTNDLWxQOThOanNlV3VBU1llYTJGUXBkMVZQSjF5ekRndWFaVDVWWDFiRVcyMVk3SmVCbEV2eXZpRXVPX0dObHAteVdYb3F3dmd1UENER1lKUkZUeGxwamtVbWtJRzM4RXlabDZPVndjZHpEWlBZVHQzTjZDVHNZaWZSSms?oc=5\" target=\"_blank\">VCs may suffer catastrophic losses as the AI race heats up</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TheStreet</font>",
+   "fetched_at": "2026-12-23T11:04:44+00:00"
+  },
+  {
+   "id": "web-1011-b3d1b9a303",
+   "source_id": "news",
+   "source_name": "上观",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "适配AI大模型出海新需求，临港新片区数据跨境合规服务迈入2.0版 - 上观",
+   "summary": "适配AI大模型出海新需求，临港新片区数据跨境合规服务迈入2.0版 &nbsp;&nbsp; 上观",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zaE5XdEZBMkZSRl9zck4tUUdkMUZyY1UzdVU0ZHgzQWd5RERGMUVlZ0k0eFNSU2FvVmhuOWlCY091WHkxbHBiOGdiVUZlU1VfRlVJOTdaVzAydw?oc=5",
+   "published_at": "2026-12-10T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型",
+    "治理"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zaE5XdEZBMkZSRl9zck4tUUdkMUZyY1UzdVU0ZHgzQWd5RERGMUVlZ0k0eFNSU2FvVmhuOWlCY091WHkxbHBiOGdiVUZlU1VfRlVJOTdaVzAydw?oc=5\" target=\"_blank\">适配AI大模型出海新需求，临港新片区数据跨境合规服务迈入2.0版</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">上观</font>",
+   "fetched_at": "2026-12-23T11:04:44+00:00"
   }
  ]
 }
