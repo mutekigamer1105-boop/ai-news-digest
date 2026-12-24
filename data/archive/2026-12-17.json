@@ -11099,6 +11099,50 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE13bG5tMGloelZKUWZMQTJmUjlMMWxrYzVLdDJ0dzVsQ2l6UWhxRDJtdDNxN0JvaHUyX1pXTTQ2YTBjZmdLdWp6ZDUyRXF0WW83TjNyam9pYjNkOGs?oc=5\" target=\"_blank\">新一代AI大模型成本优势解析：如何重构企业级AI应用经济模型</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
    "fetched_at": "2026-12-23T11:04:44+00:00"
+  },
+  {
+   "id": "web-947-371aef0342",
+   "source_id": "news",
+   "source_name": "Baidu AI Cloud",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI大模型本地化部署新突破：新一代处理器如何实现3200亿参数模型运行 - Baidu AI Cloud",
+   "summary": "AI大模型本地化部署新突破：新一代处理器如何实现3200亿参数模型运行 &nbsp;&nbsp; Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92YlQ2Rlp0ZTVHY2ZlX25Vc05XSnRVcVVqN3V3alRSeUMycnN2NzdQOGE0VGNvME5QdnJTNlp1NF9Wb0hHVGJxNTNHck9KVzQxTXZBNFFtZU5FeTQ?oc=5",
+   "published_at": "2026-12-17T20:12:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE92YlQ2Rlp0ZTVHY2ZlX25Vc05XSnRVcVVqN3V3alRSeUMycnN2NzdQOGE0VGNvME5QdnJTNlp1NF9Wb0hHVGJxNTNHck9KVzQxTXZBNFFtZU5FeTQ?oc=5\" target=\"_blank\">AI大模型本地化部署新突破：新一代处理器如何实现3200亿参数模型运行</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
+   "fetched_at": "2026-12-24T11:05:42+00:00"
+  },
+  {
+   "id": "web-967-92a2b49faf",
+   "source_id": "news",
+   "source_name": "Baidu AI Cloud",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI大模型全球化部署新突破：海外云市场技术适配与商业模式创新 - Baidu AI Cloud",
+   "summary": "AI大模型全球化部署新突破：海外云市场技术适配与商业模式创新 &nbsp;&nbsp; Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GY2J5RTh4QVE4dmlKWmtqcEJHdlg0eG1QNy00OWdOY2Rzay1EV1R1Yk1QRi1ZV0oxZU04dGo1WVA3R1FkYVZwa09aOTlQUlF3SEpSVWFIaUdlbEk?oc=5",
+   "published_at": "2026-12-17T09:45:19+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GY2J5RTh4QVE4dmlKWmtqcEJHdlg0eG1QNy00OWdOY2Rzay1EV1R1Yk1QRi1ZV0oxZU04dGo1WVA3R1FkYVZwa09aOTlQUlF3SEpSVWFIaUdlbEk?oc=5\" target=\"_blank\">AI大模型全球化部署新突破：海外云市场技术适配与商业模式创新</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
+   "fetched_at": "2026-12-24T11:05:42+00:00"
   }
  ]
 }

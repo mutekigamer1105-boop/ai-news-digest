@@ -4294,6 +4294,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNG9VaFc4NEV6VThQeU12U2ROOFdvZThXMjVENzMxWTB4Ymg4dGdyQ01HdGlFeGQwcDY0em9JTjdsY0d0UHRoVWZhTTV6ZXF0SXNTZWkycmNyMk1seFVPUmt3YlpVaHY2aXNwaERIbGtnX3k3VjdjRlppU0VXbUNmMXIwbm1QN19wdmJmbEdTRGk5cjU3UERQdTZ3cjBoanNLZTdrRmVNclF5UQ?oc=5\" target=\"_blank\">Weekly AI Funding: TypeSafe AI Hits $7.5B, Manus AI Raises $500M+ (Oct 7-Oct 12, 2026)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AI Funding Tracker</font>",
    "fetched_at": "2026-10-17T08:09:48+00:00"
+  },
+  {
+   "id": "web-1004-27afd1d42b",
+   "source_id": "news",
+   "source_name": "Baidu AI Cloud",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "2026年AI大模型服务注册全攻略：国内用户操作指南与聚合平台实践 - Baidu AI Cloud",
+   "summary": "2026年AI大模型服务注册全攻略：国内用户操作指南与聚合平台实践 &nbsp;&nbsp; Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RTEZFM3JIN0JJZHpDMGhoTEhTbFlIVzNhSmZsRmlaV0pDaUtieHVYNXhmOHowR2J2N3puNWcycnhKekhnc3JYaFBzM0lUc002S2p5Z1FRcElJTU0?oc=5",
+   "published_at": "2026-10-11T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RTEZFM3JIN0JJZHpDMGhoTEhTbFlIVzNhSmZsRmlaV0pDaUtieHVYNXhmOHowR2J2N3puNWcycnhKekhnc3JYaFBzM0lUc002S2p5Z1FRcElJTU0?oc=5\" target=\"_blank\">2026年AI大模型服务注册全攻略：国内用户操作指南与聚合平台实践</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
+   "fetched_at": "2026-12-24T11:05:42+00:00"
   }
  ]
 }

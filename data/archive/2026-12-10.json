@@ -9082,6 +9082,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zaE5XdEZBMkZSRl9zck4tUUdkMUZyY1UzdVU0ZHgzQWd5RERGMUVlZ0k0eFNSU2FvVmhuOWlCY091WHkxbHBiOGdiVUZlU1VfRlVJOTdaVzAydw?oc=5\" target=\"_blank\">适配AI大模型出海新需求，临港新片区数据跨境合规服务迈入2.0版</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">上观</font>",
    "fetched_at": "2026-12-23T11:04:44+00:00"
+  },
+  {
+   "id": "web-969-8f42fdc7da",
+   "source_id": "news",
+   "source_name": "Baidu AI Cloud",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "2026年国内AI大模型聚合平台使用指南：多模态模型高效访问实践 - Baidu AI Cloud",
+   "summary": "2026年国内AI大模型聚合平台使用指南：多模态模型高效访问实践 &nbsp;&nbsp; Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iZVpCNEFXMDBoSm9SOVlVUzZnckRrckI4SGNqQlVrZmphSVJVak1UQjY5aTRwWFdlenFWM2JhbmdnRTF3aW92RnZoX2VldjdRX1lnRVVJZ1VlYzQ?oc=5",
+   "published_at": "2026-12-10T05:29:09+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iZVpCNEFXMDBoSm9SOVlVUzZnckRrckI4SGNqQlVrZmphSVJVak1UQjY5aTRwWFdlenFWM2JhbmdnRTF3aW92RnZoX2VldjdRX1lnRVVJZ1VlYzQ?oc=5\" target=\"_blank\">2026年国内AI大模型聚合平台使用指南：多模态模型高效访问实践</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
+   "fetched_at": "2026-12-24T11:05:42+00:00"
   }
  ]
 }

@@ -11458,6 +11458,29 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LY2FsRFRGb2VCVjJhemxUQWtSYzZ6c0owNS1vMzQ5ZUFzM1lBVDFVYTloQloxN1ZNUm9TOUZjSnNYbjZsMWdWMHJfYmhtZ0hicDJOUg?oc=5\" target=\"_blank\">华为混合云行业智能体大赛收官，18家行业伙伴以智能体破解国计民生难题</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Huawei</font>",
    "fetched_at": "2026-12-23T11:04:44+00:00"
+  },
+  {
+   "id": "web-1041-111402e07a",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "zh",
+   "source_credibility": 1.0,
+   "title": "让人始终参与其中：衡量人类对智能体参与的 AI 研究的监督程度 - OpenAI",
+   "summary": "让人始终参与其中：衡量人类对智能体参与的 AI 研究的监督程度 &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tNk5ETkx4ampGdWtoNGQycTEzQnVhN1FlaEpzNFpNVXFJMWNiT08wYzhmYi1USFFKdlhCTG5GbS0xcEVPRFJTaEliR2xQWFp0UnpIQ2xMMHFzTGRvVkhZS1R3eXJSRkVNUUgyMDBpSXRBLWVfM3c?oc=5",
+   "published_at": "2026-12-18T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE4tNk5ETkx4ampGdWtoNGQycTEzQnVhN1FlaEpzNFpNVXFJMWNiT08wYzhmYi1USFFKdlhCTG5GbS0xcEVPRFJTaEliR2xQWFp0UnpIQ2xMMHFzTGRvVkhZS1R3eXJSRkVNUUgyMDBpSXRBLWVfM3c?oc=5\" target=\"_blank\">让人始终参与其中：衡量人类对智能体参与的 AI 研究的监督程度</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2026-12-24T11:05:42+00:00"
   }
  ]
 }

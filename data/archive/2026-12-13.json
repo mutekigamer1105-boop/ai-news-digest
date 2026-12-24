@@ -7324,6 +7324,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hN0RrbXhvLURpeW9qdTFXSC1PbS1pVlJ1dEV0MEhiYm4yRmN4cjRIcW5FcDZuejBKWUtuZHpxSHB2ME83UXBCa1ZGOTc0clJuVGtYZnZsektBdVBLT1RV?oc=5\" target=\"_blank\">AI智能体从L1到L5：演进路径、核心技术与落地实践</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
    "fetched_at": "2026-12-19T09:46:35+00:00"
+  },
+  {
+   "id": "web-1104-b8a37bd775",
+   "source_id": "news",
+   "source_name": "CSDN",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI智能体从概念到落地：五级演进、核心机制与产业实践指南 - CSDN",
+   "summary": "AI智能体从概念到落地：五级演进、核心机制与产业实践指南 &nbsp;&nbsp; CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GNEdfVDVDc2hVWHZ1dGoweC16VHVrZVlCRG9SWWRZeHJZRWdHNThrMWFuSTZzR05QZ0tWSGNrT1FUNlBHNks0ejA5ZmhmWTRVOHRZcVM5ZUpxNHVGQWRZ?oc=5",
+   "published_at": "2026-12-13T08:10:40+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GNEdfVDVDc2hVWHZ1dGoweC16VHVrZVlCRG9SWWRZeHJZRWdHNThrMWFuSTZzR05QZ0tWSGNrT1FUNlBHNks0ejA5ZmhmWTRVOHRZcVM5ZUpxNHVGQWRZ?oc=5\" target=\"_blank\">AI智能体从概念到落地：五级演进、核心机制与产业实践指南</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
+   "fetched_at": "2026-12-24T11:05:42+00:00"
   }
  ]
 }

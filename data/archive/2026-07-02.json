@@ -109,6 +109,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNUUxLMHhOWjhMVzZWUm5BTnVmT0diZ3JVRXlGTTdfaFJJenNhUEk0VnhUdjR2N0ZKdU9xX0pGYmFwY0VOeTdpa2d6bGQ1b1RPQnhFaGNNM0N3azlTeG1nSmhWb2c3S2lmSDlDby1BcFd0MlotX3VHQ0tqMzBfcXdKTEJOZWZfN2MwSDRvVGhCVDRrMFlrdWJKLWFB?oc=5\" target=\"_blank\">STARS: extending interactive task learning with large language models</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Frontiers</font>",
    "fetched_at": "2026-10-23T08:58:20+00:00"
+  },
+  {
+   "id": "web-1166-74c4665d2f",
+   "source_id": "news",
+   "source_name": "美国中文网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "为缓解华盛顿压力？OpenAI拟让美国政府持股5% - 美国中文网",
+   "summary": "为缓解华盛顿压力？OpenAI拟让美国政府持股5% &nbsp;&nbsp; 美国中文网",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EV0prN2Z0MXd1U2pJT1FxTWRVblFRbVdBWG1FQjFsV0JLeHRpbmhOUjNqV0pVbUNZNl95ZnhfaEx1WXJjZndHcEo2RE5HTzNZbDRJTDVNSjJocEU5X2JXTy0tWkVnVzV4RmpDMDRIbW4?oc=5",
+   "published_at": "2026-07-02T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1EV0prN2Z0MXd1U2pJT1FxTWRVblFRbVdBWG1FQjFsV0JLeHRpbmhOUjNqV0pVbUNZNl95ZnhfaEx1WXJjZndHcEo2RE5HTzNZbDRJTDVNSjJocEU5X2JXTy0tWkVnVzV4RmpDMDRIbW4?oc=5\" target=\"_blank\">为缓解华盛顿压力？OpenAI拟让美国政府持股5%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">美国中文网</font>",
+   "fetched_at": "2026-12-24T11:05:42+00:00"
   }
  ]
 }
