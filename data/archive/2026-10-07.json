@@ -10306,6 +10306,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5DTk5PNjcyV2hBZ3lLeXNSY3k5VmlUUUlZai03a0VMSGtRbjZwa0Q3a2NIaDZ5bEpPRHk3LWl1MXhQMmRrSjUzMG81ZjhncnBOalo0YWN0bU1ieEZLS2hlU19pTzVUUXM1WW5yZURiUE1TRkpJSWw4amFR?oc=5\" target=\"_blank\">China’s AI startups can match the U.S.’s models. They can’t yet match the U.S.’s money</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fortune</font>",
    "fetched_at": "2026-10-26T09:32:04+00:00"
+  },
+  {
+   "id": "web-1126-cfd3db7176",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "zh",
+   "source_credibility": 1.0,
+   "title": "让每个人都能使用 GPT-6 和智能界面 - OpenAI",
+   "summary": "让每个人都能使用 GPT-6 和智能界面 &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXWjZFRGdVTmNqS0U4c1I3aFhFd2hFU1NUTUpZMFZaMEMxSWV4eGx2cmhuUGhNc2pzREZXci1WVFdUTWFqOUp6SG5oWUwtNlRYRnZ3WUpGdGZ3V1lnN0ZJeWFMWkRmZw?oc=5",
+   "published_at": "2026-10-07T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXWjZFRGdVTmNqS0U4c1I3aFhFd2hFU1NUTUpZMFZaMEMxSWV4eGx2cmhuUGhNc2pzREZXci1WVFdUTWFqOUp6SG5oWUwtNlRYRnZ3WUpGdGZ3V1lnN0ZJeWFMWkRmZw?oc=5\" target=\"_blank\">让每个人都能使用 GPT-6 和智能界面</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2026-12-25T11:15:48+00:00"
   }
  ]
 }

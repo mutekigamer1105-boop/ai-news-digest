@@ -11228,6 +11228,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHUFNVR05Qa3I3LWdvTWh5V2ZRSGpzeC14Z0ZuM1RHZmJFNmxpN2x1TENNSG96R1ItRDVVYklTWnp4NmhVWWR5TDdWY3dsdGJnOFlJV0NTaGQzQ3M?oc=5\" target=\"_blank\">2026年AI大模型技术突破：GPT-6级模型的演进与行业影响</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
    "fetched_at": "2026-12-19T09:46:35+00:00"
+  },
+  {
+   "id": "web-1000-958d9c5e04",
+   "source_id": "news",
+   "source_name": "Baidu AI Cloud",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "新一代AI大模型发布：技术突破与落地挑战的深度解析 - Baidu AI Cloud",
+   "summary": "新一代AI大模型发布：技术突破与落地挑战的深度解析 &nbsp;&nbsp; Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzakFKY3FhMW0xVENxNWViak5ObWxoc0lfWWFYanpaN1JfNjNYMEdacXRRcmFrZl96ZjR0WFpGYUhYZE9LNkhKMzJoLTk4UnpiV09BNEdjX2g1d1U?oc=5",
+   "published_at": "2026-10-29T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzakFKY3FhMW0xVENxNWViak5ObWxoc0lfWWFYanpaN1JfNjNYMEdacXRRcmFrZl96ZjR0WFpGYUhYZE9LNkhKMzJoLTk4UnpiV09BNEdjX2g1d1U?oc=5\" target=\"_blank\">新一代AI大模型发布：技术突破与落地挑战的深度解析</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
+   "fetched_at": "2026-12-25T11:15:48+00:00"
   }
  ]
 }

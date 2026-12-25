@@ -11665,6 +11665,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhWEI4eWRKSWN2NUVUbDBfMENGN2VqeEVCTnZJSjIzM01UM3lHeFJ0NWNPV0FqQkNZNklRQWhRbkhrLWhhNmhBbGZFZDdtMnE2SHoxX1pfNU9LZVk?oc=5\" target=\"_blank\">新一代AI大模型发布：技术突破与应用价值深度解析</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
    "fetched_at": "2026-12-17T10:42:56+00:00"
+  },
+  {
+   "id": "web-996-4a0b0da182",
+   "source_id": "news",
+   "source_name": "Baidu AI Cloud",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "国产AI大模型新突破：万亿参数级Pro版模型的技术演进与应用展望 - Baidu AI Cloud",
+   "summary": "国产AI大模型新突破：万亿参数级Pro版模型的技术演进与应用展望 &nbsp;&nbsp; Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1UEk0RzViRHhCSm9KOVIzRVl5VHdjdUZRcjJZaXl6V2x5ZDhiQUxzUEYwcTVoc3dNZTMwMFROdUJzdDlLUXVpZjEwVm5VOW5tdjhZT0l2cG1RcGM?oc=5",
+   "published_at": "2026-10-28T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1UEk0RzViRHhCSm9KOVIzRVl5VHdjdUZRcjJZaXl6V2x5ZDhiQUxzUEYwcTVoc3dNZTMwMFROdUJzdDlLUXVpZjEwVm5VOW5tdjhZT0l2cG1RcGM?oc=5\" target=\"_blank\">国产AI大模型新突破：万亿参数级Pro版模型的技术演进与应用展望</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
+   "fetched_at": "2026-12-25T11:15:48+00:00"
   }
  ]
 }

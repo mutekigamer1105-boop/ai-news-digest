@@ -11871,6 +11871,51 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lR3NoelhDMWp3MFJKZDJfRjBzZTRCalNTNk9VYVBhSzJMRV8wWWhLa2IwZDQ3RlRyTnhQWmFGd2RDR2dVWEtDN3Jwakp0T0RWZVJnZkt1YjFtQms?oc=5\" target=\"_blank\">AI大模型新标杆：DeepSeek-R1技术解析与生态实践</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
    "fetched_at": "2026-12-24T11:05:42+00:00"
+  },
+  {
+   "id": "web-674-189938d54d",
+   "source_id": "news",
+   "source_name": "GuruFocus",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "(NVDA) AI Startup Funding Talks: Perplexity, OpenAI and Anduril Valuations Climb - GuruFocus",
+   "summary": "(NVDA) AI Startup Funding Talks: Perplexity, OpenAI and Anduril Valuations Climb &nbsp;&nbsp; GuruFocus",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNem5icFd3OE1MNjU5eUFabEJ4VXVPMXJ5bUZaM2RjUFR1ODNHRzBYMXIyMmUzQ2lnME1zX3Fzd1V3RWNtV3RDeWplZkJxcV9zc0Y5bVVwazhLbGdkSDY0ZXg3WU5XNDNYVGVjMHBmVU9OeGQ4b3RsanB4UFpSRFhTS0JhV294enp0OVVvRml3LUZLODd3alZ2TVpYTE1ONXp1Mmg3SDNnSzBRVnBKU0cyNlMyZlpQdw?oc=5",
+   "published_at": "2026-12-09T10:49:32+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型",
+    "融资"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNem5icFd3OE1MNjU5eUFabEJ4VXVPMXJ5bUZaM2RjUFR1ODNHRzBYMXIyMmUzQ2lnME1zX3Fzd1V3RWNtV3RDeWplZkJxcV9zc0Y5bVVwazhLbGdkSDY0ZXg3WU5XNDNYVGVjMHBmVU9OeGQ4b3RsanB4UFpSRFhTS0JhV294enp0OVVvRml3LUZLODd3alZ2TVpYTE1ONXp1Mmg3SDNnSzBRVnBKU0cyNlMyZlpQdw?oc=5\" target=\"_blank\">(NVDA) AI Startup Funding Talks: Perplexity, OpenAI and Anduril Valuations Climb</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GuruFocus</font>",
+   "fetched_at": "2026-12-25T11:15:48+00:00"
+  },
+  {
+   "id": "web-987-f20c1be516",
+   "source_id": "news",
+   "source_name": "21财经",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "搜狐创始人张朝阳谈AI大模型，投资很大但商业回报有待验证 - 21财经",
+   "summary": "搜狐创始人张朝阳谈AI大模型，投资很大但商业回报有待验证 &nbsp;&nbsp; 21财经",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd2s4ZVJVOTFMVFA1UGk4NWVsdmgyeC1HdndhNURydUFMZktYZU5ObW1WQ05RX1JUUmp1a09zaXh6VWI2a3NGYnRrbDRUWkxNMjR3enBaNE4yTld4ZGRGcGpHX2R1RFo3eHRMdmJNTGpyUUEyOEVLMG9VYThxcFY0bF9lb19RSjZfd19NLWR1TQ?oc=5",
+   "published_at": "2026-12-09T09:42:08+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPd2s4ZVJVOTFMVFA1UGk4NWVsdmgyeC1HdndhNURydUFMZktYZU5ObW1WQ05RX1JUUmp1a09zaXh6VWI2a3NGYnRrbDRUWkxNMjR3enBaNE4yTld4ZGRGcGpHX2R1RFo3eHRMdmJNTGpyUUEyOEVLMG9VYThxcFY0bF9lb19RSjZfd19NLWR1TQ?oc=5\" target=\"_blank\">搜狐创始人张朝阳谈AI大模型，投资很大但商业回报有待验证</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">21财经</font>",
+   "fetched_at": "2026-12-25T11:15:48+00:00"
   }
  ]
 }

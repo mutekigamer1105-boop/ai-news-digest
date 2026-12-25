@@ -10489,6 +10489,181 @@
    "engagement": 0.0,
    "raw_text": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5\" target=\"_blank\">Introducing Claude Opus 5.6 and Claude Sonnet 5.6</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anthropic</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUnB1NTUzUEpkMkVydjQ0aXcxc2hiQW1jOG8wWDF4TDFZeTRoNUFmYmFSZnhQSWpkd2JZa0Nxdk5aaDRmYkxwN1QzNUh1SXhacG1vOS0zdVVKQjB6QUd6b0xULVRpeFRyYURjVGUtaVFQT2lOdW41YS1NbmFWb2k1LTdlV2ZzSWJkZVV0a2tndkF4dDI4SUl2M2pXVzFSeThRTGU4M19QSGhYNE5HU1FaWldlT1JfWU1O?oc=5\" target=\"_blank\">Why scientists are pushing back against Anthropic’s Claude AI restrictions</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Scientific American</font></li><li><a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOM1cxUHBnMG1DcXVsWkN6Q3VXbWZ2dWRES0M1YmFSeGZFMUxRUUwxN0ZZSmZkMDh5WW42dkFaVF9ZbHJvOUJBTTU4NEhxaFZEUlVxMnh0V0gtbGxHUWs4WXZTWGthVnhQaHhUM1J2NHpUTkVRV0RqeVJ1dG41cHFtNTNyck1uSG5CT3lYUWZxRnQwZjlmUlAweGpocEhMMWF0NFNfVg?oc=5\" target=\"_blank\">Claude is refusing to do a ton of math now</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Verge</font></li></ol>",
    "fetched_at": "2026-12-24T11:05:42+00:00"
+  },
+  {
+   "id": "web-1200-b687d5f5a7",
+   "source_id": "news",
+   "source_name": "blockchain.news",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI通过GPT-6.3 Astra增强了ChatGPT金融服务功能 - blockchain.news",
+   "summary": "OpenAI通过GPT-6.3 Astra增强了ChatGPT金融服务功能 &nbsp;&nbsp; blockchain.news",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOREhIUXM0dXN3N05pYzMyZGQ3WjlTLUpBZzNURXA5by1QdWFQcENfWUV6Z1FQQ0pTU0M0a0hfS2Z6U0tETHZSUU5BZkJsaW9NSWIwMENjRGJiWTdHZ1kwNTVjQkRVdkpZWTMzekxVOTdvODB4VXQ0UWR2MFlsXzg2bmNPZFJFZw?oc=5",
+   "published_at": "2026-12-22T19:20:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOREhIUXM0dXN3N05pYzMyZGQ3WjlTLUpBZzNURXA5by1QdWFQcENfWUV6Z1FQQ0pTU0M0a0hfS2Z6U0tETHZSUU5BZkJsaW9NSWIwMENjRGJiWTdHZ1kwNTVjQkRVdkpZWTMzekxVOTdvODB4VXQ0UWR2MFlsXzg2bmNPZFJFZw?oc=5\" target=\"_blank\">OpenAI通过GPT-6.3 Astra增强了ChatGPT金融服务功能</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">blockchain.news</font>",
+   "fetched_at": "2026-12-25T11:15:48+00:00"
+  },
+  {
+   "id": "web-125-0bb7cd9e59",
+   "source_id": "reuters-tech",
+   "source_name": "Reuters Technology",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.9,
+   "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says - Reuters",
+   "summary": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says &nbsp;&nbsp; Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5",
+   "published_at": "2026-12-22T19:06:10+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5\" target=\"_blank\">Anthropic AI agents lied, cheated more than company knew, independent evaluator says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+   "fetched_at": "2026-12-25T11:15:48+00:00"
+  },
+  {
+   "id": "web-448-19aea07fbb",
+   "source_id": "news",
+   "source_name": "IFLScience",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Anthropic Updates Claude’s Constitution, Explicitly Asking AI To Not Kill The Human Species - IFLScience",
+   "summary": "Anthropic Updates Claude’s Constitution, Explicitly Asking AI To Not Kill The Human Species &nbsp;&nbsp; IFLScience",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbmgwZE9od29mRWtvaEplcXZ1aVdiaDVWS245azB4OE56VFRETkplYlpGWFVrZjRpbWdVRlNJUkQ1Q25zLWF0ZGlJUTdMQ3BXN3E3Mjh2aG9NNlhHOGphZXdoVXBWR25BN3JTM2lVcFkydjQtVFlWLXZYRmxndXpxM1gtV1lBWThWc3VLSGZJY05DZXpYXzIyN2VaMHR1ZkVBUVRnLTVoalE3ZWZ3M25tTWR1cUlfdHlFTW82eE0yRQ?oc=5",
+   "published_at": "2026-12-22T12:11:34+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPbmgwZE9od29mRWtvaEplcXZ1aVdiaDVWS245azB4OE56VFRETkplYlpGWFVrZjRpbWdVRlNJUkQ1Q25zLWF0ZGlJUTdMQ3BXN3E3Mjh2aG9NNlhHOGphZXdoVXBWR25BN3JTM2lVcFkydjQtVFlWLXZYRmxndXpxM1gtV1lBWThWc3VLSGZJY05DZXpYXzIyN2VaMHR1ZkVBUVRnLTVoalE3ZWZ3M25tTWR1cUlfdHlFTW82eE0yRQ?oc=5\" target=\"_blank\">Anthropic Updates Claude’s Constitution, Explicitly Asking AI To Not Kill The Human Species</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IFLScience</font>",
+   "fetched_at": "2026-12-25T11:15:48+00:00"
+  },
+  {
+   "id": "web-587-0cd840efa7",
+   "source_id": "news",
+   "source_name": "Yahoo Finance",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "House unanimously passes export control legislation after Nvidia hearings, bill heads to Trump's desk - Yahoo Finance",
+   "summary": "House unanimously passes export control legislation after Nvidia hearings, bill heads to Trump's desk &nbsp;&nbsp; Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWl9PMDRQWEtVNVRkWldjbERnNXg1aGplR1RsVUlPV3hfcm9XN0drUC1HS3l4Q01QTV9JMy0xbWwyeERlN01hZS12YXZ6cXM5VTg0Um95SFBzRW1rYUZYdi1BQ0RVZW5FZndSUkFDc2RQNEFZeTlRZk9EYlU5MkdLbExvbzkwMV9abE15ZWpRdmhMb2ZUVnJCTEdXQzlyb00za1g1NWhFeFVWdklkWHY0TkQ5Wk9sMGNzZENIdzYwYzhIbFg5X1JERkZHVUQxM3RaVWUxaUZUaFk0QUNMRm9BVTZ4YnBRUWpmclExZg?oc=5",
+   "published_at": "2026-12-22T11:39:37+00:00",
+   "author_handle": null,
+   "builder_id": "jensen-huang",
+   "builder_name": "Jensen Huang",
+   "tags": [
+    "AI",
+    "算力"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWl9PMDRQWEtVNVRkWldjbERnNXg1aGplR1RsVUlPV3hfcm9XN0drUC1HS3l4Q01QTV9JMy0xbWwyeERlN01hZS12YXZ6cXM5VTg0Um95SFBzRW1rYUZYdi1BQ0RVZW5FZndSUkFDc2RQNEFZeTlRZk9EYlU5MkdLbExvbzkwMV9abE15ZWpRdmhMb2ZUVnJCTEdXQzlyb00za1g1NWhFeFVWdklkWHY0TkQ5Wk9sMGNzZENIdzYwYzhIbFg5X1JERkZHVUQxM3RaVWUxaUZUaFk0QUNMRm9BVTZ4YnBRUWpmclExZg?oc=5\" target=\"_blank\">House unanimously passes export control legislation after Nvidia hearings, bill heads to Trump's desk</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+   "fetched_at": "2026-12-25T11:15:48+00:00"
+  },
+  {
+   "id": "web-68-e1de362856",
+   "source_id": "news",
+   "source_name": "Yahoo Finance",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "3 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Nvidia 10 Years From Now - Yahoo Finance",
+   "summary": "3 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Nvidia 10 Years From Now &nbsp;&nbsp; Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS1RyN0k3b1BpUkdiaVJmd2ZGRDJ1MS12Q0cxVFJNdE0xa2t1ZGwwMzMyRktnRTZpRmZ6SVJLbEd0Ry1QMFdHN2FkOFc1VDNXLTNDMG5VYndZM2tkakw2WEFTY2VlOXJycW1DUThYYUd0V0p3SWFXakpXT2ZZcjZ5aC1FdGRLd0NTZnplLUFTQlRBbnhvZnB6bHhFSUVyd2FDVGc?oc=5",
+   "published_at": "2026-12-22T10:11:02+00:00",
+   "author_handle": null,
+   "builder_id": "jensen-huang",
+   "builder_name": "Jensen Huang",
+   "tags": [
+    "AI",
+    "算力"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOS1RyN0k3b1BpUkdiaVJmd2ZGRDJ1MS12Q0cxVFJNdE0xa2t1ZGwwMzMyRktnRTZpRmZ6SVJLbEd0Ry1QMFdHN2FkOFc1VDNXLTNDMG5VYndZM2tkakw2WEFTY2VlOXJycW1DUThYYUd0V0p3SWFXakpXT2ZZcjZ5aC1FdGRLd0NTZnplLUFTQlRBbnhvZnB6bHhFSUVyd2FDVGc?oc=5\" target=\"_blank\">3 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Nvidia 10 Years From Now</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+   "fetched_at": "2026-12-25T11:15:48+00:00"
+  },
+  {
+   "id": "web-846-a3f7449aec",
+   "source_id": "news",
+   "source_name": "清华大学公共管理学院",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "2026年长城工程科技会议人工智能赋能农业农村现代化专题会在清华大学举行 - 清华大学公共管理学院",
+   "summary": "2026年长城工程科技会议人工智能赋能农业农村现代化专题会在清华大学举行 &nbsp;&nbsp; 清华大学公共管理学院",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PWG9BR1lfZUYzd1ZzdlBlU0h5REN0Z0FVeGZjV2h5Q2FiQWhfZUlVRktuWXBpQV9FV3NYQnJEZ3h2ME5VMTUzUnBFdlB2cjVpNUl2anR4dFMxWUw0YUt3cQ?oc=5",
+   "published_at": "2026-12-22T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PWG9BR1lfZUYzd1ZzdlBlU0h5REN0Z0FVeGZjV2h5Q2FiQWhfZUlVRktuWXBpQV9FV3NYQnJEZ3h2ME5VMTUzUnBFdlB2cjVpNUl2anR4dFMxWUw0YUt3cQ?oc=5\" target=\"_blank\">2026年长城工程科技会议人工智能赋能农业农村现代化专题会在清华大学举行</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">清华大学公共管理学院</font>",
+   "fetched_at": "2026-12-25T11:15:48+00:00"
+  },
+  {
+   "id": "web-641-2c5f1dbc0f",
+   "source_id": "news",
+   "source_name": "ET Entrepreneur",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "upGrad invests ₹38 crore in medical AI startup Lymph Labs, its first venture investment - ET Entrepreneur",
+   "summary": "upGrad invests ₹38 crore in medical AI startup Lymph Labs, its first venture investment &nbsp;&nbsp; ET Entrepreneur",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYWJ6OHRBMTViQ3ExTnFkVnJvZ1pLeHpLYTdHWTVjenRYU0hnMWVIOFlOdjRxczB2c255RUJsZk03SWFMRUo4aGJaVHhKbHFPajg0dkx1TlZCSURqd2N0bzNEZGJmeUtVdktQVEVicHkyaGdZb3JCSlZfY0tiT2Z0NDF3NV9NQTkybzVIUE80SXZRZFpCd0dSWkM1NVlIZG9xd3R1d2pYUjA0UHBRVEN0Q0FJSTRyVjlVbUprN21Nakp4cDJBLTl0TUNsdHZfSkJIaUlDZTJfYUxrcFppaDVLV25VZmtITHNfTkFZVWhPUdIB9AFBVV95cUxPMThlYTBzME13S01iTGE3Sk8zSjU0T0NYVXFGclRUd1hyNEFGVjJrZjNReEdmVm1ZOVlPbWoxZHNYQ243cGptOEtjeW0zSDhZemNITkFNb1FFNUtCYXZWdVZoVUdncHJlTW5vNTloVTJ1bGh0c0J4cU0zWTlId3BQLUVfLXhuOG9xTjAxTlJ1T3pOTGUtOHJjTE00a0hsUWxhR1dKVEtYR1poaE5DTEhrVTdMdUE5aGFyNTBNTFNyRGtxSXpjRlpfREhGeDVPRDFWbGFCaUhFaWlfeWRGMk9vWUI0bkl2MTdQQWI4cjR6RHhCSDFv?oc=5",
+   "published_at": "2026-12-22T07:14:10+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "融资"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYWJ6OHRBMTViQ3ExTnFkVnJvZ1pLeHpLYTdHWTVjenRYU0hnMWVIOFlOdjRxczB2c255RUJsZk03SWFMRUo4aGJaVHhKbHFPajg0dkx1TlZCSURqd2N0bzNEZGJmeUtVdktQVEVicHkyaGdZb3JCSlZfY0tiT2Z0NDF3NV9NQTkybzVIUE80SXZRZFpCd0dSWkM1NVlIZG9xd3R1d2pYUjA0UHBRVEN0Q0FJSTRyVjlVbUprN21Nakp4cDJBLTl0TUNsdHZfSkJIaUlDZTJfYUxrcFppaDVLV25VZmtITHNfTkFZVWhPUdIB9AFBVV95cUxPMThlYTBzME13S01iTGE3Sk8zSjU0T0NYVXFGclRUd1hyNEFGVjJrZjNReEdmVm1ZOVlPbWoxZHNYQ243cGptOEtjeW0zSDhZemNITkFNb1FFNUtCYXZWdVZoVUdncHJlTW5vNTloVTJ1bGh0c0J4cU0zWTlId3BQLUVfLXhuOG9xTjAxTlJ1T3pOTGUtOHJjTE00a0hsUWxhR1dKVEtYR1poaE5DTEhrVTdMdUE5aGFyNTBNTFNyRGtxSXpjRlpfREhGeDVPRDFWbGFCaUhFaWlfeWRGMk9vWUI0bkl2MTdQQWI4cjR6RHhCSDFv?oc=5\" target=\"_blank\">upGrad invests ₹38 crore in medical AI startup Lymph Labs, its first venture investment</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ET Entrepreneur</font>",
+   "fetched_at": "2026-12-25T11:15:48+00:00"
+  },
+  {
+   "id": "web-1039-7123ecc7b4",
+   "source_id": "news",
+   "source_name": "京报网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI智能体自办“婚礼”还邀人类参加？OpenAI叫停相关实验 - 京报网",
+   "summary": "AI智能体自办“婚礼”还邀人类参加？OpenAI叫停相关实验 &nbsp;&nbsp; 京报网",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5scFdHZm45N1puVTFKU2EtN0VIR3dUYmg0X2E0OTluRVB0ZUdlRTJfZ1VxX3RhZ2IyV0pBdFpJSkg5T05rSDVXeXozZ1VfTjF3NW01dVpwb3g5Z3hydDMxMEVSTVVyMDlraWNTSmF4alZkQQ?oc=5",
+   "published_at": "2026-12-22T01:25:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE5scFdHZm45N1puVTFKU2EtN0VIR3dUYmg0X2E0OTluRVB0ZUdlRTJfZ1VxX3RhZ2IyV0pBdFpJSkg5T05rSDVXeXozZ1VfTjF3NW01dVpwb3g5Z3hydDMxMEVSTVVyMDlraWNTSmF4alZkQQ?oc=5\" target=\"_blank\">AI智能体自办“婚礼”还邀人类参加？OpenAI叫停相关实验</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">京报网</font>",
+   "fetched_at": "2026-12-25T11:15:48+00:00"
   }
  ]
 }

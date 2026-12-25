@@ -20,6 +20,27 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LeXh2UWs4b3V3WkhsTkhEOVVWeVA3NjlIN1JOSWJQQ3VONnIzUW1LSmhRaEt3QVMyRFZvZEo0aVpIV1JYRzk2X2llUjdwS09EUmhiX2VmVmYzc3lQdW5TSVhHU3U?oc=5\" target=\"_blank\">Teaching Claude why</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anthropic</font>",
    "fetched_at": "2026-09-09T04:05:31+00:00"
+  },
+  {
+   "id": "web-1175-bbca2b41fd",
+   "source_id": "news",
+   "source_name": "雷科技",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "语音一夜成AI圈香饽饽：GPT-RT2上线，奥特曼说爱打字的是老登？ - 雷科技",
+   "summary": "语音一夜成AI圈香饽饽：GPT-RT2上线，奥特曼说爱打字的是老登？ &nbsp;&nbsp; 雷科技",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92aHUwUWRKVlBOU3BYWUI2RDg2ZkVOWll2WnBUNDJubTJySkVBakd3NHlVbkhOS0RoYnhTMVRjSHd4UDNVRDA0dXpqTDg4UQ?oc=5",
+   "published_at": "2026-05-08T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE92aHUwUWRKVlBOU3BYWUI2RDg2ZkVOWll2WnBUNDJubTJySkVBakd3NHlVbkhOS0RoYnhTMVRjSHd4UDNVRDA0dXpqTDg4UQ?oc=5\" target=\"_blank\">语音一夜成AI圈香饽饽：GPT-RT2上线，奥特曼说爱打字的是老登？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">雷科技</font>",
+   "fetched_at": "2026-12-25T11:15:48+00:00"
   }
  ]
 }
