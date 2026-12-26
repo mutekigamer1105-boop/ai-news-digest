@@ -7346,6 +7346,52 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GNEdfVDVDc2hVWHZ1dGoweC16VHVrZVlCRG9SWWRZeHJZRWdHNThrMWFuSTZzR05QZ0tWSGNrT1FUNlBHNks0ejA5ZmhmWTRVOHRZcVM5ZUpxNHVGQWRZ?oc=5\" target=\"_blank\">AI智能体从概念到落地：五级演进、核心机制与产业实践指南</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
    "fetched_at": "2026-12-24T11:05:42+00:00"
+  },
+  {
+   "id": "web-601-5dadba4749",
+   "source_id": "news",
+   "source_name": "Inc.com",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Lawmakers Push a Novel High-Tech Fix to Keep Nvidia’s AI Chips Out of China - Inc.com",
+   "summary": "Lawmakers Push a Novel High-Tech Fix to Keep Nvidia’s AI Chips Out of China &nbsp;&nbsp; Inc.com",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcEVHdU5xNTJhcldqOXBkN3VtMWRENDFCLWNGNGhnb3JDRUtqeGtXREpTSTdmU0FqS3YzSVIwaEhlNGQ4WXVDd01jaHJacXN4SGtjUXdlS3VJaWxwXzRYemVVZXBDNC1ReC1CSTBOR2cwVm1KTnV5dXFOYlJlNGxhbmQ3eHJ3MXNDaFBXelZBb1ZsN1BJd1Fyc1JNZS05UEtHenBod0tyWUFQbWZSRzdWNmNKM1hWXzA?oc=5",
+   "published_at": "2026-12-13T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "jensen-huang",
+   "builder_name": "Jensen Huang",
+   "tags": [
+    "AI",
+    "算力"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQcEVHdU5xNTJhcldqOXBkN3VtMWRENDFCLWNGNGhnb3JDRUtqeGtXREpTSTdmU0FqS3YzSVIwaEhlNGQ4WXVDd01jaHJacXN4SGtjUXdlS3VJaWxwXzRYemVVZXBDNC1ReC1CSTBOR2cwVm1KTnV5dXFOYlJlNGxhbmQ3eHJ3MXNDaFBXelZBb1ZsN1BJd1Fyc1JNZS05UEtHenBod0tyWUFQbWZSRzdWNmNKM1hWXzA?oc=5\" target=\"_blank\">Lawmakers Push a Novel High-Tech Fix to Keep Nvidia’s AI Chips Out of China</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Inc.com</font>",
+   "fetched_at": "2026-12-26T10:45:18+00:00"
+  },
+  {
+   "id": "web-977-b6a778d20a",
+   "source_id": "news",
+   "source_name": "Baidu AI Cloud",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI大模型算力竞赛：从生成式到智能体，计算架构如何应对千倍需求跃迁 - Baidu AI Cloud",
+   "summary": "AI大模型算力竞赛：从生成式到智能体，计算架构如何应对千倍需求跃迁 &nbsp;&nbsp; Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LYml1TEtBVEM0bUJpXzdGdjAwUzI3S1MxdnM3S3oyTVZIQU1OUlJaeUV6cjVfXy01ZmJRVEVpOEJQdklpX2dFUm5pY05lMzc0UGp2dlhrTU5nMGs?oc=5",
+   "published_at": "2026-12-13T03:10:48+00:00",
+   "author_handle": null,
+   "builder_id": "jensen-huang",
+   "builder_name": "Jensen Huang",
+   "tags": [
+    "AI",
+    "算力",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LYml1TEtBVEM0bUJpXzdGdjAwUzI3S1MxdnM3S3oyTVZIQU1OUlJaeUV6cjVfXy01ZmJRVEVpOEJQdklpX2dFUm5pY05lMzc0UGp2dlhrTU5nMGs?oc=5\" target=\"_blank\">AI大模型算力竞赛：从生成式到智能体，计算架构如何应对千倍需求跃迁</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
+   "fetched_at": "2026-12-26T10:45:18+00:00"
   }
  ]
 }

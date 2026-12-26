@@ -6381,6 +6381,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BUnFPcG1iR1oxSDQ3TVpwMnVwOW45d0R1WHFoMUNMa1pFUWlXTHlGZWlNa3dHUlJFYmJlc0ppb0R3LTJMM2ZRTFhpMzJhb0F1VUw3aTRsSENObnNxOUY0?oc=5\" target=\"_blank\">AI智能体五级演进：从对话到自主行动，重塑自动化工作流</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
    "fetched_at": "2026-12-25T11:15:48+00:00"
+  },
+  {
+   "id": "web-970-b0bfd082b7",
+   "source_id": "news",
+   "source_name": "Baidu AI Cloud",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI大模型教育场景应用指南：学生认证与聚合平台使用实践 - Baidu AI Cloud",
+   "summary": "AI大模型教育场景应用指南：学生认证与聚合平台使用实践 &nbsp;&nbsp; Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5McWRXOXZtNUN5MFVXTDAwSW4tZjBVWUE2QlFDVWI5Z0tuRXUzYVBOck51Z1ltWlVxNGlCYVUzYW1hU05Dd0QxTEpFYWx1cld6VGpVZVBmUXZGMG8?oc=5",
+   "published_at": "2026-12-12T21:26:16+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5McWRXOXZtNUN5MFVXTDAwSW4tZjBVWUE2QlFDVWI5Z0tuRXUzYVBOck51Z1ltWlVxNGlCYVUzYW1hU05Dd0QxTEpFYWx1cld6VGpVZVBmUXZGMG8?oc=5\" target=\"_blank\">AI大模型教育场景应用指南：学生认证与聚合平台使用实践</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
+   "fetched_at": "2026-12-26T10:45:18+00:00"
   }
  ]
 }

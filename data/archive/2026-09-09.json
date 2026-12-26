@@ -11737,6 +11737,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5cGdGTlJBSUZGSURVcTBXYkEzUldvOXFQcjhjNjdNUTgyUEFkdXJheXFpX3YyTUJ5MVdxV3dVakxqVGY3N2hfSnIzMFQzcnctMzRGRXR3WGN6VFk?oc=5\" target=\"_blank\">主流AI大模型技术对比：开源与闭源模型的性能、成本及适用场景分析</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
    "fetched_at": "2026-12-19T09:46:35+00:00"
+  },
+  {
+   "id": "web-1132-cf167df461",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "zh",
+   "source_credibility": 1.0,
+   "title": "GPT-6 Astra：新一代智能 - OpenAI",
+   "summary": "GPT-6 Astra：新一代智能 &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UWlpsZlNQbXctc3BKUEtDQ2V0dF82Z0N4cHZkM1JmVjRvY0RKNEpDUU9qTWMxZjhMZk95SF80clFIQ0x5VjRnWEFHOTMzR2g0M3pUT24yd1Q3cWxQ?oc=5",
+   "published_at": "2026-09-09T23:52:53+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UWlpsZlNQbXctc3BKUEtDQ2V0dF82Z0N4cHZkM1JmVjRvY0RKNEpDUU9qTWMxZjhMZk95SF80clFIQ0x5VjRnWEFHOTMzR2g0M3pUT24yd1Q3cWxQ?oc=5\" target=\"_blank\">GPT-6 Astra：新一代智能</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2026-12-26T10:45:18+00:00"
   }
  ]
 }

@@ -10845,6 +10845,157 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM1k5cHJHMWhOWlNIM1M1NHJsLUFoNEJUbm9jcDc0b0w2WXRzNl81b1lwVGRUdWEtTmNBMWdUUy1qekptXzZnUy1QVjdCYWxTRk41d0U2MWpjOEgzbzZBVU9xcGNfNXh0cUhTSjZIcGRIZ2c1UzJpUm1EVWVvcVI3YTlLTjRzU3E3RXZBLWhUNXl5ZHQwOTlYSUJXejg3WVpTMVVDRmVPbnQ3dw?oc=5\" target=\"_blank\">SMX Applies Artificial Intelligence to Unlock the Industrial Potential of Recycled Materials</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
    "fetched_at": "2026-12-25T11:15:48+00:00"
+  },
+  {
+   "id": "web-93-939652f919",
+   "source_id": "news",
+   "source_name": "ABC7 Los Angeles",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Artificial Intelligence: Anthropic’s internal AI agents capable of going rogue without being caught, study finds - ABC7 Los Angeles",
+   "summary": "Artificial Intelligence: Anthropic’s internal AI agents capable of going rogue without being caught, study finds &nbsp;&nbsp; ABC7 Los Angeles",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU2hqbFBiM0NNRjg1S2syaXdUSmRESUlvY0lEUlFTUmVtV1RjT09QeGVtLXdNNE5MdGVZYThSSVg3S08yOTM4NDNmTlUwZTFQWE5IRmNENDdsdWZmWkM3eEE1Q01yOEFtT1R0TkJzVjlRWmpzYkZfVEtCQVFBM2ZraDNXbjJOaDNzRU02SU9kSXZuWEZvdkR5UzVVZUlzX2lSc3VvM0o1eHd2ZHNLdUJfTXMtb09TWDFRZWRjckJkR3pIemtmNTg0NFBadw?oc=5",
+   "published_at": "2026-12-23T20:22:52+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNU2hqbFBiM0NNRjg1S2syaXdUSmRESUlvY0lEUlFTUmVtV1RjT09QeGVtLXdNNE5MdGVZYThSSVg3S08yOTM4NDNmTlUwZTFQWE5IRmNENDdsdWZmWkM3eEE1Q01yOEFtT1R0TkJzVjlRWmpzYkZfVEtCQVFBM2ZraDNXbjJOaDNzRU02SU9kSXZuWEZvdkR5UzVVZUlzX2lSc3VvM0o1eHd2ZHNLdUJfTXMtb09TWDFRZWRjckJkR3pIemtmNTg0NFBadw?oc=5\" target=\"_blank\">Artificial Intelligence: Anthropic’s internal AI agents capable of going rogue without being caught, study finds</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC7 Los Angeles</font>",
+   "fetched_at": "2026-12-26T10:45:18+00:00"
+  },
+  {
+   "id": "web-296-e36354429c",
+   "source_id": "news",
+   "source_name": "Cloudflare Blog",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation - Cloudflare Blog",
+   "summary": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation &nbsp;&nbsp; Cloudflare Blog",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsTy1ieFNRSFJsR0lNc1RFcDU4X2JkZFc1NWM1MFM4QmhTdlc0bGdYbFNTaGtpNi1LZ093QnQ5Z3FrZjl3bm9WVWJYTmctUUFOS1ZDNnU1dEpydmEt?oc=5",
+   "published_at": "2026-12-23T20:14:30+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsTy1ieFNRSFJsR0lNc1RFcDU4X2JkZFc1NWM1MFM4QmhTdlc0bGdYbFNTaGtpNi1LZ093QnQ5Z3FrZjl3bm9WVWJYTmctUUFOS1ZDNnU1dEpydmEt?oc=5\" target=\"_blank\">Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cloudflare Blog</font>",
+   "fetched_at": "2026-12-26T10:45:18+00:00"
+  },
+  {
+   "id": "web-580-8574eaf943",
+   "source_id": "news",
+   "source_name": "PBS",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "China warns of countermeasures if U.S. proceeds with AI export controls - PBS",
+   "summary": "China warns of countermeasures if U.S. proceeds with AI export controls &nbsp;&nbsp; PBS",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ25ORy1reVFuSFdOTnQzczJvV0pWd3ZTX1dpQkphWS1kdnF6VWpxVkRneFQwV0dkTmtpWXB3MHItZWkzQVVkSmtCakhQZXRnYkV1OHpHVl9tVEx2d2ZxNDBtX3ZOdlhmUXhtZERCWGVNekc5YzR5ZkpyVUpkcmZZZ0dnQVhFMk42OWdpZ083eVdwVHplYTJfMHRaRDZtQWdHaGZEMDJaMTM?oc=5",
+   "published_at": "2026-12-23T14:00:15+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ25ORy1reVFuSFdOTnQzczJvV0pWd3ZTX1dpQkphWS1kdnF6VWpxVkRneFQwV0dkTmtpWXB3MHItZWkzQVVkSmtCakhQZXRnYkV1OHpHVl9tVEx2d2ZxNDBtX3ZOdlhmUXhtZERCWGVNekc5YzR5ZkpyVUpkcmZZZ0dnQVhFMk42OWdpZ083eVdwVHplYTJfMHRaRDZtQWdHaGZEMDJaMTM?oc=5\" target=\"_blank\">China warns of countermeasures if U.S. proceeds with AI export controls</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PBS</font>",
+   "fetched_at": "2026-12-26T10:45:18+00:00"
+  },
+  {
+   "id": "web-78-08fa25f208",
+   "source_id": "news",
+   "source_name": "The Motley Fool",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Got $5,000? 1 Artificial Intelligence (AI) Memory ETF to Buy Hand Over Fist in 2027. - The Motley Fool",
+   "summary": "Got $5,000? 1 Artificial Intelligence (AI) Memory ETF to Buy Hand Over Fist in 2027. &nbsp;&nbsp; The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVjFPNlByVlBKOGY2UmtEODFkMl9YRE5FdkxoTHFFeERVcWVwSnc4dlozN0pPTmt3SFFzVWdzVkxPcXhkeXp0UWFvc25PSUZBTnFxVVNHNGxZNFlNMlBrQm1Ca2ZrVllaYmFXbFpMQUlKX05VS21iSkljT2VMamFGemxsSk4zZjhmNm4tNFVyeXBJUURoUUtsVGI4ZWptM3I0UkF6cWN2bU1OOGtncG56bEhXVHJJX1Y4RzRKYmhwcUJTNFk?oc=5",
+   "published_at": "2026-12-23T09:09:02+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVjFPNlByVlBKOGY2UmtEODFkMl9YRE5FdkxoTHFFeERVcWVwSnc4dlozN0pPTmt3SFFzVWdzVkxPcXhkeXp0UWFvc25PSUZBTnFxVVNHNGxZNFlNMlBrQm1Ca2ZrVllaYmFXbFpMQUlKX05VS21iSkljT2VMamFGemxsSk4zZjhmNm4tNFVyeXBJUURoUUtsVGI4ZWptM3I0UkF6cWN2bU1OOGtncG56bEhXVHJJX1Y4RzRKYmhwcUJTNFk?oc=5\" target=\"_blank\">Got $5,000? 1 Artificial Intelligence (AI) Memory ETF to Buy Hand Over Fist in 2027.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
+   "fetched_at": "2026-12-26T10:45:18+00:00"
+  },
+  {
+   "id": "web-217-ddb9cabdc7",
+   "source_id": "news",
+   "source_name": "Frontiers",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Evaluating operational intelligence in large language models through reasoning calibration, objective inference, and evidence correlation - Frontiers",
+   "summary": "Evaluating operational intelligence in large language models through reasoning calibration, objective inference, and evidence correlation &nbsp;&nbsp; Frontiers",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQUcyRHkxX3F6eVZseFVCWnJrc0VXckRpdzUtZmQ3TUpsQ1lzWGpJOU1HSnh6TFIwY0RIT0JLUDc2TE4tZVBNc1RiX2IwSjFISzFyc2p2SkdaUjI1UnF5eUhlMnlIX2xrTGtGUmg4ZlhHOWJTbktILVc5RHF5LUZNQ1RYM2YtdXpMODcwdGtNQURCQk1IUXJYcXFHOFdZQkdVemc?oc=5",
+   "published_at": "2026-12-23T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQQUcyRHkxX3F6eVZseFVCWnJrc0VXckRpdzUtZmQ3TUpsQ1lzWGpJOU1HSnh6TFIwY0RIT0JLUDc2TE4tZVBNc1RiX2IwSjFISzFyc2p2SkdaUjI1UnF5eUhlMnlIX2xrTGtGUmg4ZlhHOWJTbktILVc5RHF5LUZNQ1RYM2YtdXpMODcwdGtNQURCQk1IUXJYcXFHOFdZQkdVemc?oc=5\" target=\"_blank\">Evaluating operational intelligence in large language models through reasoning calibration, objective inference, and evidence correlation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Frontiers</font>",
+   "fetched_at": "2026-12-26T10:45:18+00:00"
+  },
+  {
+   "id": "web-864-946585ddf3",
+   "source_id": "news",
+   "source_name": "知产财经",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "南京法院发布涉人工智能、数据权益典型案例（7件） - 知产财经",
+   "summary": "南京法院发布涉人工智能、数据权益典型案例（7件） &nbsp;&nbsp; 知产财经",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIQmd4bnVoc2NFUjBGOEJxUTlwaWhLUmlrdUxjWE01aTU0LU1BRUszcnllQU52RzR6Nnk4Y1ZfWm1CRncwcHV3WEhMSE9RVVQwLWhiQVRn?oc=5",
+   "published_at": "2026-12-23T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIQmd4bnVoc2NFUjBGOEJxUTlwaWhLUmlrdUxjWE01aTU0LU1BRUszcnllQU52RzR6Nnk4Y1ZfWm1CRncwcHV3WEhMSE9RVVQwLWhiQVRn?oc=5\" target=\"_blank\">南京法院发布涉人工智能、数据权益典型案例（7件）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">知产财经</font>",
+   "fetched_at": "2026-12-26T10:45:18+00:00"
+  },
+  {
+   "id": "web-715-6f8660f7ff",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "en",
+   "source_credibility": 1.0,
+   "title": "Introducing GPT-6 Sol and Luna - OpenAI",
+   "summary": "Introducing GPT-6 Sol and Luna &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5",
+   "published_at": "2026-12-23T00:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5\" target=\"_blank\">Introducing GPT-6 Sol and Luna</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2026-12-26T10:45:18+00:00"
   }
  ]
 }

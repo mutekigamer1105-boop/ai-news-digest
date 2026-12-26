@@ -11481,6 +11481,71 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE4tNk5ETkx4ampGdWtoNGQycTEzQnVhN1FlaEpzNFpNVXFJMWNiT08wYzhmYi1USFFKdlhCTG5GbS0xcEVPRFJTaEliR2xQWFp0UnpIQ2xMMHFzTGRvVkhZS1R3eXJSRkVNUUgyMDBpSXRBLWVfM3c?oc=5\" target=\"_blank\">让人始终参与其中：衡量人类对智能体参与的 AI 研究的监督程度</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
    "fetched_at": "2026-12-24T11:05:42+00:00"
+  },
+  {
+   "id": "web-555-21bbcd14be",
+   "source_id": "cnbc-tech",
+   "source_name": "CNBC Tech",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.85,
+   "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show - CNBC",
+   "summary": "Nvidia is making AI cloud providers police their customers’ customers, documents show &nbsp;&nbsp; CNBC",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40WlFKVEN5WHdwWTZmNm9aNnlqSF83WVlCUzJ5OWd0SGNvdWlfOUNQMmpqdDF0aVBIb2dkRmVld0xTSXYyVVM0Y3RvczkxUFM1b2tPbjNzbEoxc0c5ZllqenU1TXFLVU1GU0MxeGFuM2M?oc=5",
+   "published_at": "2026-12-18T13:21:41+00:00",
+   "author_handle": null,
+   "builder_id": "jensen-huang",
+   "builder_name": "Jensen Huang",
+   "tags": [
+    "AI",
+    "算力"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE40WlFKVEN5WHdwWTZmNm9aNnlqSF83WVlCUzJ5OWd0SGNvdWlfOUNQMmpqdDF0aVBIb2dkRmVld0xTSXYyVVM0Y3RvczkxUFM1b2tPbjNzbEoxc0c5ZllqenU1TXFLVU1GU0MxeGFuM2M?oc=5\" target=\"_blank\">Nvidia is making AI cloud providers police their customers’ customers, documents show</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+   "fetched_at": "2026-12-26T10:45:18+00:00"
+  },
+  {
+   "id": "web-206-74e5f65b4b",
+   "source_id": "anthropic",
+   "source_name": "Anthropic",
+   "source_type": "official",
+   "source_lang": "en",
+   "source_credibility": 1.0,
+   "title": "Expanding our safeguards on AI research - Anthropic",
+   "summary": "Expanding our safeguards on AI research &nbsp;&nbsp; Anthropic",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+   "published_at": "2026-12-18T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5\" target=\"_blank\">Expanding our safeguards on AI research</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anthropic</font>",
+   "fetched_at": "2026-12-26T10:45:18+00:00"
+  },
+  {
+   "id": "web-349-a8cfdd2080",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "en",
+   "source_credibility": 1.0,
+   "title": "Introducing GPT-Live-1.2 with full-duplex video - OpenAI",
+   "summary": "Introducing GPT-Live-1.2 with full-duplex video &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5",
+   "published_at": "2026-12-18T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5\" target=\"_blank\">Introducing GPT-Live-1.2 with full-duplex video</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2026-12-26T10:45:18+00:00"
   }
  ]
 }

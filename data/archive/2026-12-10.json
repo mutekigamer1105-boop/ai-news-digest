@@ -9104,6 +9104,27 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iZVpCNEFXMDBoSm9SOVlVUzZnckRrckI4SGNqQlVrZmphSVJVak1UQjY5aTRwWFdlenFWM2JhbmdnRTF3aW92RnZoX2VldjdRX1lnRVVJZ1VlYzQ?oc=5\" target=\"_blank\">2026年国内AI大模型聚合平台使用指南：多模态模型高效访问实践</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
    "fetched_at": "2026-12-24T11:05:42+00:00"
+  },
+  {
+   "id": "web-97-4b611c073b",
+   "source_id": "news",
+   "source_name": "BBC",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "The AI 'hackpocalypse' is coming for you - here's how to get ready - BBC",
+   "summary": "The AI 'hackpocalypse' is coming for you - here's how to get ready &nbsp;&nbsp; BBC",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTmpfZjRLcWF5RHItTVhTWmtqTHFpeGhtbkFpRGt3bTFwbk5RTnl1VHBWTjJPeHVvdkpNY3A1WlQ4QUZ4RkUxUENIczJ0LTI4YWRCTnE0TXNXbDNRRkdVUlNVaVV4Q3BndXJxcXRrVDBjYUwxSzRSWVl6TGpiMUtlSFpIUkVnblczS09qX1ZZVk5zdEtWZzJoWTFOZ0xvdw?oc=5",
+   "published_at": "2026-12-10T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNTmpfZjRLcWF5RHItTVhTWmtqTHFpeGhtbkFpRGt3bTFwbk5RTnl1VHBWTjJPeHVvdkpNY3A1WlQ4QUZ4RkUxUENIczJ0LTI4YWRCTnE0TXNXbDNRRkdVUlNVaVV4Q3BndXJxcXRrVDBjYUwxSzRSWVl6TGpiMUtlSFpIUkVnblczS09qX1ZZVk5zdEtWZzJoWTFOZ0xvdw?oc=5\" target=\"_blank\">The AI 'hackpocalypse' is coming for you - here's how to get ready</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
+   "fetched_at": "2026-12-26T10:45:18+00:00"
   }
  ]
 }

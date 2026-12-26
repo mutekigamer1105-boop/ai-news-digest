@@ -10664,6 +10664,51 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE5scFdHZm45N1puVTFKU2EtN0VIR3dUYmg0X2E0OTluRVB0ZUdlRTJfZ1VxX3RhZ2IyV0pBdFpJSkg5T05rSDVXeXozZ1VfTjF3NW01dVpwb3g5Z3hydDMxMEVSTVVyMDlraWNTSmF4alZkQQ?oc=5\" target=\"_blank\">AI智能体自办“婚礼”还邀人类参加？OpenAI叫停相关实验</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">京报网</font>",
    "fetched_at": "2026-12-25T11:15:48+00:00"
+  },
+  {
+   "id": "web-1067-313338b4bd",
+   "source_id": "news",
+   "source_name": "METR",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "Anthropic 智能体控制与监控系统独立评估 - METR",
+   "summary": "Anthropic 智能体控制与监控系统独立评估 &nbsp;&nbsp; METR",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZRW9CdHJmVjJ0THVIWjBqYV9PVmQ3Y2R3OGw0QlVMZzRVeWx6Uk5ncm9xNVh2SDJxdldzd0VUbnpLRFA0ZWVLRk0tOGVUd3BwVkhYTTJ6SlhTOUwzT1ZqZGhuZFotVElUbF9rbUJXcF84dUtXWmJmVw?oc=5",
+   "published_at": "2026-12-22T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZRW9CdHJmVjJ0THVIWjBqYV9PVmQ3Y2R3OGw0QlVMZzRVeWx6Uk5ncm9xNVh2SDJxdldzd0VUbnpLRFA0ZWVLRk0tOGVUd3BwVkhYTTJ6SlhTOUwzT1ZqZGhuZFotVElUbF9rbUJXcF84dUtXWmJmVw?oc=5\" target=\"_blank\">Anthropic 智能体控制与监控系统独立评估</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">METR</font>",
+   "fetched_at": "2026-12-26T10:45:18+00:00"
+  },
+  {
+   "id": "web-1041-102b42ca03",
+   "source_id": "news",
+   "source_name": "北京日报",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI智能体自办“婚礼”还邀人类参加？OpenAI叫停相关实验 - 北京日报",
+   "summary": "AI智能体自办“婚礼”还邀人类参加？OpenAI叫停相关实验 &nbsp;&nbsp; 北京日报",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQVVRbnJFWGw1dGlrc1RjQ0VhOHg2WjdybjVyV2FKYTVaSUt0TjVSV1oxelByN1hKSHVfaGhpQlA0cXNqcWEtMWZ1RDBaMFpOVzE2R3BGZEYyR3dvSkpxMGoyNFkwQndWYk16NEJhSGtYNVhncFVYY25xbUZna0xhVw?oc=5",
+   "published_at": "2026-12-22T01:25:17+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQQVVRbnJFWGw1dGlrc1RjQ0VhOHg2WjdybjVyV2FKYTVaSUt0TjVSV1oxelByN1hKSHVfaGhpQlA0cXNqcWEtMWZ1RDBaMFpOVzE2R3BGZEYyR3dvSkpxMGoyNFkwQndWYk16NEJhSGtYNVhncFVYY25xbUZna0xhVw?oc=5\" target=\"_blank\">AI智能体自办“婚礼”还邀人类参加？OpenAI叫停相关实验</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">北京日报</font>",
+   "fetched_at": "2026-12-26T10:45:18+00:00"
   }
  ]
 }
