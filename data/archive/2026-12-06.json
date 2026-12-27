@@ -5568,6 +5568,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOR2taUVBMel9CbVZmOWI5c3drU0lHdXVEZHhfSkdraTZPV0licGdabDZBWmtDUklCbXgtN2NCeFJXSU9OQ1Z6eklSV1E0cmNvaHg2MDJBbzR2Y3g2ZjJibER2c20zMmxyczJQMEdmeEhIUVpZazlfY0VnZDZJa0NOT3dBVDM3TEthb3pIcHRLeWNJelQzcVB1djRGYkwxOXdsV2lIeWU3MXhWUGF3YlJveFhzNzM3bEYwSzY1a0ZtLVh4WmhxUDNkSE9sREdQdw?oc=5\" target=\"_blank\">人工智能是否存在泡沫？通过 5个思路寻找答案| 摩根大通私人银行亚洲</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">J.P. Morgan Private Bank</font>",
    "fetched_at": "2026-12-09T17:31:34+00:00"
+  },
+  {
+   "id": "web-1047-e4052b3b49",
+   "source_id": "news",
+   "source_name": "美国之音",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "Anthropic、OpenAI再发声明，将提前将系统迁移到后量子加密 - 美国之音",
+   "summary": "Anthropic、OpenAI再发声明，将提前将系统迁移到后量子加密 &nbsp;&nbsp; 美国之音",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQR25HTkdEbnpGWUc2b2J2LU9wYmQzLWY4d0FpNE5QN283RHZ1eGNNbndnZlBwUnFXYWtITTRuNE1TbnZjLWVNS1dOUXYybkpnbXd0aUdlQVduUUhtRkpSblZldDhQT1dMdVRIenNsNDk0M3pab0Z2WVpHWkdlX0xKbmFLdmZPZXFkbW9ZSE50bzVzV1lUUXBtZ0t5WXBiYjQ4amxxcWtKOFVxVGdDcW5lRjlITGJKYVVBZGFSYmc5UWl0dDVwbEdyZl8teDFSeXl5TXRGYnhkQdIB2gFBVV95cUxPRTh2Yko1YVJXSEJmUy1uUGlXUnQySURORTZLZXZzdEVnZnF6SEtZSDdKekZEUEs2c0pmT2Z3TG9xdUhVOXNxQnFKaDEzd0RkZW9SRV9SdjdZYlpHbXdlbkFScEFjOVJ4VU5ZMHU5bkhCZHUxOS1veXpyMmFlbDQ0SmVzOVdVbkdaWmJ6a2JUblVGTUJOY0JGWnhsUWtKVV9xd0Utb21lOFE3MlZWbXcxMVk0Si1xRlF5c0FSbU9SWjYzYjVlUTZsd0FWWmY5MEl0cjJsTUs4X0tZUQ?oc=5",
+   "published_at": "2026-12-06T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQR25HTkdEbnpGWUc2b2J2LU9wYmQzLWY4d0FpNE5QN283RHZ1eGNNbndnZlBwUnFXYWtITTRuNE1TbnZjLWVNS1dOUXYybkpnbXd0aUdlQVduUUhtRkpSblZldDhQT1dMdVRIenNsNDk0M3pab0Z2WVpHWkdlX0xKbmFLdmZPZXFkbW9ZSE50bzVzV1lUUXBtZ0t5WXBiYjQ4amxxcWtKOFVxVGdDcW5lRjlITGJKYVVBZGFSYmc5UWl0dDVwbEdyZl8teDFSeXl5TXRGYnhkQdIB2gFBVV95cUxPRTh2Yko1YVJXSEJmUy1uUGlXUnQySURORTZLZXZzdEVnZnF6SEtZSDdKekZEUEs2c0pmT2Z3TG9xdUhVOXNxQnFKaDEzd0RkZW9SRV9SdjdZYlpHbXdlbkFScEFjOVJ4VU5ZMHU5bkhCZHUxOS1veXpyMmFlbDQ0SmVzOVdVbkdaWmJ6a2JUblVGTUJOY0JGWnhsUWtKVV9xd0Utb21lOFE3MlZWbXcxMVk0Si1xRlF5c0FSbU9SWjYzYjVlUTZsd0FWWmY5MEl0cjJsTUs4X0tZUQ?oc=5\" target=\"_blank\">Anthropic、OpenAI再发声明，将提前将系统迁移到后量子加密</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">美国之音</font>",
+   "fetched_at": "2026-12-27T10:52:02+00:00"
   }
  ]
 }

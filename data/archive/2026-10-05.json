@@ -9415,6 +9415,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOeHhSUjJaWkMwRndsUHM4bXNJdElwTEhtUkVVX1l3OWJYRnFEdUhUVjR1VjhmenoxemM5OVZJTXpPQ3lVeGtEeERZWkxWN1lJQnJQdHZaVFpSXzdaVkJCN0xlODBTeU0yMTV3YWk5OU9pOUp2b1JiMmFUbFpsYXlMaDI2dFE?oc=5\" target=\"_blank\">Arlington maritime startup raises $140M in Series B funding</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Virginia Business</font>",
    "fetched_at": "2026-10-22T09:03:22+00:00"
+  },
+  {
+   "id": "web-887-a8f174ab14",
+   "source_id": "news",
+   "source_name": "东方财富",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "中国AI大模型调用量连续二十三周领跑：匿名模型“太空兔”冲上榜首，环比增长179%！DeepSeek V4 Flash预览版跌出榜单 - 东方财富",
+   "summary": "中国AI大模型调用量连续二十三周领跑：匿名模型“太空兔”冲上榜首，环比增长179%！DeepSeek V4 Flash预览版跌出榜单 &nbsp;&nbsp; 东方财富",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XVXVHYjRNanV2R2pNb0gzZjJ4Y2Z6UmxfVnlVd05sVWUtckRKVWFtTHVNcDBQVGdrNjhIWXB6RGduZ0d2OEJlQ01oRFNfajNZZkNINDFOTlU1WE4wOEY0MA?oc=5",
+   "published_at": "2026-10-05T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XVXVHYjRNanV2R2pNb0gzZjJ4Y2Z6UmxfVnlVd05sVWUtckRKVWFtTHVNcDBQVGdrNjhIWXB6RGduZ0d2OEJlQ01oRFNfajNZZkNINDFOTlU1WE4wOEY0MA?oc=5\" target=\"_blank\">中国AI大模型调用量连续二十三周领跑：匿名模型“太空兔”冲上榜首，环比增长179%！DeepSeek V4 Flash预览版跌出榜单</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+   "fetched_at": "2026-12-27T10:52:02+00:00"
   }
  ]
 }

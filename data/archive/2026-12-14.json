@@ -12038,6 +12038,51 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14cHk3WUkxSmFCLUduWExxQ1pLVlZxUk1sbjgzM05mclNMOHE5M01TeVlPaVA0WjlkTU44SUg3WVI1X1BpU2pWNC0ySzZTWk1OMVQzWXNaZWJsaWo1Y01MOFlHcFlWTVU?oc=5\" target=\"_blank\">Preserving human understanding in the age of superintelligence</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
    "fetched_at": "2026-12-21T11:24:57+00:00"
+  },
+  {
+   "id": "web-838-fe5ab7dba9",
+   "source_id": "news",
+   "source_name": "Baidu AI Cloud",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI大模型技术迭代：性能突破背后的底层逻辑与行业启示 - Baidu AI Cloud",
+   "summary": "AI大模型技术迭代：性能突破背后的底层逻辑与行业启示 &nbsp;&nbsp; Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYdWItVF80eV95bThHZFg3NVNQSWhaQk5Cam9DVWhkSUlOWFFfdnotTmFFUjluakxETTZSOFVOMUc5VnVCeEEybG93bjMtVWtPbHpORWdldDlLSms?oc=5",
+   "published_at": "2026-12-14T16:11:38+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYdWItVF80eV95bThHZFg3NVNQSWhaQk5Cam9DVWhkSUlOWFFfdnotTmFFUjluakxETTZSOFVOMUc5VnVCeEEybG93bjMtVWtPbHpORWdldDlLSms?oc=5\" target=\"_blank\">AI大模型技术迭代：性能突破背后的底层逻辑与行业启示</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
+   "fetched_at": "2026-12-27T10:52:02+00:00"
+  },
+  {
+   "id": "web-989-a80dc1a5b7",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "zh",
+   "source_credibility": 1.0,
+   "title": "Ollive AI 借助 Decisions API 和 Codex 规范智能体行为 - OpenAI",
+   "summary": "Ollive AI 借助 Decisions API 和 Codex 规范智能体行为 &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbmxLQUZVNWRZb3ZsRXI5T3RTYmpkY1JDR2pBaHdNdERxYzBhZURhYWVKUGgxRmFCU05NS3NqN1pwWmRCc1pwdkN3cHpkcFVVUF96TndnUzVxNm14MERTbVJxZVdlNE1hS1F6S3VMWGdmbk04Vm5QNC1tNVF2MWIwaFRDaTBtU1k?oc=5",
+   "published_at": "2026-12-14T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPbmxLQUZVNWRZb3ZsRXI5T3RTYmpkY1JDR2pBaHdNdERxYzBhZURhYWVKUGgxRmFCU05NS3NqN1pwWmRCc1pwdkN3cHpkcFVVUF96TndnUzVxNm14MERTbVJxZVdlNE1hS1F6S3VMWGdmbk04Vm5QNC1tNVF2MWIwaFRDaTBtU1k?oc=5\" target=\"_blank\">Ollive AI 借助 Decisions API 和 Codex 规范智能体行为</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2026-12-27T10:52:02+00:00"
   }
  ]
 }

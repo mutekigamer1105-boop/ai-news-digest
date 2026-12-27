@@ -10996,6 +10996,49 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5\" target=\"_blank\">Introducing GPT-6 Sol and Luna</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
    "fetched_at": "2026-12-26T10:45:18+00:00"
+  },
+  {
+   "id": "web-170-1cf9a1af7f",
+   "source_id": "news",
+   "source_name": "CNN",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Anthropic’s internal AI agents capable of going rogue without being caught, study finds - CNN",
+   "summary": "Anthropic’s internal AI agents capable of going rogue without being caught, study finds &nbsp;&nbsp; CNN",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeGF3TnRxRTV4ejRxX1pBQmx5aG5YMnctR3NReUdvUTN1enY2c2hCckVac0ZpeGxQU08wbzFKRFByYkMzb1ctMGZxMWVrVFVrdl9nc01VeUFnSHpuYkw5d0N2WG9qZU5GQk5fMzF1YVpRc0ZlTGZtVl9pNk5iOW1EaFBJWWs4Zy1ZbWpB?oc=5",
+   "published_at": "2026-12-23T10:59:56+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeGF3TnRxRTV4ejRxX1pBQmx5aG5YMnctR3NReUdvUTN1enY2c2hCckVac0ZpeGxQU08wbzFKRFByYkMzb1ctMGZxMWVrVFVrdl9nc01VeUFnSHpuYkw5d0N2WG9qZU5GQk5fMzF1YVpRc0ZlTGZtVl9pNk5iOW1EaFBJWWs4Zy1ZbWpB?oc=5\" target=\"_blank\">Anthropic’s internal AI agents capable of going rogue without being caught, study finds</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNN</font>",
+   "fetched_at": "2026-12-27T10:52:02+00:00"
+  },
+  {
+   "id": "web-422-6b102abde5",
+   "source_id": "news",
+   "source_name": "Yahoo Finance",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "'As Hard as Brute Force': Anthropic's Claude Finds Bitcoin's Post-Quantum Key Upgrade Tough to Crack - Yahoo Finance",
+   "summary": "'As Hard as Brute Force': Anthropic's Claude Finds Bitcoin's Post-Quantum Key Upgrade Tough to Crack &nbsp;&nbsp; Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeXN3NUMxWFRibGdxTXN6Tkp4dGlFWENjWVNxRlY5QUdBM1NOV19XSXIyUm0wVm1OaS01YVlfNWJHZ08tLWV6aUJzOEpJZkhGSnpTZXJuZXAxQjkzSnhpNXNLSjVvNWI4dzdpQkl5N3RteDZVMzNNREhrMmh2VFBzOUZTTm1kb3BPQXpvY3RqX2habk4waGxhN29aYW1qSHRU?oc=5",
+   "published_at": "2026-12-23T03:38:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQeXN3NUMxWFRibGdxTXN6Tkp4dGlFWENjWVNxRlY5QUdBM1NOV19XSXIyUm0wVm1OaS01YVlfNWJHZ08tLWV6aUJzOEpJZkhGSnpTZXJuZXAxQjkzSnhpNXNLSjVvNWI4dzdpQkl5N3RteDZVMzNNREhrMmh2VFBzOUZTTm1kb3BPQXpvY3RqX2habk4waGxhN29aYW1qSHRU?oc=5\" target=\"_blank\">'As Hard as Brute Force': Anthropic's Claude Finds Bitcoin's Post-Quantum Key Upgrade Tough to Crack</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+   "fetched_at": "2026-12-27T10:52:02+00:00"
   }
  ]
 }

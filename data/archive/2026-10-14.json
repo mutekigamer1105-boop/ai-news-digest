@@ -12124,6 +12124,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOeUVETXFTUWNhTjlFX1hJamxZSDZBLUp2dnFUWWhleUQ4MEJNaWwzNlpzT1VwSW9UNjNJUV9mUVBwSHNqelpxa1gxTjhObVN5SHl6RVBIXzBpYzVaTjVmREpMVkNCQV9kajdNVmtuY3V1ZzNhMWs3eHRQdzBOMnJWRUVfbHVxRVdjM1dMSDJ0MDZmSjAyM2tzMm9B?oc=5\" target=\"_blank\">Booking Holdings Plans to Fund New AI Startup Vayo With $100 Million</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Skift</font>",
    "fetched_at": "2026-12-17T10:42:56+00:00"
+  },
+  {
+   "id": "web-889-41aedba158",
+   "source_id": "news",
+   "source_name": "Baidu AI Cloud",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "2026年AI大模型竞技场：后训练技术突破与性能跃迁 - Baidu AI Cloud",
+   "summary": "2026年AI大模型竞技场：后训练技术突破与性能跃迁 &nbsp;&nbsp; Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyLVlYUUtJZHVyM3FSelNLb0Q5Y0RDWmF0MTVuY3BWLXBfUERxRHFqWldYVkFfVTgxSVdRNzdMTWlJMnREM3lvbWRwRHFDUWZTRlVkcTB3X0ViSE0?oc=5",
+   "published_at": "2026-10-14T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyLVlYUUtJZHVyM3FSelNLb0Q5Y0RDWmF0MTVuY3BWLXBfUERxRHFqWldYVkFfVTgxSVdRNzdMTWlJMnREM3lvbWRwRHFDUWZTRlVkcTB3X0ViSE0?oc=5\" target=\"_blank\">2026年AI大模型竞技场：后训练技术突破与性能跃迁</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
+   "fetched_at": "2026-12-27T10:52:02+00:00"
   }
  ]
 }

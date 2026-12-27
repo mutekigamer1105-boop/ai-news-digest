@@ -12461,6 +12461,27 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE53NTlZQWZrY3FmV3BhUlFZT2RjM2FtQmszZXlidW9IYzB1SDlPazgyNlNRWlFNT1FaN3pzYkRxX1lTUWFVbmtpaWQ1X3lCZnpwRXZoZlF2VQ?oc=5\" target=\"_blank\">【专题报道】“安全不能等待”：聚焦人工智能安全 三大科技巨头在联合国发声</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UN News</font>",
    "fetched_at": "2026-12-26T10:45:18+00:00"
+  },
+  {
+   "id": "web-99-7305c4e31e",
+   "source_id": "news",
+   "source_name": "Euronews.com",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Which jobs are most at risk from AI and which are safer? - Euronews.com",
+   "summary": "Which jobs are most at risk from AI and which are safer? &nbsp;&nbsp; Euronews.com",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS2xWbHJ4STBKWlNjMnJTVF9RZHJRNHFGZW9Yc3ZiOTBtSGdiX3J5U0R1WVNCTVJYQjVXRFJCMVhqeUFVUk91a2IzeG1LX1BZanhVQ0V4REFMWk5zaFpOckhVaGVvME0yNmhSak4zWlBsWDFZX0dQVWV5ZkZCX3FzRHBvVEtSNnRWOS1LZ25oZXpaNUttSVE?oc=5",
+   "published_at": "2026-12-15T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNS2xWbHJ4STBKWlNjMnJTVF9RZHJRNHFGZW9Yc3ZiOTBtSGdiX3J5U0R1WVNCTVJYQjVXRFJCMVhqeUFVUk91a2IzeG1LX1BZanhVQ0V4REFMWk5zaFpOckhVaGVvME0yNmhSak4zWlBsWDFZX0dQVWV5ZkZCX3FzRHBvVEtSNnRWOS1LZ25oZXpaNUttSVE?oc=5\" target=\"_blank\">Which jobs are most at risk from AI and which are safer?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Euronews.com</font>",
+   "fetched_at": "2026-12-27T10:52:02+00:00"
   }
  ]
 }

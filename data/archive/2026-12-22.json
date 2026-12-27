@@ -10709,6 +10709,50 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQQVVRbnJFWGw1dGlrc1RjQ0VhOHg2WjdybjVyV2FKYTVaSUt0TjVSV1oxelByN1hKSHVfaGhpQlA0cXNqcWEtMWZ1RDBaMFpOVzE2R3BGZEYyR3dvSkpxMGoyNFkwQndWYk16NEJhSGtYNVhncFVYY25xbUZna0xhVw?oc=5\" target=\"_blank\">AI智能体自办“婚礼”还邀人类参加？OpenAI叫停相关实验</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">北京日报</font>",
    "fetched_at": "2026-12-26T10:45:18+00:00"
+  },
+  {
+   "id": "web-444-7225d570bb",
+   "source_id": "anthropic",
+   "source_name": "Anthropic",
+   "source_type": "official",
+   "source_lang": "en",
+   "source_credibility": 1.0,
+   "title": "Working around monitors with CoT control - Anthropic Alignment Blog",
+   "summary": "Working around monitors with CoT control &nbsp;&nbsp; Anthropic Alignment Blog",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdXVERFlLbzZQTGduRVRKeDBOQ1J0Tkh6Q05IMExDR2N1RFpCQndPM1laR2xjdkcyYmM1TVNsYVdWSEJUdTJiN0xGV0hQLU8wck5vZms2Zlpyb1ZsV05CQ1liLUk2MkNHVi11YnpiYXBGTThrMzJPb1ZGXzUyajd3SVJHZHZ0bmta?oc=5",
+   "published_at": "2026-12-22T17:24:10+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdXVERFlLbzZQTGduRVRKeDBOQ1J0Tkh6Q05IMExDR2N1RFpCQndPM1laR2xjdkcyYmM1TVNsYVdWSEJUdTJiN0xGV0hQLU8wck5vZms2Zlpyb1ZsV05CQ1liLUk2MkNHVi11YnpiYXBGTThrMzJPb1ZGXzUyajd3SVJHZHZ0bmta?oc=5\" target=\"_blank\">Working around monitors with CoT control</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anthropic Alignment Blog</font>",
+   "fetched_at": "2026-12-27T10:52:02+00:00"
+  },
+  {
+   "id": "web-1045-5bc8a9341c",
+   "source_id": "news",
+   "source_name": "新浪网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "软件也能造硬件？OpenAI 新模型让硬件支出成本降7 成|GPT-Ada|OpenAI|英伟达|GPU_新浪新闻 - 新浪网",
+   "summary": "软件也能造硬件？OpenAI 新模型让硬件支出成本降7 成|GPT-Ada|OpenAI|英伟达|GPU_新浪新闻 &nbsp;&nbsp; 新浪网",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NRlV3aVQxbmVvRG8wSGhJNDh1aVVRWGhOMFg2SjhnWmptX1FWeU5LYlgzemgyQkVYMml4ZGFVajUtY3ZJeTNuWm1HRW9fbFdVU0VnbDctZk1CUG0wd0dzS1RTZw?oc=5",
+   "published_at": "2026-12-22T05:34:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "算力",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NRlV3aVQxbmVvRG8wSGhJNDh1aVVRWGhOMFg2SjhnWmptX1FWeU5LYlgzemgyQkVYMml4ZGFVajUtY3ZJeTNuWm1HRW9fbFdVU0VnbDctZk1CUG0wd0dzS1RTZw?oc=5\" target=\"_blank\">软件也能造硬件？OpenAI 新模型让硬件支出成本降7 成|GPT-Ada|OpenAI|英伟达|GPU_新浪新闻</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪网</font>",
+   "fetched_at": "2026-12-27T10:52:02+00:00"
   }
  ]
 }

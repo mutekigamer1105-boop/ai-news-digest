@@ -369,6 +369,29 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNZllXN2lNRllmakY5WklwdDVndmV3bHIzbkhISVdUTmd1OWgwTl8tVzZMWTd4QmkzaE1tVDU2WTFBYl9iSWZta0hlR2Q0c1V0N2RqdjZfUnNUcnNnOXk4U0MyeVUtNmdLWlplVDUtV3E1RjZrYWUzR09JSnNzUTBjRldRQi1IRE1mTGMzUw?oc=5\" target=\"_blank\">On the smallness of the large language model scaling exponents</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Frontiers</font>",
    "fetched_at": "2026-10-19T09:28:16+00:00"
+  },
+  {
+   "id": "web-1002-bb9f2aaeac",
+   "source_id": "news",
+   "source_name": "清华大学智能产业研究院",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "WAIC 2026首发 | 国内首个《通用型AI智能体L1–L5分级安全框架白皮书》正式联合发布 - 清华大学智能产业研究院",
+   "summary": "WAIC 2026首发 | 国内首个《通用型AI智能体L1–L5分级安全框架白皮书》正式联合发布 &nbsp;&nbsp; 清华大学智能产业研究院",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pcWI0QXhORjBkenJHMUF0NkRDMk0tUFdBMmd6aVpfQTNwWm4tNUVqU3ROc3hpRWZ0Mno3ZGNkMlF5YnZkU0loTTY0YlcyTXIwYkEzdWFUcFRZdw?oc=5",
+   "published_at": "2026-08-17T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent",
+    "治理"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pcWI0QXhORjBkenJHMUF0NkRDMk0tUFdBMmd6aVpfQTNwWm4tNUVqU3ROc3hpRWZ0Mno3ZGNkMlF5YnZkU0loTTY0YlcyTXIwYkEzdWFUcFRZdw?oc=5\" target=\"_blank\">WAIC 2026首发 | 国内首个《通用型AI智能体L1–L5分级安全框架白皮书》正式联合发布</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">清华大学智能产业研究院</font>",
+   "fetched_at": "2026-12-27T10:52:02+00:00"
   }
  ]
 }
