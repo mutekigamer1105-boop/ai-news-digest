@@ -11916,6 +11916,49 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPd2s4ZVJVOTFMVFA1UGk4NWVsdmgyeC1HdndhNURydUFMZktYZU5ObW1WQ05RX1JUUmp1a09zaXh6VWI2a3NGYnRrbDRUWkxNMjR3enBaNE4yTld4ZGRGcGpHX2R1RFo3eHRMdmJNTGpyUUEyOEVLMG9VYThxcFY0bF9lb19RSjZfd19NLWR1TQ?oc=5\" target=\"_blank\">搜狐创始人张朝阳谈AI大模型，投资很大但商业回报有待验证</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">21财经</font>",
    "fetched_at": "2026-12-25T11:15:48+00:00"
+  },
+  {
+   "id": "web-59-1e502feb63",
+   "source_id": "news",
+   "source_name": "Illinois Department of Financial & Professional Regulation (.gov)",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Artificial Intelligence and Therapy - Illinois Department of Financial & Professional Regulation (.gov)",
+   "summary": "Artificial Intelligence and Therapy &nbsp;&nbsp; Illinois Department of Financial & Professional Regulation (.gov)",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiajNPSFpkQjlkTS1UZldPRFFUQ015VkhwTUxrVzZKb0tKelJ5V0JrSWFoTExrRWxjYTdzeGhKMHhPcHh3cUdobjNtMkdaLW9zMVNVSjVCMThJNW0wRXpWUjZqSWFUVFhNaUt0RXB0Yk1aTDNVS2E3THczWQ?oc=5",
+   "published_at": "2026-12-09T17:49:20+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBiajNPSFpkQjlkTS1UZldPRFFUQ015VkhwTUxrVzZKb0tKelJ5V0JrSWFoTExrRWxjYTdzeGhKMHhPcHh3cUdobjNtMkdaLW9zMVNVSjVCMThJNW0wRXpWUjZqSWFUVFhNaUt0RXB0Yk1aTDNVS2E3THczWQ?oc=5\" target=\"_blank\">Artificial Intelligence and Therapy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Illinois Department of Financial & Professional Regulation (.gov)</font>",
+   "fetched_at": "2026-12-28T12:42:57+00:00"
+  },
+  {
+   "id": "web-602-d6a87fc912",
+   "source_id": "news",
+   "source_name": "Financial Times",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Apollo chief warns Nvidia turmoil could undermine AI investment boom - Financial Times",
+   "summary": "Apollo chief warns Nvidia turmoil could undermine AI investment boom &nbsp;&nbsp; Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN2tnVkpHS2RYSTBSWWluNDRMaTQ5MFFoWTAtRlNoTW9SMWJrTC14Sl92Wm1lRU5SaVFiaWVVN203TFMwa0FrVDktdmR0eW5hOVhzUVh1Y2RTRmNXUEdxdVdyQ0lWUW11TGVROGk0MEVaN2E4Q05OZFE4QjVTeVZuV1pYUnM?oc=5",
+   "published_at": "2026-12-09T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "jensen-huang",
+   "builder_name": "Jensen Huang",
+   "tags": [
+    "AI",
+    "算力"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNN2tnVkpHS2RYSTBSWWluNDRMaTQ5MFFoWTAtRlNoTW9SMWJrTC14Sl92Wm1lRU5SaVFiaWVVN203TFMwa0FrVDktdmR0eW5hOVhzUVh1Y2RTRmNXUEdxdVdyQ0lWUW11TGVROGk0MEVaN2E4Q05OZFE4QjVTeVZuV1pYUnM?oc=5\" target=\"_blank\">Apollo chief warns Nvidia turmoil could undermine AI investment boom</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+   "fetched_at": "2026-12-28T12:42:57+00:00"
   }
  ]
 }

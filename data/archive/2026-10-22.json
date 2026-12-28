@@ -13110,6 +13110,50 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1JQ053VmtwWHRqUzc1dEg3Ti11eE1fQkgyMjNNLTRFcGpmVHV4aG5tMG16XzY1Z3pLWWc1MFkwRFlqeHhVcktzWFpaWUJhS0pmekZTenlxWmJ5WGNKSU5ZQlhQbzhVSEo0N0tR?oc=5\" target=\"_blank\">AI大模型付费权益“低价共享”靠谱吗？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">华龙网</font>",
    "fetched_at": "2026-12-08T15:03:23+00:00"
+  },
+  {
+   "id": "web-1103-acb903deb6",
+   "source_id": "news",
+   "source_name": "World Economic Forum",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "管理AI智能体， 先从去神秘化开始 - World Economic Forum",
+   "summary": "管理AI智能体， 先从去神秘化开始 &nbsp;&nbsp; World Economic Forum",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOW5CZDJzS181eFptVzhwRGhfU1c1WDYxeHFtY3A3c0lFdWpDS194bkFDTXNGNGJZM1Y5NkhRalROV2ZjWnlYdThLQV9kdnFCdkNRbWZNMWl2NzJFdW5ROFJxbUJVaXBHUlc3VnBTaTBtR2pkWGM4ZzJEdHFTdG04bVU5SURzSHhFTndSTXRmd3RBN1hlUl9ySnRFamVRVXBUakx0THU1Sy11MjVmYXE2OXllRk4?oc=5",
+   "published_at": "2026-10-22T08:43:13+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQOW5CZDJzS181eFptVzhwRGhfU1c1WDYxeHFtY3A3c0lFdWpDS194bkFDTXNGNGJZM1Y5NkhRalROV2ZjWnlYdThLQV9kdnFCdkNRbWZNMWl2NzJFdW5ROFJxbUJVaXBHUlc3VnBTaTBtR2pkWGM4ZzJEdHFTdG04bVU5SURzSHhFTndSTXRmd3RBN1hlUl9ySnRFamVRVXBUakx0THU1Sy11MjVmYXE2OXllRk4?oc=5\" target=\"_blank\">管理AI智能体， 先从去神秘化开始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">World Economic Forum</font>",
+   "fetched_at": "2026-12-28T12:42:57+00:00"
+  },
+  {
+   "id": "web-271-45d91f7f89",
+   "source_id": "news",
+   "source_name": "Science | AAAS",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Sequential diagnosis with language models - Science | AAAS",
+   "summary": "Sequential diagnosis with language models &nbsp;&nbsp; Science | AAAS",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Pd1hpekF2UGg3MW9sdDRiTVlWdm94SmpXaEVjQmdwaEp0ZGViTUh4LXE5XzYxZHVCeWUtLXBKM0tOcGJqd2NIcDlqcmZyOFRRZXM1MjZVS0tXMWRPejVBSw?oc=5",
+   "published_at": "2026-10-22T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Pd1hpekF2UGg3MW9sdDRiTVlWdm94SmpXaEVjQmdwaEp0ZGViTUh4LXE5XzYxZHVCeWUtLXBKM0tOcGJqd2NIcDlqcmZyOFRRZXM1MjZVS0tXMWRPejVBSw?oc=5\" target=\"_blank\">Sequential diagnosis with language models</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Science | AAAS</font>",
+   "fetched_at": "2026-12-28T12:42:57+00:00"
   }
  ]
 }

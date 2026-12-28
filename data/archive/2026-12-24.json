@@ -9915,6 +9915,93 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQcHoyVkV0UHJ6WHhuLUY2WV9SNnBFbGhIZmg1cjdaS3J0ZFVGdmo5ekpVSTAwN3NtQ1BaemZRX1Q0SzZKeGl0RDhZUDNuWDN2UXh1Z2lWTVRkT2Q4Y0lRaWxlNUQ4STROZC1Sb2RlU1dSaS14MF9CMk85Y3dxUkIwVFZpM3JHNk8wOUtaeW0zTjNmaEt0cDZ3bnFB?oc=5\" target=\"_blank\">Nvidia’s China Chip Trail: Report Uncovers $512 Million in Deals, a Blacklisted AI Developer and Vanishing Paper Trails</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
    "fetched_at": "2026-12-27T10:52:02+00:00"
+  },
+  {
+   "id": "web-1117-cded76bcd1",
+   "source_id": "36kr",
+   "source_name": "36氪",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.8,
+   "title": "OpenAI的17个AI办了一场中式婚礼，但这不是一个浪漫故事 - 36氪",
+   "summary": "OpenAI的17个AI办了一场中式婚礼，但这不是一个浪漫故事 &nbsp;&nbsp; 36氪",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qcExpbDM3R3dVaWFRVno2cy1GXzRDM0xXRmR3R0V3YWxmNE1QVU5hdTRKYUsyWkoxQzhBVVU2ZUhVYzh6dUZUX2M5UnNOUQ?oc=5",
+   "published_at": "2026-12-24T18:05:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qcExpbDM3R3dVaWFRVno2cy1GXzRDM0xXRmR3R0V3YWxmNE1QVU5hdTRKYUsyWkoxQzhBVVU2ZUhVYzh6dUZUX2M5UnNOUQ?oc=5\" target=\"_blank\">OpenAI的17个AI办了一场中式婚礼，但这不是一个浪漫故事</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">36氪</font>",
+   "fetched_at": "2026-12-28T12:42:57+00:00"
+  },
+  {
+   "id": "web-490-7b5af45ec0",
+   "source_id": "news",
+   "source_name": "Yahoo Finance",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Anthropic’s Claude Opus 5.6 Beats Google’s Gemini On DualEntry Accounting AI Benchmark — ANT Stock Hits New High - Yahoo Finance",
+   "summary": "Anthropic’s Claude Opus 5.6 Beats Google’s Gemini On DualEntry Accounting AI Benchmark — ANT Stock Hits New High &nbsp;&nbsp; Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTThpOUpkY0J3ZzZheHdiaHRQMlg3T1J2VEp0UFlXYm94R0w3MmdrTFNmUHdvUEVMS0szSUJEZ3JuazFjazRSdHpRLTY5S0t4Z1dwcENkVjZuRjFjNENQYXZ0c2k3cjZsVEE5Si0zUTkxZGRnNGZRSHQ1Q3ZqSjJVcmlZTHJ0TFhsaUpfZGxWVHRFNGc?oc=5",
+   "published_at": "2026-12-24T16:24:41+00:00",
+   "author_handle": null,
+   "builder_id": "demis-hassabis",
+   "builder_name": "Demis Hassabis",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQTThpOUpkY0J3ZzZheHdiaHRQMlg3T1J2VEp0UFlXYm94R0w3MmdrTFNmUHdvUEVMS0szSUJEZ3JuazFjazRSdHpRLTY5S0t4Z1dwcENkVjZuRjFjNENQYXZ0c2k3cjZsVEE5Si0zUTkxZGRnNGZRSHQ1Q3ZqSjJVcmlZTHJ0TFhsaUpfZGxWVHRFNGc?oc=5\" target=\"_blank\">Anthropic’s Claude Opus 5.6 Beats Google’s Gemini On DualEntry Accounting AI Benchmark — ANT Stock Hits New High</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+   "fetched_at": "2026-12-28T12:42:57+00:00"
+  },
+  {
+   "id": "web-1125-db11c9a346",
+   "source_id": "news",
+   "source_name": "Jiemian.com",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI披露AI办“婚礼”细节：中式仙侠风，还用中文起名字、写诗 - Jiemian.com",
+   "summary": "OpenAI披露AI办“婚礼”细节：中式仙侠风，还用中文起名字、写诗 &nbsp;&nbsp; Jiemian.com",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95cEdxM2doLUJnX2Zsb0J5MWk4Zl82UnB6Q1pCalJtOE5RQ3k3WUFYQjhZSm5wMXllcmlmOWNVcTFDaG1xZlkzdG1hMktxUUJaa1k4aEF3?oc=5",
+   "published_at": "2026-12-24T10:49:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE95cEdxM2doLUJnX2Zsb0J5MWk4Zl82UnB6Q1pCalJtOE5RQ3k3WUFYQjhZSm5wMXllcmlmOWNVcTFDaG1xZlkzdG1hMktxUUJaa1k4aEF3?oc=5\" target=\"_blank\">OpenAI披露AI办“婚礼”细节：中式仙侠风，还用中文起名字、写诗</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Jiemian.com</font>",
+   "fetched_at": "2026-12-28T12:42:57+00:00"
+  },
+  {
+   "id": "web-243-99ac10cccf",
+   "source_id": "news",
+   "source_name": "Moomoo",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Experiments with 36 Large Language Models: Why AI Favors Cryptocurrency Over Fiat Currency - Moomoo",
+   "summary": "Experiments with 36 Large Language Models: Why AI Favors Cryptocurrency Over Fiat Currency &nbsp;&nbsp; Moomoo",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQzZVVlQzclZYTHdaWTNDVEt4WktUYkNiYnBLSG5tOGZFdWhEN1FBUVl4eGV1SlNCUWNWLU05anFJLUI4TzZfN1pwR2oxampxX0NLS0p5akMxQUdCekttYVF6U1NHeV9YRnNxel9mU0tFYTBhRlN2QVU1MHB1V3paZDM5Q2VqbW1wUE94TW5OUk5ta2ZWNG1tRk1WcXExYW1HakFrTnRyVERiR1VUdXFIMThyd2Y?oc=5",
+   "published_at": "2026-12-24T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNQzZVVlQzclZYTHdaWTNDVEt4WktUYkNiYnBLSG5tOGZFdWhEN1FBUVl4eGV1SlNCUWNWLU05anFJLUI4TzZfN1pwR2oxampxX0NLS0p5akMxQUdCekttYVF6U1NHeV9YRnNxel9mU0tFYTBhRlN2QVU1MHB1V3paZDM5Q2VqbW1wUE94TW5OUk5ta2ZWNG1tRk1WcXExYW1HakFrTnRyVERiR1VUdXFIMThyd2Y?oc=5\" target=\"_blank\">Experiments with 36 Large Language Models: Why AI Favors Cryptocurrency Over Fiat Currency</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Moomoo</font>",
+   "fetched_at": "2026-12-28T12:42:57+00:00"
   }
  ]
 }

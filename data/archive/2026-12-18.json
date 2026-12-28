@@ -11567,6 +11567,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5\" target=\"_blank\">Anthropic expands Claude safeguards on AI research</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
    "fetched_at": "2026-12-27T10:52:02+00:00"
+  },
+  {
+   "id": "web-1162-63ba5d8948",
+   "source_id": "news",
+   "source_name": "CEO Economy",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI为ChatGPT语音功能加入实时视觉能力,可边说边看任务进展 - CEO Economy",
+   "summary": "OpenAI为ChatGPT语音功能加入实时视觉能力,可边说边看任务进展 &nbsp;&nbsp; CEO Economy",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdFFUWkgzVTFTcmFaZERJWF9iOTdKLTRsOFRQb0UtcGdjb1FqV3N0bFYyQ3ZmajEwb1RkZHZTZEM3bjRwVUFONUlfQjVoc1haekRvRkI3OGItQ1RsMWZEZDZUYzh2SEtaVzlUMjFjRGs4NU5idEVVd1JfZTZYY2lLNjlGUXNFSGxNSW5oUVlR?oc=5",
+   "published_at": "2026-12-18T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOdFFUWkgzVTFTcmFaZERJWF9iOTdKLTRsOFRQb0UtcGdjb1FqV3N0bFYyQ3ZmajEwb1RkZHZTZEM3bjRwVUFONUlfQjVoc1haekRvRkI3OGItQ1RsMWZEZDZUYzh2SEtaVzlUMjFjRGs4NU5idEVVd1JfZTZYY2lLNjlGUXNFSGxNSW5oUVlR?oc=5\" target=\"_blank\">OpenAI为ChatGPT语音功能加入实时视觉能力,可边说边看任务进展</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CEO Economy</font>",
+   "fetched_at": "2026-12-28T12:42:57+00:00"
   }
  ]
 }

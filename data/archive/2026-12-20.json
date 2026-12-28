@@ -5170,6 +5170,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1uZlA5SjJBc3Q1b05CcGtPeHF2bUtmZmhTMHhnbDRNLTEyYnBTa0s0d0tWU09qdWtVa1JzTUpnNi1ycW9IQWIyME1FTGtrd0pLbl9hZUJNbnVWY0xxb2ZVN2U4SUxWb21rbUYzLVpqLV9sZlpLMDBz?oc=5\" target=\"_blank\">我把1,000美元交给AI智能体去投资，结果如何？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
    "fetched_at": "2026-12-24T11:05:42+00:00"
+  },
+  {
+   "id": "web-1089-95de397d42",
+   "source_id": "news",
+   "source_name": "东方财富",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "完美世界：加快AI智能体融入研发工作流 多款新品将采用全球同步发行策略 - 东方财富",
+   "summary": "完美世界：加快AI智能体融入研发工作流 多款新品将采用全球同步发行策略 &nbsp;&nbsp; 东方财富",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIbUFFY0hrODNoV21TU3BLczdvdUVZZVNwU0dkWmZuZEI3bnFBUHJwMTFIeFNfU2tkZ0p2U0VkVGMxd3p4R3lpdDJ0S3h4MmI4Zkg4QXlXZWcwNm5zeEZ2Ynlib2ZOQQ?oc=5",
+   "published_at": "2026-12-20T08:00:10+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIbUFFY0hrODNoV21TU3BLczdvdUVZZVNwU0dkWmZuZEI3bnFBUHJwMTFIeFNfU2tkZ0p2U0VkVGMxd3p4R3lpdDJ0S3h4MmI4Zkg4QXlXZWcwNm5zeEZ2Ynlib2ZOQQ?oc=5\" target=\"_blank\">完美世界：加快AI智能体融入研发工作流 多款新品将采用全球同步发行策略</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+   "fetched_at": "2026-12-28T12:42:57+00:00"
   }
  ]
 }

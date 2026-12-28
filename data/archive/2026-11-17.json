@@ -13094,6 +13094,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxON3Y1SVJXTjZET3dMOGluUm1wVEVVR3dHUW9Yc1QwS1BiZ1VFOFdiX1hCMjNwWHdBb1lPaVdmQWxKVHB2NTJDbE91WWZGM1dXeHh1czNYbzkxRzlCamp2TlYzME13OEdXMHdlWGVNVDVudFpQdlFGWEszVVg5WkI3SzBweG9ZMzFWUFE?oc=5\" target=\"_blank\">OpenAI 扩大免费 ChatGPT 访问权限至 200,000 学术研究者</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">blockchain.news</font>",
    "fetched_at": "2026-12-06T12:46:42+00:00"
+  },
+  {
+   "id": "web-1182-7de6bf5625",
+   "source_id": "news",
+   "source_name": "CEO Economy",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "微软发布七款自研MAI模型，主打比OpenAI模型更便宜的替代方案 - CEO Economy",
+   "summary": "微软发布七款自研MAI模型，主打比OpenAI模型更便宜的替代方案 &nbsp;&nbsp; CEO Economy",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92eWQtZjlnOU1PSTluXy1vd2EySFVxM3JfNTJWMUtZSW9IRDdjN09ScUlZNHRwMkx4YWlmTFRBRXJuajhVSWlwaVpDNFlBbUd3Z0MweW5LT0hSZW1uanVCQVFua1dqYndCZ3JKcEFCdEZVMENkNzQzQVZR?oc=5",
+   "published_at": "2026-11-17T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE92eWQtZjlnOU1PSTluXy1vd2EySFVxM3JfNTJWMUtZSW9IRDdjN09ScUlZNHRwMkx4YWlmTFRBRXJuajhVSWlwaVpDNFlBbUd3Z0MweW5LT0hSZW1uanVCQVFua1dqYndCZ3JKcEFCdEZVMENkNzQzQVZR?oc=5\" target=\"_blank\">微软发布七款自研MAI模型，主打比OpenAI模型更便宜的替代方案</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CEO Economy</font>",
+   "fetched_at": "2026-12-28T12:42:57+00:00"
   }
  ]
 }

@@ -11039,6 +11039,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQeXN3NUMxWFRibGdxTXN6Tkp4dGlFWENjWVNxRlY5QUdBM1NOV19XSXIyUm0wVm1OaS01YVlfNWJHZ08tLWV6aUJzOEpJZkhGSnpTZXJuZXAxQjkzSnhpNXNLSjVvNWI4dzdpQkl5N3RteDZVMzNNREhrMmh2VFBzOUZTTm1kb3BPQXpvY3RqX2habk4waGxhN29aYW1qSHRU?oc=5\" target=\"_blank\">'As Hard as Brute Force': Anthropic's Claude Finds Bitcoin's Post-Quantum Key Upgrade Tough to Crack</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
    "fetched_at": "2026-12-27T10:52:02+00:00"
+  },
+  {
+   "id": "web-1153-fe12560e5c",
+   "source_id": "news",
+   "source_name": "CEO Economy",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI推出GPT-6.3 Astra,瞄准企业财务分析市场 - CEO Economy",
+   "summary": "OpenAI推出GPT-6.3 Astra,瞄准企业财务分析市场 &nbsp;&nbsp; CEO Economy",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ3FNTEVOeUttSUg0ZDFUWHdXWkh2U0xSTGhMNWZsMlBIbDUwUUtyOEZwMjRaY3lfUnNObTFtX2Jta3RZLUx5OUNfNjNHVW9TMl9nQmRNdEJVNHA0Mk5rZUJNbzRydjZfQXdWWnVyLWxsZlNYUUJILXl3WldLY0Rsd0NFQjFnWGwwSnJiU2gzaklzUWJod0dIMEVR?oc=5",
+   "published_at": "2026-12-23T10:06:54+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ3FNTEVOeUttSUg0ZDFUWHdXWkh2U0xSTGhMNWZsMlBIbDUwUUtyOEZwMjRaY3lfUnNObTFtX2Jta3RZLUx5OUNfNjNHVW9TMl9nQmRNdEJVNHA0Mk5rZUJNbzRydjZfQXdWWnVyLWxsZlNYUUJILXl3WldLY0Rsd0NFQjFnWGwwSnJiU2gzaklzUWJod0dIMEVR?oc=5\" target=\"_blank\">OpenAI推出GPT-6.3 Astra,瞄准企业财务分析市场</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CEO Economy</font>",
+   "fetched_at": "2026-12-28T12:42:57+00:00"
   }
  ]
 }
