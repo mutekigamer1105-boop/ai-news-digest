@@ -11959,6 +11959,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNN2tnVkpHS2RYSTBSWWluNDRMaTQ5MFFoWTAtRlNoTW9SMWJrTC14Sl92Wm1lRU5SaVFiaWVVN203TFMwa0FrVDktdmR0eW5hOVhzUVh1Y2RTRmNXUEdxdVdyQ0lWUW11TGVROGk0MEVaN2E4Q05OZFE4QjVTeVZuV1pYUnM?oc=5\" target=\"_blank\">Apollo chief warns Nvidia turmoil could undermine AI investment boom</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
    "fetched_at": "2026-12-28T12:42:57+00:00"
+  },
+  {
+   "id": "web-651-dc4ceb5a93",
+   "source_id": "techcrunch",
+   "source_name": "TechCrunch",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.95,
+   "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months - TechCrunch",
+   "summary": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months &nbsp;&nbsp; TechCrunch",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnRhWl9vb2ZWeEt2eGxRNlhfeG5aU2RlRHVETk5kanhKejlqZU1samJqc3RZNGs4MHBOVUFfU1d5dmJzVkRjdnpfdVFwVXhpVnFxTkROMElDT2t5YkFxMXZ1c0dBbzlsM3VkRU1fU2ljSTluOEk2dS1nck0yb01VR3pkLTVXYVN0alpOV0NiNXFYOEFzZy1LeVoydXU3blJBbDZrWkRCY3B5Zw?oc=5",
+   "published_at": "2026-12-09T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "融资"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnRhWl9vb2ZWeEt2eGxRNlhfeG5aU2RlRHVETk5kanhKejlqZU1samJqc3RZNGs4MHBOVUFfU1d5dmJzVkRjdnpfdVFwVXhpVnFxTkROMElDT2t5YkFxMXZ1c0dBbzlsM3VkRU1fU2ljSTluOEk2dS1nck0yb01VR3pkLTVXYVN0alpOV0NiNXFYOEFzZy1LeVoydXU3blJBbDZrWkRCY3B5Zw?oc=5\" target=\"_blank\">AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
+   "fetched_at": "2026-12-29T11:53:16+00:00"
   }
  ]
 }

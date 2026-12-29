@@ -13217,6 +13217,50 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNelFwZmlPSzEyOVhBM2hiQTFsVmJqVmVYWkVwcmF5RmwybnNoWnpxT0tIa3R0UFU3U0FaWmtCX0FiOFRpLXlBYmJpWkV1ME5xS3ZPR2I0aGhVUFo4Zm1EaDRRMHlUNEJ5V2dxWjhSRjNWdXVKalN4US1sNjZ2WXVOc3lrSjZueS1aVUVKaFY3ZzlPNmtpQkR6LUU2eXoxMU00NktvYU5IQQ?oc=5\" target=\"_blank\">Market Chatter: Nvidia Backs New Funding Round for AI Startup Baseten</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Moomoo</font>",
    "fetched_at": "2026-12-21T11:24:57+00:00"
+  },
+  {
+   "id": "web-646-b57947d8ad",
+   "source_id": "news",
+   "source_name": "SiliconANGLE",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "AI cloud provider Baseten raises $3B more in funding - SiliconANGLE",
+   "summary": "AI cloud provider Baseten raises $3B more in funding &nbsp;&nbsp; SiliconANGLE",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcHBzT2xCckVHbktRU2htTzMyemRSNk16cXBROG5ESm9yVWxJWkJfa0pseXZDZDFjdnNLUEEwMVV6OFVkNXpmdXVVWUFTMlRJWHVmTXFlOERZbTFrME50TUxKSnRkNklqczFudzA2YnZaWE4tZElaZXlOV2xpZy1KaVMyZzhqX0hLa2RCTHpab1dUdw?oc=5",
+   "published_at": "2026-12-03T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "融资"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPcHBzT2xCckVHbktRU2htTzMyemRSNk16cXBROG5ESm9yVWxJWkJfa0pseXZDZDFjdnNLUEEwMVV6OFVkNXpmdXVVWUFTMlRJWHVmTXFlOERZbTFrME50TUxKSnRkNklqczFudzA2YnZaWE4tZElaZXlOV2xpZy1KaVMyZzhqX0hLa2RCTHpab1dUdw?oc=5\" target=\"_blank\">AI cloud provider Baseten raises $3B more in funding</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SiliconANGLE</font>",
+   "fetched_at": "2026-12-29T11:53:16+00:00"
+  },
+  {
+   "id": "web-1054-1b86652063",
+   "source_id": "news",
+   "source_name": "Google Cloud",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI 智能体的十大开发者应用场景 - Google Cloud",
+   "summary": "AI 智能体的十大开发者应用场景 &nbsp;&nbsp; Google Cloud",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aS2QxMjZFc19HeEtJOHZQXzM0WjMxaS1HOGI2TjU4ZEt5ejU3VWo5T0NSaTljOGkzaEdJRjhzVWpXaDJFYTRzQW5iQnNsQS03UEtsX1BHd1U3THowWnNQbzlMdmVwQ0FwU0pRU09kZw?oc=5",
+   "published_at": "2026-12-03T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9aS2QxMjZFc19HeEtJOHZQXzM0WjMxaS1HOGI2TjU4ZEt5ejU3VWo5T0NSaTljOGkzaEdJRjhzVWpXaDJFYTRzQW5iQnNsQS03UEtsX1BHd1U3THowWnNQbzlMdmVwQ0FwU0pRU09kZw?oc=5\" target=\"_blank\">AI 智能体的十大开发者应用场景</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Google Cloud</font>",
+   "fetched_at": "2026-12-29T11:53:16+00:00"
   }
  ]
 }

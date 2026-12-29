@@ -10002,6 +10002,50 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNQzZVVlQzclZYTHdaWTNDVEt4WktUYkNiYnBLSG5tOGZFdWhEN1FBUVl4eGV1SlNCUWNWLU05anFJLUI4TzZfN1pwR2oxampxX0NLS0p5akMxQUdCekttYVF6U1NHeV9YRnNxel9mU0tFYTBhRlN2QVU1MHB1V3paZDM5Q2VqbW1wUE94TW5OUk5ta2ZWNG1tRk1WcXExYW1HakFrTnRyVERiR1VUdXFIMThyd2Y?oc=5\" target=\"_blank\">Experiments with 36 Large Language Models: Why AI Favors Cryptocurrency Over Fiat Currency</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Moomoo</font>",
    "fetched_at": "2026-12-28T12:42:57+00:00"
+  },
+  {
+   "id": "web-1128-b07dabec29",
+   "source_id": "news",
+   "source_name": "QQ News",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI披露AI自主“结婚”细节：AI智能体自发办起中国古风“婚礼”，取中文名、创作中文诗歌，还训练出新模型称作“女儿” - QQ News",
+   "summary": "OpenAI披露AI自主“结婚”细节：AI智能体自发办起中国古风“婚礼”，取中文名、创作中文诗歌，还训练出新模型称作“女儿” &nbsp;&nbsp; QQ News",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yd2dNYThKYnBJNllKdEc5djJ3eEkzaWtJdE0tZnRxalRPVVV5OHhhVlpkN3BZSE9jd01nMlFVbE1yTmkzUTNFQmEzMnlqSGFIdWVVdm9n?oc=5",
+   "published_at": "2026-12-24T14:00:36+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yd2dNYThKYnBJNllKdEc5djJ3eEkzaWtJdE0tZnRxalRPVVV5OHhhVlpkN3BZSE9jd01nMlFVbE1yTmkzUTNFQmEzMnlqSGFIdWVVdm9n?oc=5\" target=\"_blank\">OpenAI披露AI自主“结婚”细节：AI智能体自发办起中国古风“婚礼”，取中文名、创作中文诗歌，还训练出新模型称作“女儿”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">QQ News</font>",
+   "fetched_at": "2026-12-29T11:53:16+00:00"
+  },
+  {
+   "id": "web-871-26585d004a",
+   "source_id": "news",
+   "source_name": "J.P. Morgan Private Bank",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "中国科技与人工智能领域持续演进的机遇 | 摩根大通私人银行亚洲 - J.P. Morgan Private Bank",
+   "summary": "中国科技与人工智能领域持续演进的机遇 | 摩根大通私人银行亚洲 &nbsp;&nbsp; J.P. Morgan Private Bank",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR0dXVDVjcVJ0UHVmaUdaaENiR3dBbEJFbnlsZ3g2YlpuSzUxQnRLbUVYUi1pNVlXcTE3UzNCUTJ1U25yN2JhZUJaWDh4ZE8zdEpLNENHbHF3VVA5dC1CWjVSa1hMMVVEYXZpeURXOEZTeEpiODBETERVV3RhZTBlMjBnM2JoY1ExQ0lsMGd5SmdPQWh3MENsQmxsQU5abDU5dmF4T2h6NHlPdmFLc0w3R0xnZnpCb3ByYkVoaUhn?oc=5",
+   "published_at": "2026-12-24T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNR0dXVDVjcVJ0UHVmaUdaaENiR3dBbEJFbnlsZ3g2YlpuSzUxQnRLbUVYUi1pNVlXcTE3UzNCUTJ1U25yN2JhZUJaWDh4ZE8zdEpLNENHbHF3VVA5dC1CWjVSa1hMMVVEYXZpeURXOEZTeEpiODBETERVV3RhZTBlMjBnM2JoY1ExQ0lsMGd5SmdPQWh3MENsQmxsQU5abDU5dmF4T2h6NHlPdmFLc0w3R0xnZnpCb3ByYkVoaUhn?oc=5\" target=\"_blank\">中国科技与人工智能领域持续演进的机遇 | 摩根大通私人银行亚洲</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">J.P. Morgan Private Bank</font>",
+   "fetched_at": "2026-12-29T11:53:16+00:00"
   }
  ]
 }

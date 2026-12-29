@@ -13108,6 +13108,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOTlZLMXFjZE9ERUZsYTBPU2ZKTDNLeHlqbmtMRG9yNUMxdGVjUHV3bGIyMGxJUTNLS0ZneE00NkkxT0dDWHVjMjZ0NzBoQTBPVkEwdFVvWFFzakxKWE00aVpVVWxUNDZPMW55RHFGc3BhSXVWRkZDOEtzdGlPTzlFOGQyR3l5dG9WVmVrb19HRW9rYnpGZVAyUi1R?oc=5\" target=\"_blank\">Lost in space: uncovering fundamental limits of large language models in complex, spatial problem solving</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Frontiers</font>",
    "fetched_at": "2026-11-30T14:45:19+00:00"
+  },
+  {
+   "id": "web-1193-4517f6fd60",
+   "source_id": "news",
+   "source_name": "CEO Economy",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI将API价格减半,推出GPT-6 Sol与Luna,但独立测试显示能力提升有限 - CEO Economy",
+   "summary": "OpenAI将API价格减半,推出GPT-6 Sol与Luna,但独立测试显示能力提升有限 &nbsp;&nbsp; CEO Economy",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQaG02SWVQQkdRcF9ETjZ3UHY1SURiLVp0TExKcTY5Y0k5ZEZlYldjWmJBeTJNLU9rb1J4RXhSX0hKcGRtS0FlT3FlbkZmWllWMWRvZUJLa29pR0NkQnJDd0VpQ0tjTkFBa05zZGRSaHhvWEp4?oc=5",
+   "published_at": "2026-09-22T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBQaG02SWVQQkdRcF9ETjZ3UHY1SURiLVp0TExKcTY5Y0k5ZEZlYldjWmJBeTJNLU9rb1J4RXhSX0hKcGRtS0FlT3FlbkZmWllWMWRvZUJLa29pR0NkQnJDd0VpQ0tjTkFBa05zZGRSaHhvWEp4?oc=5\" target=\"_blank\">OpenAI将API价格减半,推出GPT-6 Sol与Luna,但独立测试显示能力提升有限</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CEO Economy</font>",
+   "fetched_at": "2026-12-29T11:53:16+00:00"
   }
  ]
 }

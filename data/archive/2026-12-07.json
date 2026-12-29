@@ -12797,6 +12797,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNZkhNaHZWdmd5WlMyUThZM1JURlo4clNONU1qX2dzbTdsbEQybWRpUUtxZWVkalY2ZG5JWm56T3ZKV3FfYVhaSm9xR1dZNFpqbGFQUVh4Sk83eklPMEpaTGJIR3A4cV9YSmY2M3VZVGpWb0NxdVF5NU1tc3VmWHlkSmxPNnlmTldodWllbmI0cVZwWGJ6T1FqdklvYw?oc=5\" target=\"_blank\">Physical AI funding surged in 2026, driven by Bezos’ Prometheus startup</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
    "fetched_at": "2026-12-21T11:24:57+00:00"
+  },
+  {
+   "id": "web-1179-bbf62863bd",
+   "source_id": "news",
+   "source_name": "CEO Economy",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI称其AI推翻了光滑四维庞加莱猜想，数学界才刚开始核查 - CEO Economy",
+   "summary": "OpenAI称其AI推翻了光滑四维庞加莱猜想，数学界才刚开始核查 &nbsp;&nbsp; CEO Economy",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTnlXbmd1M2ExT1RMazJla3phNkpIdjVIb0hNZlBmbFFhUW1xSjQ1a01pZGR2LU1BSjVhTFRBN3JRTmtMbHNHb2ZmX3JDTm45SDVKZENCQTRIczRlVG9vMHZHakUwdnNhX0VDUmdkMW16elFIc3JBQ19aR05vRW91TjViWVR5Mm95UDBWdUpHSGlQTXM?oc=5",
+   "published_at": "2026-12-07T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQTnlXbmd1M2ExT1RMazJla3phNkpIdjVIb0hNZlBmbFFhUW1xSjQ1a01pZGR2LU1BSjVhTFRBN3JRTmtMbHNHb2ZmX3JDTm45SDVKZENCQTRIczRlVG9vMHZHakUwdnNhX0VDUmdkMW16elFIc3JBQ19aR05vRW91TjViWVR5Mm95UDBWdUpHSGlQTXM?oc=5\" target=\"_blank\">OpenAI称其AI推翻了光滑四维庞加莱猜想，数学界才刚开始核查</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CEO Economy</font>",
+   "fetched_at": "2026-12-29T11:53:16+00:00"
   }
  ]
 }
