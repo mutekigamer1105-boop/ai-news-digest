@@ -12482,6 +12482,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNS2xWbHJ4STBKWlNjMnJTVF9RZHJRNHFGZW9Yc3ZiOTBtSGdiX3J5U0R1WVNCTVJYQjVXRFJCMVhqeUFVUk91a2IzeG1LX1BZanhVQ0V4REFMWk5zaFpOckhVaGVvME0yNmhSak4zWlBsWDFZX0dQVWV5ZkZCX3FzRHBvVEtSNnRWOS1LZ25oZXpaNUttSVE?oc=5\" target=\"_blank\">Which jobs are most at risk from AI and which are safer?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Euronews.com</font>",
    "fetched_at": "2026-12-27T10:52:02+00:00"
+  },
+  {
+   "id": "web-1157-805ff4fd10",
+   "source_id": "news",
+   "source_name": "FT Chinese",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Oracle says it completed OpenAI project early, boosting investor outlook - FT Chinese",
+   "summary": "Oracle says it completed OpenAI project early, boosting investor outlook &nbsp;&nbsp; FT Chinese",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQUhrblVieU5VbGZHSEZJWmlNTjIxMVFwYTVZaDRQWml3RGRKMW1kNTFlNHBVTHRzazlZUzNRSkM4RjNqRDlxUVk0WDBjd0ZlTEJrM2hCYkJvMzFRUDdCV1JOdVVZM1dTYzRLQWdPbkxFaUxOV1kteGJJLVFKZ0VkSGZn?oc=5",
+   "published_at": "2026-12-15T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPQUhrblVieU5VbGZHSEZJWmlNTjIxMVFwYTVZaDRQWml3RGRKMW1kNTFlNHBVTHRzazlZUzNRSkM4RjNqRDlxUVk0WDBjd0ZlTEJrM2hCYkJvMzFRUDdCV1JOdVVZM1dTYzRLQWdPbkxFaUxOV1kteGJJLVFKZ0VkSGZn?oc=5\" target=\"_blank\">Oracle says it completed OpenAI project early, boosting investor outlook</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FT Chinese</font>",
+   "fetched_at": "2026-12-30T11:28:08+00:00"
   }
  ]
 }

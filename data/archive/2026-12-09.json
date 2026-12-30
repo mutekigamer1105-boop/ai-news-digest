@@ -11981,6 +11981,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnRhWl9vb2ZWeEt2eGxRNlhfeG5aU2RlRHVETk5kanhKejlqZU1samJqc3RZNGs4MHBOVUFfU1d5dmJzVkRjdnpfdVFwVXhpVnFxTkROMElDT2t5YkFxMXZ1c0dBbzlsM3VkRU1fU2ljSTluOEk2dS1nck0yb01VR3pkLTVXYVN0alpOV0NiNXFYOEFzZy1LeVoydXU3blJBbDZrWkRCY3B5Zw?oc=5\" target=\"_blank\">AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
    "fetched_at": "2026-12-29T11:53:16+00:00"
+  },
+  {
+   "id": "web-990-8e39db8951",
+   "source_id": "news",
+   "source_name": "东方财富",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "华为回应余承东不再直接负责AI大模型业务传闻：相关说法不实 - 东方财富",
+   "summary": "华为回应余承东不再直接负责AI大模型业务传闻：相关说法不实 &nbsp;&nbsp; 东方财富",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TVDRqeGhmdEpMSTlLWlpqWE9JYmk2b0JkMlcxRmVfS0ZtOWNYV3Bnem1HUk1PakRMNFVVWFA3NmdmUVZxRHZpaFI0TEhNU0xZU0phejYzR3lGNTJUSmVSUGN0bDdUdw?oc=5",
+   "published_at": "2026-12-09T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TVDRqeGhmdEpMSTlLWlpqWE9JYmk2b0JkMlcxRmVfS0ZtOWNYV3Bnem1HUk1PakRMNFVVWFA3NmdmUVZxRHZpaFI0TEhNU0xZU0phejYzR3lGNTJUSmVSUGN0bDdUdw?oc=5\" target=\"_blank\">华为回应余承东不再直接负责AI大模型业务传闻：相关说法不实</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+   "fetched_at": "2026-12-30T11:28:08+00:00"
   }
  ]
 }

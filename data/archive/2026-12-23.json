@@ -11061,6 +11061,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ3FNTEVOeUttSUg0ZDFUWHdXWkh2U0xSTGhMNWZsMlBIbDUwUUtyOEZwMjRaY3lfUnNObTFtX2Jta3RZLUx5OUNfNjNHVW9TMl9nQmRNdEJVNHA0Mk5rZUJNbzRydjZfQXdWWnVyLWxsZlNYUUJILXl3WldLY0Rsd0NFQjFnWGwwSnJiU2gzaklzUWJod0dIMEVR?oc=5\" target=\"_blank\">OpenAI推出GPT-6.3 Astra,瞄准企业财务分析市场</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CEO Economy</font>",
    "fetched_at": "2026-12-28T12:42:57+00:00"
+  },
+  {
+   "id": "web-959-82c27f52f2",
+   "source_id": "news",
+   "source_name": "上海新闻",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "中国参与搭建具身智能“考场” 全球AI大模型同场竞技 - 上海新闻",
+   "summary": "中国参与搭建具身智能“考场” 全球AI大模型同场竞技 &nbsp;&nbsp; 上海新闻",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zTzdLRDQ2WUlOa09Sb1R4UmxTNDdNWnF3c3g1U0hDYXl2R1JIbWhTRmlucHpZbm9nZG5oU3JJYnRDbWZUT180UU9Ea0ROejBGRmtQRTJ5NWFNOWtXSVVJMktIUEJ4cXZsN05wcUMxSHI?oc=5",
+   "published_at": "2026-12-23T03:54:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE0zTzdLRDQ2WUlOa09Sb1R4UmxTNDdNWnF3c3g1U0hDYXl2R1JIbWhTRmlucHpZbm9nZG5oU3JJYnRDbWZUT180UU9Ea0ROejBGRmtQRTJ5NWFNOWtXSVVJMktIUEJ4cXZsN05wcUMxSHI?oc=5\" target=\"_blank\">中国参与搭建具身智能“考场” 全球AI大模型同场竞技</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">上海新闻</font>",
+   "fetched_at": "2026-12-30T11:28:08+00:00"
   }
  ]
 }

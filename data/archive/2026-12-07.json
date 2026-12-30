@@ -12819,6 +12819,29 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQTnlXbmd1M2ExT1RMazJla3phNkpIdjVIb0hNZlBmbFFhUW1xSjQ1a01pZGR2LU1BSjVhTFRBN3JRTmtMbHNHb2ZmX3JDTm45SDVKZENCQTRIczRlVG9vMHZHakUwdnNhX0VDUmdkMW16elFIc3JBQ19aR05vRW91TjViWVR5Mm95UDBWdUpHSGlQTXM?oc=5\" target=\"_blank\">OpenAI称其AI推翻了光滑四维庞加莱猜想，数学界才刚开始核查</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CEO Economy</font>",
    "fetched_at": "2026-12-29T11:53:16+00:00"
+  },
+  {
+   "id": "web-1174-1750d9fca4",
+   "source_id": "news",
+   "source_name": "CEO Economy",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI将常驻智能体Dots推广至ChatGPT Plus及欧洲地区；企业版1月14日起计费 - CEO Economy",
+   "summary": "OpenAI将常驻智能体Dots推广至ChatGPT Plus及欧洲地区；企业版1月14日起计费 &nbsp;&nbsp; CEO Economy",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZGswSGVYQzlKLS12SVl2SnNXX3BwSllGRnBqQ0Q3SHd1ZmRWa2k4QW14VDA1UjNpRlkySktDTVVaYm9zS24wV1lRcTZWVWx4VUdTTUtiU0RWWnpleExtc1F1UXNobXpmc1BacTdCYkFoMUFLN1IwcUllTVNHZ2FJRkZJckNHbmRqSmpYanV4aVJXNnNsek84?oc=5",
+   "published_at": "2026-12-07T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPZGswSGVYQzlKLS12SVl2SnNXX3BwSllGRnBqQ0Q3SHd1ZmRWa2k4QW14VDA1UjNpRlkySktDTVVaYm9zS24wV1lRcTZWVWx4VUdTTUtiU0RWWnpleExtc1F1UXNobXpmc1BacTdCYkFoMUFLN1IwcUllTVNHZ2FJRkZJckNHbmRqSmpYanV4aVJXNnNsek84?oc=5\" target=\"_blank\">OpenAI将常驻智能体Dots推广至ChatGPT Plus及欧洲地区；企业版1月14日起计费</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CEO Economy</font>",
+   "fetched_at": "2026-12-30T11:28:08+00:00"
   }
  ]
 }

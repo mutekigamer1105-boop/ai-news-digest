@@ -12146,6 +12146,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyLVlYUUtJZHVyM3FSelNLb0Q5Y0RDWmF0MTVuY3BWLXBfUERxRHFqWldYVkFfVTgxSVdRNzdMTWlJMnREM3lvbWRwRHFDUWZTRlVkcTB3X0ViSE0?oc=5\" target=\"_blank\">2026年AI大模型竞技场：后训练技术突破与性能跃迁</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
    "fetched_at": "2026-12-27T10:52:02+00:00"
+  },
+  {
+   "id": "web-1176-cc26a5a6d8",
+   "source_id": "news",
+   "source_name": "FT Chinese",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "美国逮捕OpenAI沙特籍员工，指其涉嫌在办公室安装窃听设备 - FT Chinese",
+   "summary": "美国逮捕OpenAI沙特籍员工，指其涉嫌在办公室安装窃听设备 &nbsp;&nbsp; FT Chinese",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5IbVNFSzhOcUFIaHlHZTIwX2ktOS1DQzNfZmphQVpHN3dBSlk4bW8tek1UUWJFNkhBUnNxN2lwb1dhYWxiZFBzdUIzZmRuQU1vMllTUG9fRQ?oc=5",
+   "published_at": "2026-10-14T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE5IbVNFSzhOcUFIaHlHZTIwX2ktOS1DQzNfZmphQVpHN3dBSlk4bW8tek1UUWJFNkhBUnNxN2lwb1dhYWxiZFBzdUIzZmRuQU1vMllTUG9fRQ?oc=5\" target=\"_blank\">美国逮捕OpenAI沙特籍员工，指其涉嫌在办公室安装窃听设备</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FT Chinese</font>",
+   "fetched_at": "2026-12-30T11:28:08+00:00"
   }
  ]
 }

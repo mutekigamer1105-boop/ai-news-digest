@@ -108,6 +108,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnekQySHJOSlZjVnlZbEhDMGJQeGpEaGs1bU1hMm1wWGtXNlQxZVRQVFRITVFUa2YtZi1Tb3ZpbUExMFdyd2EzYnNJSWpQT3JLUU5KTDEySjEtX0lFYkpF?oc=5\" target=\"_blank\">Introducing GPT-Rosalind for life sciences research</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
    "fetched_at": "2026-11-06T11:42:17+00:00"
+  },
+  {
+   "id": "web-1171-e7b3a15392",
+   "source_id": "news",
+   "source_name": "36Kr",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "郝珂灵重磅之作《AI帝国》中文版首发，揭开OpenAI的遮羞布 - 36Kr",
+   "summary": "郝珂灵重磅之作《AI帝国》中文版首发，揭开OpenAI的遮羞布 &nbsp;&nbsp; 36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14TDdhaVNuZlVjWklQMmp2ZGlxMGctd3h1YldJbHlGVjYwMFhsaTgwQnNDSktGTnJ6ZTBUbGNmSnBLVndPc2d1bndEMGc0UQ?oc=5",
+   "published_at": "2026-04-16T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE14TDdhaVNuZlVjWklQMmp2ZGlxMGctd3h1YldJbHlGVjYwMFhsaTgwQnNDSktGTnJ6ZTBUbGNmSnBLVndPc2d1bndEMGc0UQ?oc=5\" target=\"_blank\">郝珂灵重磅之作《AI帝国》中文版首发，揭开OpenAI的遮羞布</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">36Kr</font>",
+   "fetched_at": "2026-12-30T11:28:08+00:00"
   }
  ]
 }

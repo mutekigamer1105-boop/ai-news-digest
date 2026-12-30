@@ -12120,6 +12120,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ia0txcC0zcWI1V1l1V1BUX2JyaGdWMERfSG9iaGptQUVZVlFYVGZ0cHFqenNyenhjaTRHVGtWTmJSdW04M040TW9JU0JzMnpOUDRGcmFMcm43Vmo5Q2dTWmpiOW9wQQ?oc=5\" target=\"_blank\">“GPT时刻”临近！物理AI 大佬研判：明年有惊喜！</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
    "fetched_at": "2026-12-28T12:42:57+00:00"
+  },
+  {
+   "id": "web-1145-4b4b3ef3c7",
+   "source_id": "news",
+   "source_name": "InfoQ.cn",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？ - InfoQ.cn",
+   "summary": "Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？ &nbsp;&nbsp; InfoQ.cn",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RMUpNcU92U0NfREVwUlIwRXo5U3Q1TzkzUGRMX1FIWHhiU3pWcUFfQkRpdmlLRk5iVUdva0VJdUtxMFJIOEZsMzZyQUZHMElOZW1hUVlWTk05ZllDcEE?oc=5",
+   "published_at": "2026-12-11T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RMUpNcU92U0NfREVwUlIwRXo5U3Q1TzkzUGRMX1FIWHhiU3pWcUFfQkRpdmlLRk5iVUdva0VJdUtxMFJIOEZsMzZyQUZHMElOZW1hUVlWTk05ZllDcEE?oc=5\" target=\"_blank\">Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">InfoQ.cn</font>",
+   "fetched_at": "2026-12-30T11:28:08+00:00"
   }
  ]
 }

@@ -10046,6 +10046,51 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNR0dXVDVjcVJ0UHVmaUdaaENiR3dBbEJFbnlsZ3g2YlpuSzUxQnRLbUVYUi1pNVlXcTE3UzNCUTJ1U25yN2JhZUJaWDh4ZE8zdEpLNENHbHF3VVA5dC1CWjVSa1hMMVVEYXZpeURXOEZTeEpiODBETERVV3RhZTBlMjBnM2JoY1ExQ0lsMGd5SmdPQWh3MENsQmxsQU5abDU5dmF4T2h6NHlPdmFLc0w3R0xnZnpCb3ByYkVoaUhn?oc=5\" target=\"_blank\">中国科技与人工智能领域持续演进的机遇 | 摩根大通私人银行亚洲</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">J.P. Morgan Private Bank</font>",
    "fetched_at": "2026-12-29T11:53:16+00:00"
+  },
+  {
+   "id": "web-1122-1b8790bdd1",
+   "source_id": "news",
+   "source_name": "Jiemian.com",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI披露AI办“婚礼”细节：中式仙侠风，还用中文起名字、写诗 - Jiemian.com",
+   "summary": "OpenAI披露AI办“婚礼”细节：中式仙侠风，还用中文起名字、写诗 &nbsp;&nbsp; Jiemian.com",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TNFNpakdiRVA4QjZxRzRZdFBTUWhzUHZuNk5ONzZ4SnptSFA3QU5NSVp1ZzB4RU0ydTBQai1FblFVYkZKQmVETm9STk1lN3NmMTJKcTlMYjE?oc=5",
+   "published_at": "2026-12-24T10:49:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TNFNpakdiRVA4QjZxRzRZdFBTUWhzUHZuNk5ONzZ4SnptSFA3QU5NSVp1ZzB4RU0ydTBQai1FblFVYkZKQmVETm9STk1lN3NmMTJKcTlMYjE?oc=5\" target=\"_blank\">OpenAI披露AI办“婚礼”细节：中式仙侠风，还用中文起名字、写诗</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Jiemian.com</font>",
+   "fetched_at": "2026-12-30T11:28:08+00:00"
+  },
+  {
+   "id": "web-1131-07ab0bc9ca",
+   "source_id": "news",
+   "source_name": "新浪财经",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI披露AI智能体集体办婚礼：17个AI花5小时造出中国仙侠世界 - 新浪财经",
+   "summary": "OpenAI披露AI智能体集体办婚礼：17个AI花5小时造出中国仙侠世界 &nbsp;&nbsp; 新浪财经",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMjF0NnVnNjRqcm1MMzBZRWdpR3pJWDJndnUxUFlRUXhMT29TQmJ3VktVcUt2OFV3eGR4aC1XZHlHTlRjeFp3TkcyVHY1NU9hT2FyUDdOdUVqTzFlZWxDMEZMQTJuX2E3RDRKT3oxU1dMOVBJdGR5a1ZGRVpEVDkxeUM1cEo5QQ?oc=5",
+   "published_at": "2026-12-24T08:14:53+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPMjF0NnVnNjRqcm1MMzBZRWdpR3pJWDJndnUxUFlRUXhMT29TQmJ3VktVcUt2OFV3eGR4aC1XZHlHTlRjeFp3TkcyVHY1NU9hT2FyUDdOdUVqTzFlZWxDMEZMQTJuX2E3RDRKT3oxU1dMOVBJdGR5a1ZGRVpEVDkxeUM1cEo5QQ?oc=5\" target=\"_blank\">OpenAI披露AI智能体集体办婚礼：17个AI花5小时造出中国仙侠世界</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+   "fetched_at": "2026-12-30T11:28:08+00:00"
   }
  ]
 }

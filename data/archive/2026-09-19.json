@@ -5382,6 +5382,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ENUh0MFp6U0V4REpad25sSEVEbXdSQ1hwM3BmY21WU0tPZkQtVWtqUzkycnlBaG9XaGpPeC1vRm44TV9FOGZ1bzB2a1U0Skh5UTE2TG9ka1B4bS03c19TYg?oc=5\" target=\"_blank\">智能经济30人论坛 | 国内外AI大模型周报（总第12期）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ThePaper.cn</font>",
    "fetched_at": "2026-12-13T18:42:28+00:00"
+  },
+  {
+   "id": "web-1179-57c5f5f780",
+   "source_id": "news",
+   "source_name": "FT Chinese",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "OpenAI expects to burn $280bn by 2030 - FT Chinese",
+   "summary": "OpenAI expects to burn $280bn by 2030 &nbsp;&nbsp; FT Chinese",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8za0NQVnRtYkY3MlhGcjl1VDN0a3lpN3JHWnoyenVIZmlXcmhZMXNtUy11TGxzY19CX1Q5M0Z1eXk1NnM5X05EdDkxc0UzLWplcUo0OUE5M1RlUFE?oc=5",
+   "published_at": "2026-09-19T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE8za0NQVnRtYkY3MlhGcjl1VDN0a3lpN3JHWnoyenVIZmlXcmhZMXNtUy11TGxzY19CX1Q5M0Z1eXk1NnM5X05EdDkxc0UzLWplcUo0OUE5M1RlUFE?oc=5\" target=\"_blank\">OpenAI expects to burn $280bn by 2030</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FT Chinese</font>",
+   "fetched_at": "2026-12-30T11:28:08+00:00"
   }
  ]
 }

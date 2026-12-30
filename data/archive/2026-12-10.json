@@ -9125,6 +9125,29 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNTmpfZjRLcWF5RHItTVhTWmtqTHFpeGhtbkFpRGt3bTFwbk5RTnl1VHBWTjJPeHVvdkpNY3A1WlQ4QUZ4RkUxUENIczJ0LTI4YWRCTnE0TXNXbDNRRkdVUlNVaVV4Q3BndXJxcXRrVDBjYUwxSzRSWVl6TGpiMUtlSFpIUkVnblczS09qX1ZZVk5zdEtWZzJoWTFOZ0xvdw?oc=5\" target=\"_blank\">The AI 'hackpocalypse' is coming for you - here's how to get ready</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
    "fetched_at": "2026-12-26T10:45:18+00:00"
+  },
+  {
+   "id": "web-996-f2b1e50c14",
+   "source_id": "news",
+   "source_name": "上观",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "适配AI大模型出海新需求，临港新片区数据跨境合规服务迈入2.0版 - 上观",
+   "summary": "适配AI大模型出海新需求，临港新片区数据跨境合规服务迈入2.0版 &nbsp;&nbsp; 上观",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJdXhOV3plQVdBcXZFejRZWmhTbmQzTFV1ZDEyZWR2TGt0MWV4a3VEWHhpcGo4SE1VaG5faS0xVjZKaGFJclp4U3Aydm8tOVNOOVFPWjhvY21QSWM?oc=5",
+   "published_at": "2026-12-10T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型",
+    "治理"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJdXhOV3plQVdBcXZFejRZWmhTbmQzTFV1ZDEyZWR2TGt0MWV4a3VEWHhpcGo4SE1VaG5faS0xVjZKaGFJclp4U3Aydm8tOVNOOVFPWjhvY21QSWM?oc=5\" target=\"_blank\">适配AI大模型出海新需求，临港新片区数据跨境合规服务迈入2.0版</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">上观</font>",
+   "fetched_at": "2026-12-30T11:28:08+00:00"
   }
  ]
 }
