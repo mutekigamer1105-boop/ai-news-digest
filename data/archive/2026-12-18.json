@@ -11589,6 +11589,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOdFFUWkgzVTFTcmFaZERJWF9iOTdKLTRsOFRQb0UtcGdjb1FqV3N0bFYyQ3ZmajEwb1RkZHZTZEM3bjRwVUFONUlfQjVoc1haekRvRkI3OGItQ1RsMWZEZDZUYzh2SEtaVzlUMjFjRGs4NU5idEVVd1JfZTZYY2lLNjlGUXNFSGxNSW5oUVlR?oc=5\" target=\"_blank\">OpenAI为ChatGPT语音功能加入实时视觉能力,可边说边看任务进展</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CEO Economy</font>",
    "fetched_at": "2026-12-28T12:42:57+00:00"
+  },
+  {
+   "id": "web-711-8500bb8d6d",
+   "source_id": "news",
+   "source_name": "SiliconANGLE",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Foundation Friday: Google, OpenAI and Meta release new AI models - SiliconANGLE",
+   "summary": "Foundation Friday: Google, OpenAI and Meta release new AI models &nbsp;&nbsp; SiliconANGLE",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWEtbjFmWHVmNDJvNXk4N0xNd2JZbFJjaUdOa0hkSGEwYWgwTHdLQnE1U3cyaUhHeDJpWlRVX0htMHdlM01iRTZzLThrWHVGX25EVTZnTm85WnB6VFhVSGtLTEtna1owQ2hWTm1lZTRsemhNVVFvc25pWmNoZHlUby1jVDk3aVFtNGlnSTJrcWNrd3l1aUFiR3J4cnlzUTNE?oc=5",
+   "published_at": "2026-12-18T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWEtbjFmWHVmNDJvNXk4N0xNd2JZbFJjaUdOa0hkSGEwYWgwTHdLQnE1U3cyaUhHeDJpWlRVX0htMHdlM01iRTZzLThrWHVGX25EVTZnTm85WnB6VFhVSGtLTEtna1owQ2hWTm1lZTRsemhNVVFvc25pWmNoZHlUby1jVDk3aVFtNGlnSTJrcWNrd3l1aUFiR3J4cnlzUTNE?oc=5\" target=\"_blank\">Foundation Friday: Google, OpenAI and Meta release new AI models</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SiliconANGLE</font>",
+   "fetched_at": "2026-12-31T11:48:01+00:00"
   }
  ]
 }

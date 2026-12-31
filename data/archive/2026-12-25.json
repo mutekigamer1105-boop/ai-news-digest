@@ -7716,6 +7716,95 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qcExpbDM3R3dVaWFRVno2cy1GXzRDM0xXRmR3R0V3YWxmNE1QVU5hdTRKYUsyWkoxQzhBVVU2ZUhVYzh6dUZUX2M5UnNOUQ?oc=5\" target=\"_blank\">OpenAI的17个AI办了一场中式婚礼，但这不是一个浪漫故事</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">36氪</font>",
    "fetched_at": "2026-12-30T11:28:08+00:00"
+  },
+  {
+   "id": "web-1102-0563007f91",
+   "source_id": "news",
+   "source_name": "上观",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI失控风险浮出水面！AI用中文写诗、办中式婚礼，还给人类发请帖 - 上观",
+   "summary": "OpenAI失控风险浮出水面！AI用中文写诗、办中式婚礼，还给人类发请帖 &nbsp;&nbsp; 上观",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPemNPT01JekxVNUdPVWF2RHVyQUd6Y05nby0zdXJCTjZwVS0zSHNLUXJzdmwxdElrU0V4RDAxRWdWQjZCT2J3NjcxbWJNZzVWMGRCNFVFVTV6aWc?oc=5",
+   "published_at": "2026-12-25T22:36:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPemNPT01JekxVNUdPVWF2RHVyQUd6Y05nby0zdXJCTjZwVS0zSHNLUXJzdmwxdElrU0V4RDAxRWdWQjZCT2J3NjcxbWJNZzVWMGRCNFVFVTV6aWc?oc=5\" target=\"_blank\">OpenAI失控风险浮出水面！AI用中文写诗、办中式婚礼，还给人类发请帖</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">上观</font>",
+   "fetched_at": "2026-12-31T11:48:01+00:00"
+  },
+  {
+   "id": "web-1114-627683223f",
+   "source_id": "news",
+   "source_name": "新浪财经",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI披露AI“结婚”细节：用中文求婚、写诗、办中式婚礼、交换婚戒 - 新浪财经",
+   "summary": "OpenAI披露AI“结婚”细节：用中文求婚、写诗、办中式婚礼、交换婚戒 &nbsp;&nbsp; 新浪财经",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85YklqcTVCVEdYMHdHaVA3Z2E3b3E1ZFlQTV9meXBWRTdiRFhDY3FFVXJ3dWhjeG9wUHZpZUltWjJjeEpPNUhodmhBTzUyT2hOVEc5NEZ4cm5aaEx0cmJ6N2VKMmdiNTlyUFF0dW9R?oc=5",
+   "published_at": "2026-12-25T10:14:01+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE85YklqcTVCVEdYMHdHaVA3Z2E3b3E1ZFlQTV9meXBWRTdiRFhDY3FFVXJ3dWhjeG9wUHZpZUltWjJjeEpPNUhodmhBTzUyT2hOVEc5NEZ4cm5aaEx0cmJ6N2VKMmdiNTlyUFF0dW9R?oc=5\" target=\"_blank\">OpenAI披露AI“结婚”细节：用中文求婚、写诗、办中式婚礼、交换婚戒</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+   "fetched_at": "2026-12-31T11:48:01+00:00"
+  },
+  {
+   "id": "web-1151-95c8d9b9d9",
+   "source_id": "news",
+   "source_name": "新浪网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI 内部模型已完成：聪明到足以逃出去，人类认不出|Anthropic|OpenAI|Model2_新浪新闻 - 新浪网",
+   "summary": "OpenAI 内部模型已完成：聪明到足以逃出去，人类认不出|Anthropic|OpenAI|Model2_新浪新闻 &nbsp;&nbsp; 新浪网",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yQjdTdldJN1E1OUVKNTM3Z29zc2VLNExzMHZwQWJHWmlXTmtPWmdPRlNuM3kzMmlZZzVwY0tKUnM5OTRKbXU1dWdvekJOd3ZWeHBBWDdoOWxJR2ZyZFdhdDZUVQ?oc=5",
+   "published_at": "2026-12-25T09:30:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yQjdTdldJN1E1OUVKNTM3Z29zc2VLNExzMHZwQWJHWmlXTmtPWmdPRlNuM3kzMmlZZzVwY0tKUnM5OTRKbXU1dWdvekJOd3ZWeHBBWDdoOWxJR2ZyZFdhdDZUVQ?oc=5\" target=\"_blank\">OpenAI 内部模型已完成：聪明到足以逃出去，人类认不出|Anthropic|OpenAI|Model2_新浪新闻</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪网</font>",
+   "fetched_at": "2026-12-31T11:48:01+00:00"
+  },
+  {
+   "id": "web-1161-afb1b5f20d",
+   "source_id": "news",
+   "source_name": "新浪网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "Agent 们给自己造了身体结婚，穿中式礼服说我爱你|OpenAI|Agent_新浪新闻 - 新浪网",
+   "summary": "Agent 们给自己造了身体结婚，穿中式礼服说我爱你|OpenAI|Agent_新浪新闻 &nbsp;&nbsp; 新浪网",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HdFlaa2xNT0pIVlA1d2dCUTdXZkhYcy1MODZQQVJrTzlsUEppOWlSQkZuUkZsWDBLY1VxcmNxclB3R3VybVVMQjRqOFJ2YU1uc0lzN2pkb29oZlVBVGVDYlNHZw?oc=5",
+   "published_at": "2026-12-25T02:28:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HdFlaa2xNT0pIVlA1d2dCUTdXZkhYcy1MODZQQVJrTzlsUEppOWlSQkZuUkZsWDBLY1VxcmNxclB3R3VybVVMQjRqOFJ2YU1uc0lzN2pkb29oZlVBVGVDYlNHZw?oc=5\" target=\"_blank\">Agent 们给自己造了身体结婚，穿中式礼服说我爱你|OpenAI|Agent_新浪新闻</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪网</font>",
+   "fetched_at": "2026-12-31T11:48:01+00:00"
   }
  ]
 }

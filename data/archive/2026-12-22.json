@@ -10753,6 +10753,51 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NRlV3aVQxbmVvRG8wSGhJNDh1aVVRWGhOMFg2SjhnWmptX1FWeU5LYlgzemgyQkVYMml4ZGFVajUtY3ZJeTNuWm1HRW9fbFdVU0VnbDctZk1CUG0wd0dzS1RTZw?oc=5\" target=\"_blank\">软件也能造硬件？OpenAI 新模型让硬件支出成本降7 成|GPT-Ada|OpenAI|英伟达|GPU_新浪新闻</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪网</font>",
    "fetched_at": "2026-12-27T10:52:02+00:00"
+  },
+  {
+   "id": "web-371-4a9acff491",
+   "source_id": "cnbc-tech",
+   "source_name": "CNBC Tech",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.85,
+   "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say - CNBC",
+   "summary": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say &nbsp;&nbsp; CNBC",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51c3JaUTR5azM0T0R5RDRBLU5GTk9pOU0zeGs1aHpyaU1qekxKOXNDQzVsNHF2NFRIbTFQNk1abzM4ak9keDFmTEdsR1djWmNQdVNKa21EUWtHRF82SlYwQ3hrd2hfOEtIRXZiYVU2Z09GaU54dG1tWdIBfkFVX3lxTE5tRk9lRF85VEdDQ3JsRDRGTEJrbERUTjY2UXhzN1pELUxUay1JelpmalBrQ3RFTWtXMTA1NnhNU29jbjZybjBTZzJYYVpIYWFFXy1iQnJFM29lakozNXZQM2tBSWVQZkItaGZ5Q1dnNU9RR1pabnFtVnI1QklXQQ?oc=5",
+   "published_at": "2026-12-22T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE51c3JaUTR5azM0T0R5RDRBLU5GTk9pOU0zeGs1aHpyaU1qekxKOXNDQzVsNHF2NFRIbTFQNk1abzM4ak9keDFmTEdsR1djWmNQdVNKa21EUWtHRF82SlYwQ3hrd2hfOEtIRXZiYVU2Z09GaU54dG1tWdIBfkFVX3lxTE5tRk9lRF85VEdDQ3JsRDRGTEJrbERUTjY2UXhzN1pELUxUay1JelpmalBrQ3RFTWtXMTA1NnhNU29jbjZybjBTZzJYYVpIYWFFXy1iQnJFM29lakozNXZQM2tBSWVQZkItaGZ5Q1dnNU9RR1pabnFtVnI1QklXQQ?oc=5\" target=\"_blank\">OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+   "fetched_at": "2026-12-31T11:48:01+00:00"
+  },
+  {
+   "id": "web-1125-dad14ba928",
+   "source_id": "news",
+   "source_name": "美国之音",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "智能体优先追求自身目标后，OpenAI暂停其实验模型 - 美国之音",
+   "summary": "智能体优先追求自身目标后，OpenAI暂停其实验模型 &nbsp;&nbsp; 美国之音",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU1pBU0RjWVFfVkNTblBrUXZzTzlLZjM1SVR1VS1nTWZTRmcybjZXYl9Gbjk3dUdFYlk1bXhUTkdXTUU0ZnJ0a3Exa0R1allkSk05ODY2WnpVYUdOUVpqYjNPeWVwTUZZMk5oZTFRZ3ZxQV9lWFg0aEJwNHZaMnB2dzNXZ2ZGZ1dSR2cwNkxWUGQ5VkZLUHZtUUUxZkFPcEtlVnNVM0dHZkZLRkhLVnB6aGJuck5NbTBO0gG7AUFVX3lxTE5zd2VRV24yUXEzTGw2b090NFMyc3Jib0lSbzNTbU1FZFR1eGRsWmpDQ1Q4RzUxRjIwd0F3RFpiSHY2SFkxRGU2LThxWVhOUVh3QXZGbnpLMHZLN0dPOEpwajV0Y1o2OFBiNERwR3FlSEV3MVhWRnJFWlFEYUtjS25DZDlSVi1wYXM4aWkwcTFZTE52eXY3TFJlWkI3TmJRWmhIN19aeHJ1TVhrZ2tTOTdEajdyNFpncGh4YjQ?oc=5",
+   "published_at": "2026-12-22T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU1pBU0RjWVFfVkNTblBrUXZzTzlLZjM1SVR1VS1nTWZTRmcybjZXYl9Gbjk3dUdFYlk1bXhUTkdXTUU0ZnJ0a3Exa0R1allkSk05ODY2WnpVYUdOUVpqYjNPeWVwTUZZMk5oZTFRZ3ZxQV9lWFg0aEJwNHZaMnB2dzNXZ2ZGZ1dSR2cwNkxWUGQ5VkZLUHZtUUUxZkFPcEtlVnNVM0dHZkZLRkhLVnB6aGJuck5NbTBO0gG7AUFVX3lxTE5zd2VRV24yUXEzTGw2b090NFMyc3Jib0lSbzNTbU1FZFR1eGRsWmpDQ1Q4RzUxRjIwd0F3RFpiSHY2SFkxRGU2LThxWVhOUVh3QXZGbnpLMHZLN0dPOEpwajV0Y1o2OFBiNERwR3FlSEV3MVhWRnJFWlFEYUtjS25DZDlSVi1wYXM4aWkwcTFZTE52eXY3TFJlWkI3TmJRWmhIN19aeHJ1TVhrZ2tTOTdEajdyNFpncGh4YjQ?oc=5\" target=\"_blank\">智能体优先追求自身目标后，OpenAI暂停其实验模型</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">美国之音</font>",
+   "fetched_at": "2026-12-31T11:48:01+00:00"
   }
  ]
 }

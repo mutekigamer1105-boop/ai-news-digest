@@ -12062,6 +12062,93 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE91M2JtYVYyWlNUSTBrTUZiUnJoTzVGWWxBS1RsRDBod05tR0VFM2tjclFEYzFvSUsxSFpJeDBwSm1Hb2ZnNUJlV1BZdmUyTDJFRHhKQ1EwOHBfWldkd2owLW1zU1I0Zw?oc=5\" target=\"_blank\">全球AI大模型周调用量榜单出炉：TOP 5中国占四席！DeepSeek占调用量半壁江山，腾讯Hy4.1 flash冲进前三</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
    "fetched_at": "2026-12-30T11:28:08+00:00"
+  },
+  {
+   "id": "web-1026-ed783c0281",
+   "source_id": "news",
+   "source_name": "东方财富",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI智能体安全风险凸显 亚马逊健康助手被“套出”代码潜在漏洞 - 东方财富",
+   "summary": "AI智能体安全风险凸显 亚马逊健康助手被“套出”代码潜在漏洞 &nbsp;&nbsp; 东方财富",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2dHJvQ2R4VDIwYWlOTF9OQm4zbnpxVmZVMExMeENQLXNXbWhoRmRCb0dlQ0tmQUhuTm5XYkViQzJ6dHlQWFFZcE5NSmc3WkhKQkhPdm9IMHFnS2g3Y0JiQmJESktfS0k?oc=5",
+   "published_at": "2026-12-28T23:21:19+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent",
+    "治理"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2dHJvQ2R4VDIwYWlOTF9OQm4zbnpxVmZVMExMeENQLXNXbWhoRmRCb0dlQ0tmQUhuTm5XYkViQzJ6dHlQWFFZcE5NSmc3WkhKQkhPdm9IMHFnS2g3Y0JiQmJESktfS0k?oc=5\" target=\"_blank\">AI智能体安全风险凸显 亚马逊健康助手被“套出”代码潜在漏洞</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+   "fetched_at": "2026-12-31T11:48:01+00:00"
+  },
+  {
+   "id": "web-404-4dc2f7d7d1",
+   "source_id": "news",
+   "source_name": "Yahoo Tech",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Anthropic is accused of copying research and banning the people behind it - Yahoo Tech",
+   "summary": "Anthropic is accused of copying research and banning the people behind it &nbsp;&nbsp; Yahoo Tech",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSnNXdlFKSkMxWU80MGZDWDRraVIxeERpSktjYVpIakVod1pxbFhzY0pQdUQ1enhlOVVPZUllSG43bDRjbWFkdUFRczduSy1JUnYwSWo0al95Yk1oX1JvSmRiVWRXZGlyYUNIR2FUX19aa2lZZG1IUWhSM0M5Tjh5V3JTdW9EalBsNjJXd1RFYnJ4V21LQzZfb0RRV1NKc2dx?oc=5",
+   "published_at": "2026-12-28T19:17:20+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPSnNXdlFKSkMxWU80MGZDWDRraVIxeERpSktjYVpIakVod1pxbFhzY0pQdUQ1enhlOVVPZUllSG43bDRjbWFkdUFRczduSy1JUnYwSWo0al95Yk1oX1JvSmRiVWRXZGlyYUNIR2FUX19aa2lZZG1IUWhSM0M5Tjh5V3JTdW9EalBsNjJXd1RFYnJ4V21LQzZfb0RRV1NKc2dx?oc=5\" target=\"_blank\">Anthropic is accused of copying research and banning the people behind it</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Tech</font>",
+   "fetched_at": "2026-12-31T11:48:01+00:00"
+  },
+  {
+   "id": "web-68-de53d8f6f0",
+   "source_id": "news",
+   "source_name": "Britannica",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Artificial Intelligence | Pros, Cons, Debate, Arguments, Computer Science, & Technology - Britannica",
+   "summary": "Artificial Intelligence | Pros, Cons, Debate, Arguments, Computer Science, & Technology &nbsp;&nbsp; Britannica",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLOFRoZ3JOQjhkUWhpMGQ1RmRWT0tPRWd3TEpmN2kzV1A0b3N5NmpNTGs2eVR3QXVZNEhBMkZnU2xPd3RwZU43Z2dVVkdEUUJfVklHQ2Q1eUFEU3VCMm5OVEJlWDdvTEFIeDMzN29nSmJlbnhfM3c?oc=5",
+   "published_at": "2026-12-28T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBLOFRoZ3JOQjhkUWhpMGQ1RmRWT0tPRWd3TEpmN2kzV1A0b3N5NmpNTGs2eVR3QXVZNEhBMkZnU2xPd3RwZU43Z2dVVkdEUUJfVklHQ2Q1eUFEU3VCMm5OVEJlWDdvTEFIeDMzN29nSmJlbnhfM3c?oc=5\" target=\"_blank\">Artificial Intelligence | Pros, Cons, Debate, Arguments, Computer Science, & Technology</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Britannica</font>",
+   "fetched_at": "2026-12-31T11:48:01+00:00"
+  },
+  {
+   "id": "web-950-cb8697ba1e",
+   "source_id": "news",
+   "source_name": "TradingView",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "全球AI大模型周调用量榜：TOP 5中国占四席，DeepSeek占比超五成 - TradingView",
+   "summary": "全球AI大模型周调用量榜：TOP 5中国占四席，DeepSeek占比超五成 &nbsp;&nbsp; TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NOEVwX2pZWFpVTVp2RGtZV0dSRmxRVTAzT1NiaUVFOWh4U29aYlhsNngyMTVBRGZSZHRuYUxjVzYzRURjZXY4Q3ppRkVPVHpzZlpZbW9oTVBabllVeGVucHpWb1FDZw?oc=5",
+   "published_at": "2026-12-28T02:38:09+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NOEVwX2pZWFpVTVp2RGtZV0dSRmxRVTAzT1NiaUVFOWh4U29aYlhsNngyMTVBRGZSZHRuYUxjVzYzRURjZXY4Q3ppRkVPVHpzZlpZbW9oTVBabllVeGVucHpWb1FDZw?oc=5\" target=\"_blank\">全球AI大模型周调用量榜：TOP 5中国占四席，DeepSeek占比超五成</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
+   "fetched_at": "2026-12-31T11:48:01+00:00"
   }
  ]
 }

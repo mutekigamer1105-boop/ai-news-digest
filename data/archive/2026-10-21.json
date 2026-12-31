@@ -13130,6 +13130,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSEtjNVZHSWZra3JtRFpuc1NzMWwycnpVNTV0ZVJQLUJ4aHJDVERCWGtQblFHTHhXRWJYamhkTHlMb0YtSktfTHVjR1VUSGR0bG5BYUloVFdBbVJZMTFZZHRkQ1o3MUphaW9kN2oxZHB6MTdhVDhJMEU3RW9MUGowc0hVSkRuNjF4amkw?oc=5\" target=\"_blank\">OpenAI 如何在工作中使用 ChatGPT Atlas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
    "fetched_at": "2026-12-19T09:46:35+00:00"
+  },
+  {
+   "id": "web-1199-65690a587e",
+   "source_id": "news",
+   "source_name": "CEO Economy",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "ChatGPT广告业务扩展至89个国家 OpenAI称已有超10万广告主投放 - CEO Economy",
+   "summary": "ChatGPT广告业务扩展至89个国家 OpenAI称已有超10万广告主投放 &nbsp;&nbsp; CEO Economy",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KUW91aXNjdE1Rc3hOTWliTVl2VWhaVHdHcXU4cTJRdC1xYm5RMlZJc18xeHRFMmpZSU1kVXZIOWhUVXp1QzB1dWI0TVh1Y1VZeFk5aFFELTYyZ3ZUdTF6SjVnUVAxa0l3emc?oc=5",
+   "published_at": "2026-10-21T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9KUW91aXNjdE1Rc3hOTWliTVl2VWhaVHdHcXU4cTJRdC1xYm5RMlZJc18xeHRFMmpZSU1kVXZIOWhUVXp1QzB1dWI0TVh1Y1VZeFk5aFFELTYyZ3ZUdTF6SjVnUVAxa0l3emc?oc=5\" target=\"_blank\">ChatGPT广告业务扩展至89个国家 OpenAI称已有超10万广告主投放</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CEO Economy</font>",
+   "fetched_at": "2026-12-31T11:48:01+00:00"
   }
  ]
 }

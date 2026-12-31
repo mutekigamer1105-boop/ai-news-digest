@@ -5908,6 +5908,29 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sLVZhVE9KRV9sMnFzOXE1R05kTlUxaDBxRnR2OEo0N1Rma0VOUnpoQVFTRUY0bkVBUkxpUTRLMG1RNWxmWnN0dEdQN3A4SF83RlNoQXNXSmFILVFHM1M0RE1zbw?oc=5\" target=\"_blank\">GPT-3 发布前的 OpenAI 团建合影</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪网</font>",
    "fetched_at": "2026-12-30T11:28:08+00:00"
+  },
+  {
+   "id": "web-614-475a0cb31c",
+   "source_id": "news",
+   "source_name": "IMPRI Impact and Policy Research Institute",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Funding India’s AI Startups – Assessing IndiaAI Startup Financing Pillar (2024) - IMPRI Impact and Policy Research Institute",
+   "summary": "Funding India’s AI Startups – Assessing IndiaAI Startup Financing Pillar (2024) &nbsp;&nbsp; IMPRI Impact and Policy Research Institute",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4OFd6NjRmbWZVNGJYV3JIX21JNVJ6ZXdHc0dHaTc4MFhGTnRzNlgwWTFvcXdEMnd2WExXc05YcmlHaEtBN1d4cDRWcEMyWGFQVVU3dlNFalQyRnc4Ujl4Z1FnV3Z3Ym5rdFE?oc=5",
+   "published_at": "2026-12-27T16:14:20+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "融资",
+    "治理"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFA4OFd6NjRmbWZVNGJYV3JIX21JNVJ6ZXdHc0dHaTc4MFhGTnRzNlgwWTFvcXdEMnd2WExXc05YcmlHaEtBN1d4cDRWcEMyWGFQVVU3dlNFalQyRnc4Ujl4Z1FnV3Z3Ym5rdFE?oc=5\" target=\"_blank\">Funding India’s AI Startups – Assessing IndiaAI Startup Financing Pillar (2024)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IMPRI Impact and Policy Research Institute</font>",
+   "fetched_at": "2026-12-31T11:48:01+00:00"
   }
  ]
 }

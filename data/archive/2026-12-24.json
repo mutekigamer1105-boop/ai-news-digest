@@ -10091,6 +10091,50 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPMjF0NnVnNjRqcm1MMzBZRWdpR3pJWDJndnUxUFlRUXhMT29TQmJ3VktVcUt2OFV3eGR4aC1XZHlHTlRjeFp3TkcyVHY1NU9hT2FyUDdOdUVqTzFlZWxDMEZMQTJuX2E3RDRKT3oxU1dMOVBJdGR5a1ZGRVpEVDkxeUM1cEo5QQ?oc=5\" target=\"_blank\">OpenAI披露AI智能体集体办婚礼：17个AI花5小时造出中国仙侠世界</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
    "fetched_at": "2026-12-30T11:28:08+00:00"
+  },
+  {
+   "id": "web-1155-fb756e244a",
+   "source_id": "news",
+   "source_name": "新浪网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "163KB 中文诗词训练的AI 女儿，把婚礼办成了国产MMO 风格|Heart of the Lake|OpenAI|AI 婚礼_新浪新闻 - 新浪网",
+   "summary": "163KB 中文诗词训练的AI 女儿，把婚礼办成了国产MMO 风格|Heart of the Lake|OpenAI|AI 婚礼_新浪新闻 &nbsp;&nbsp; 新浪网",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1lNDZLOUg2VW5vb01oLVNCd3dBRU9NTExTcW00NTl4UHkwTEdPR1BVNzltb1J2NWItVndZWThHei1HM2dhd21wQzBjTTE1T3l6blBUNThFM01xckVCS2dkc1I5QQ?oc=5",
+   "published_at": "2026-12-24T04:40:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1lNDZLOUg2VW5vb01oLVNCd3dBRU9NTExTcW00NTl4UHkwTEdPR1BVNzltb1J2NWItVndZWThHei1HM2dhd21wQzBjTTE1T3l6blBUNThFM01xckVCS2dkc1I5QQ?oc=5\" target=\"_blank\">163KB 中文诗词训练的AI 女儿，把婚礼办成了国产MMO 风格|Heart of the Lake|OpenAI|AI 婚礼_新浪新闻</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪网</font>",
+   "fetched_at": "2026-12-31T11:48:01+00:00"
+  },
+  {
+   "id": "web-1169-78a94f741f",
+   "source_id": "news",
+   "source_name": "新浪网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "从“针对中文降智”到“男孩因AI 轻生”，今天的科技新闻太沉重|Claude|OpenAI|Kimi|王高飞|特斯拉_新浪新闻 - 新浪网",
+   "summary": "从“针对中文降智”到“男孩因AI 轻生”，今天的科技新闻太沉重|Claude|OpenAI|Kimi|王高飞|特斯拉_新浪新闻 &nbsp;&nbsp; 新浪网",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82QkpXRGp0SFVNOUVUTnoydEo1aXpFTmd2UUtxM0pESXppWXFJc1VnSWVLZ2pnaFlPU29VclFlTi0xb3E0WGd3cFF0T0tJQmFPa2lQSXVmNFdKMHlEQlBfcWFoSQ?oc=5",
+   "published_at": "2026-12-24T04:08:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE82QkpXRGp0SFVNOUVUTnoydEo1aXpFTmd2UUtxM0pESXppWXFJc1VnSWVLZ2pnaFlPU29VclFlTi0xb3E0WGd3cFF0T0tJQmFPa2lQSXVmNFdKMHlEQlBfcWFoSQ?oc=5\" target=\"_blank\">从“针对中文降智”到“男孩因AI 轻生”，今天的科技新闻太沉重|Claude|OpenAI|Kimi|王高飞|特斯拉_新浪新闻</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪网</font>",
+   "fetched_at": "2026-12-31T11:48:01+00:00"
   }
  ]
 }
