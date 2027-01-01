@@ -12232,6 +12232,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQQUcyRHkxX3F6eVZseFVCWnJrc0VXckRpdzUtZmQ3TUpsQ1lzWGpJOU1HSnh6TFIwY0RIT0JLUDc2TE4tZVBNc1RiX2IwSjFISzFyc2p2SkdaUjI1UnF5eUhlMnlIX2xrTGtGUmg4ZlhHOWJTbktILVc5RHF5LUZNQ1RYM2YtdXpMODcwdGtNQURCQk1IUXJYcXFHOFdZQkdVemc?oc=5\" target=\"_blank\">Evaluating operational intelligence in large language models through reasoning calibration, objective inference, and evidence correlation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Frontiers</font>",
    "fetched_at": "2026-12-31T11:48:01+00:00"
+  },
+  {
+   "id": "web-783-b5902334a9",
+   "source_id": "news",
+   "source_name": "中央网络安全和信息化委员会办公室",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "我国加速推进人工智能赋能科学研究 - 中央网络安全和信息化委员会办公室",
+   "summary": "我国加速推进人工智能赋能科学研究 &nbsp;&nbsp; 中央网络安全和信息化委员会办公室",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Wc1M4WlVPRTFIZ0ZMM3h3UHFqdzNDNGlGc0hGZllOd2l6LWl2UW96SE9jV0c3b2dpbXFUbl91ajN1TG93VWxQSDNNOEotMDFPM0lYQXVEZmJ1MVRsTGpIb1FZUTZwakk?oc=5",
+   "published_at": "2026-12-16T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "治理"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Wc1M4WlVPRTFIZ0ZMM3h3UHFqdzNDNGlGc0hGZllOd2l6LWl2UW96SE9jV0c3b2dpbXFUbl91ajN1TG93VWxQSDNNOEotMDFPM0lYQXVEZmJ1MVRsTGpIb1FZUTZwakk?oc=5\" target=\"_blank\">我国加速推进人工智能赋能科学研究</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中央网络安全和信息化委员会办公室</font>",
+   "fetched_at": "2027-01-01T12:00:26+00:00"
   }
  ]
 }

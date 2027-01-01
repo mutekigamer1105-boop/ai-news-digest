@@ -5215,6 +5215,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQZUEtbWlTaWtWX0dYU2dvc0dCT3c4TW8wQS1nOWFVUWp4NU1nNFVxZXMybmhIWTlLVWlUalRVVk5JUVNrdVRfQVVRTlVtNWtwTndFTWlpOEZ1WW9OZi1peUNJNFZMRHdVWXQ1VkhNNkxkS1dVNjFNWGtPenNtYjJyVkdnZzF1ZXNzUWsxbjlPbm5EcDNTVkdaYkN6ckdlTkRrTmJqWUFQOXUtVTJTWGVTYnZlUzM?oc=5\" target=\"_blank\">EXCLUSIVE: OpenAI works to understand full scope of agent activity as user data leak emerges</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
    "fetched_at": "2026-10-01T04:06:56+00:00"
+  },
+  {
+   "id": "web-274-4dad6bbc42",
+   "source_id": "news",
+   "source_name": "ASCE Library",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Automated Compliance Checking for BIM Models via a Large Language Model–Driven BIM-to-Text Paradigm - ASCE Library",
+   "summary": "Automated Compliance Checking for BIM Models via a Large Language Model–Driven BIM-to-Text Paradigm &nbsp;&nbsp; ASCE Library",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nZ1lST1ZjZWhNM0EwQWdScFRvUnhLRGYteHdZanJFM0pVbW53VUF1Rm9yZ2IwVG9BQTNfaFBVZUpnbjBGdnlRSGtyQXRjSE1Rak5UMTdteGl5WGlta1VUOXJRQQ?oc=5",
+   "published_at": "2026-09-27T17:37:20+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nZ1lST1ZjZWhNM0EwQWdScFRvUnhLRGYteHdZanJFM0pVbW53VUF1Rm9yZ2IwVG9BQTNfaFBVZUpnbjBGdnlRSGtyQXRjSE1Rak5UMTdteGl5WGlta1VUOXJRQQ?oc=5\" target=\"_blank\">Automated Compliance Checking for BIM Models via a Large Language Model–Driven BIM-to-Text Paradigm</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ASCE Library</font>",
+   "fetched_at": "2027-01-01T12:00:26+00:00"
   }
  ]
 }

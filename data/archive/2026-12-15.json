@@ -12504,6 +12504,49 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPQUhrblVieU5VbGZHSEZJWmlNTjIxMVFwYTVZaDRQWml3RGRKMW1kNTFlNHBVTHRzazlZUzNRSkM4RjNqRDlxUVk0WDBjd0ZlTEJrM2hCYkJvMzFRUDdCV1JOdVVZM1dTYzRLQWdPbkxFaUxOV1kteGJJLVFKZ0VkSGZn?oc=5\" target=\"_blank\">Oracle says it completed OpenAI project early, boosting investor outlook</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FT Chinese</font>",
    "fetched_at": "2026-12-30T11:28:08+00:00"
+  },
+  {
+   "id": "web-786-86ed0b8420",
+   "source_id": "news",
+   "source_name": "观察者网",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "杰弗里·萨克斯：关于AI发展，我必须提出警告 - 观察者网",
+   "summary": "杰弗里·萨克斯：关于AI发展，我必须提出警告 &nbsp;&nbsp; 观察者网",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nN1F1OWNfRU9CTWZsOVVxWjFGQy13bmdBMGJQMGtMV0ZWdWNGVWw4d2tVVUZQRldLZWZtQWw3QlJlTzFiVlpQVy1XTUNsOHgxcnBaRUlMVVoteEVPbXlhU1lSN2xNdEVnbnVn?oc=5",
+   "published_at": "2026-12-15T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1nN1F1OWNfRU9CTWZsOVVxWjFGQy13bmdBMGJQMGtMV0ZWdWNGVWw4d2tVVUZQRldLZWZtQWw3QlJlTzFiVlpQVy1XTUNsOHgxcnBaRUlMVVoteEVPbXlhU1lSN2xNdEVnbnVn?oc=5\" target=\"_blank\">杰弗里·萨克斯：关于AI发展，我必须提出警告</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">观察者网</font>",
+   "fetched_at": "2027-01-01T12:00:26+00:00"
+  },
+  {
+   "id": "web-646-ea1c609f1d",
+   "source_id": "news",
+   "source_name": "CryptoSlate",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Senate AI model release restriction bill passage date Odds & Prediction Market Analysis - CryptoSlate",
+   "summary": "Senate AI model release restriction bill passage date Odds & Prediction Market Analysis &nbsp;&nbsp; CryptoSlate",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaGV2N3Mxem1GRkVlNGZxWXZwR29jaGMyelJHanp2Um03ZEFVRkNsMUV2U2JfT2gwVGVoZDBOM2tXcmFzZ09Dd042VUdkSWpZZWNKb1dyX1dFZlkxUUJ5cXZzOWhzSVFKakJVcFFnVFN2ajN3OFlHQlk5RENfbUFpSTdGUTBjUjZaeFJ5LWVGR3dnRDQ1V19FYW9sWXhSdw?oc=5",
+   "published_at": "2026-12-15T01:52:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPaGV2N3Mxem1GRkVlNGZxWXZwR29jaGMyelJHanp2Um03ZEFVRkNsMUV2U2JfT2gwVGVoZDBOM2tXcmFzZ09Dd042VUdkSWpZZWNKb1dyX1dFZlkxUUJ5cXZzOWhzSVFKakJVcFFnVFN2ajN3OFlHQlk5RENfbUFpSTdGUTBjUjZaeFJ5LWVGR3dnRDQ1V19FYW9sWXhSdw?oc=5\" target=\"_blank\">Senate AI model release restriction bill passage date Odds & Prediction Market Analysis</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CryptoSlate</font>",
+   "fetched_at": "2027-01-01T12:00:26+00:00"
   }
  ]
 }
