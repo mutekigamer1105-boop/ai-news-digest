@@ -6309,6 +6309,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPajlicGVNdlR4N1MxdHJNa0lrTnRsYjRXZEhNdDl6U1NHSlBVUXk0SFgtemM0LXdid1AzQ0htekgwdGVyNk54NFZHUjN1Z3ZNaXNMVWkzZ05nNHhHdjhEOGdOSHRpZWZyYkZWQ2pzb0VJVHJVRm5wT19HQ2NDaEpwZVI3TkdWYkpBZGVXcUxscGlqcmVPSXZLeWEtZmQwSjR2NzVXU2hTSzlMQk1heXVETDJacVZIYzUyOHlMRtIBvAFBVV95cUxQcENvQlJpLURCZ1FNdDEwcFZLQUI4OWJfSWdfN2dhVUZZWUpINXdUUlNmbHFEckc0T0RJMUdFMFVRVmluVHNiSUhaT1BuUGZNVzdyT1lBbDROdzlWcHpFSk5pRDNIWXlVSDlDbm5seENNZm5tNDc3SkY3V1NZcUJzVktiNUNDV0JpV05ic0UtLUw5eDRyUk5XMFJmRzFUa0Q5WmpxbWMtZjBJbE1wbzRRRWRubjM0X25LeUhyMw?oc=5\" target=\"_blank\">Chinese AI firms shunned US delegation over sanctions fears, commission says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
    "fetched_at": "2026-09-29T04:05:44+00:00"
+  },
+  {
+   "id": "web-1126-66468e7472",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "zh",
+   "source_credibility": 1.0,
+   "title": "GPT-6 Astra：面向工作场景的下一代智能模型 - OpenAI",
+   "summary": "GPT-6 Astra：面向工作场景的下一代智能模型 &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fRWlCMVkzWXM5d1JLc1ZacERIbDBxNjZTLWxNci1zaWhWSF9ncWdGQzc2YUNIOG9wZUY2a1RualUwSFRtcTYxRkp3QkJRY3BZVXpVVTBELVpRdFJvVkhIMUhDQVp6RDA5Mld6bjFSem9KamJwT0stWg?oc=5",
+   "published_at": "2026-09-12T12:19:26+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1fRWlCMVkzWXM5d1JLc1ZacERIbDBxNjZTLWxNci1zaWhWSF9ncWdGQzc2YUNIOG9wZUY2a1RualUwSFRtcTYxRkp3QkJRY3BZVXpVVTBELVpRdFJvVkhIMUhDQVp6RDA5Mld6bjFSem9KamJwT0stWg?oc=5\" target=\"_blank\">GPT-6 Astra：面向工作场景的下一代智能模型</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2027-01-02T10:59:42+00:00"
   }
  ]
 }

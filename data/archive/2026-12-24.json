@@ -10135,6 +10135,52 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE82QkpXRGp0SFVNOUVUTnoydEo1aXpFTmd2UUtxM0pESXppWXFJc1VnSWVLZ2pnaFlPU29VclFlTi0xb3E0WGd3cFF0T0tJQmFPa2lQSXVmNFdKMHlEQlBfcWFoSQ?oc=5\" target=\"_blank\">从“针对中文降智”到“男孩因AI 轻生”，今天的科技新闻太沉重|Claude|OpenAI|Kimi|王高飞|特斯拉_新浪新闻</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪网</font>",
    "fetched_at": "2026-12-31T11:48:01+00:00"
+  },
+  {
+   "id": "web-1153-ce4c0c9d4f",
+   "source_id": "news",
+   "source_name": "腾讯新闻",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI披露AI智能体集体办婚礼：17个AI花5小时造出中国仙侠世界 - 腾讯新闻",
+   "summary": "OpenAI披露AI智能体集体办婚礼：17个AI花5小时造出中国仙侠世界 &nbsp;&nbsp; 腾讯新闻",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jcE1SVzhUSzZuVHBmUTlfbDdiZExzZmpid3c2Yml1NmxRUTZYRVd5REpKMXhib05DaEdVS1hFV3k2bFNFYkVyZXFRTFJOLU9HcFpBQ2VB?oc=5",
+   "published_at": "2026-12-24T08:26:19+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jcE1SVzhUSzZuVHBmUTlfbDdiZExzZmpid3c2Yml1NmxRUTZYRVd5REpKMXhib05DaEdVS1hFV3k2bFNFYkVyZXFRTFJOLU9HcFpBQ2VB?oc=5\" target=\"_blank\">OpenAI披露AI智能体集体办婚礼：17个AI花5小时造出中国仙侠世界</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">腾讯新闻</font>",
+   "fetched_at": "2027-01-02T10:59:42+00:00"
+  },
+  {
+   "id": "web-1127-2a68e948c2",
+   "source_id": "news",
+   "source_name": "36Kr",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI内部17个智能体办了场仙侠婚礼？官方公布失控调查报告 - 36Kr",
+   "summary": "OpenAI内部17个智能体办了场仙侠婚礼？官方公布失控调查报告 &nbsp;&nbsp; 36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRT3lLLW1iVm5GcktSN05EcmN5aUxTR3lYcklBUUc0RGpiYjlaUkY2U00zTDJ3RVFyNy1pN29WMUh0dGJxYUhudS1XOHdRQQ?oc=5",
+   "published_at": "2026-12-24T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRT3lLLW1iVm5GcktSN05EcmN5aUxTR3lYcklBUUc0RGpiYjlaUkY2U00zTDJ3RVFyNy1pN29WMUh0dGJxYUhudS1XOHdRQQ?oc=5\" target=\"_blank\">OpenAI内部17个智能体办了场仙侠婚礼？官方公布失控调查报告</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">36Kr</font>",
+   "fetched_at": "2027-01-02T10:59:42+00:00"
   }
  ]
 }

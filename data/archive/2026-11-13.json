@@ -14555,6 +14555,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ra2NFM0hTM2pNRFlibzJfRzE3TElfbkhHNjYxMnFiTjYtVjVnMUpxUWw2eU44MXh4dlE0T0MxakZsVzlhSWtaT3RULXpZNHg5d0ZtaExOcHJpT2dSalg0VXZmV1N1Ykh3T2Eyb1F6Zms?oc=5\" target=\"_blank\">ChatGPT 钱包正式上线</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
    "fetched_at": "2026-12-19T09:46:35+00:00"
+  },
+  {
+   "id": "web-1200-113761b120",
+   "source_id": "news",
+   "source_name": "CEO Economy",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "谷歌新一代机器人模型在奔驰装配线上达到96%成功率，OpenAI则将机器人团队并入核心研究部门 - CEO Economy",
+   "summary": "谷歌新一代机器人模型在奔驰装配线上达到96%成功率，OpenAI则将机器人团队并入核心研究部门 &nbsp;&nbsp; CEO Economy",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVXZ4Y3FiNjk0c3A3a1RqeDFCREIyX1B6X1NFcjhYRVpmZWZIUWttVEFmb3hBbGVMQUFwZmUwbm9LYVFvZWxrbkdEdE8zdnlRckw2TkRyMFcyVl9ub0F0YzAtYThiZkxnQ1pEakFMWHVzTllLN2drMVNJY0hiUTZNSmRvQ1h1VmFfcUJj?oc=5",
+   "published_at": "2026-11-13T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVXZ4Y3FiNjk0c3A3a1RqeDFCREIyX1B6X1NFcjhYRVpmZWZIUWttVEFmb3hBbGVMQUFwZmUwbm9LYVFvZWxrbkdEdE8zdnlRckw2TkRyMFcyVl9ub0F0YzAtYThiZkxnQ1pEakFMWHVzTllLN2drMVNJY0hiUTZNSmRvQ1h1VmFfcUJj?oc=5\" target=\"_blank\">谷歌新一代机器人模型在奔驰装配线上达到96%成功率，OpenAI则将机器人团队并入核心研究部门</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CEO Economy</font>",
+   "fetched_at": "2027-01-02T10:59:42+00:00"
   }
  ]
 }

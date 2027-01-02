@@ -12844,6 +12844,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FSVlXRzNUTF9NMHpFUzZ5R2JNWUlxZkRyY3NVMWpmMUE4aHhIdjJoZGpXakRCR3FvV1U3QzAyVWkwRU9tZG5fTngybWkxRkhiSUFDaVZuN0t3Zw?oc=5\" target=\"_blank\">Retell 借助 OpenAI 模型支持每月 1 亿次通话</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
    "fetched_at": "2026-12-26T10:45:18+00:00"
+  },
+  {
+   "id": "web-1196-d401e47564",
+   "source_id": "news",
+   "source_name": "CEO Economy",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "甲骨文与OpenAI联手打造以ChatGPT调用企业软件的新模式 - CEO Economy",
+   "summary": "甲骨文与OpenAI联手打造以ChatGPT调用企业软件的新模式 &nbsp;&nbsp; CEO Economy",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RTjlTT2ViT3h0R0pseWZvaEdDbThWblhCZFJvb3B3eHNma3kyeEJQSnI2V2g4UUxBRFdYNzR2dTRSNXdEOG90NFZzS25TeXhVZ0N2RFBUeGhiUVNmNXZfYjU2VEZPdFZBNHgtaw?oc=5",
+   "published_at": "2026-10-27T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5RTjlTT2ViT3h0R0pseWZvaEdDbThWblhCZFJvb3B3eHNma3kyeEJQSnI2V2g4UUxBRFdYNzR2dTRSNXdEOG90NFZzS25TeXhVZ0N2RFBUeGhiUVNmNXZfYjU2VEZPdFZBNHgtaw?oc=5\" target=\"_blank\">甲骨文与OpenAI联手打造以ChatGPT调用企业软件的新模式</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CEO Economy</font>",
+   "fetched_at": "2027-01-02T10:59:42+00:00"
   }
  ]
 }

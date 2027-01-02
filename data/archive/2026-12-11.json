@@ -12142,6 +12142,27 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RMUpNcU92U0NfREVwUlIwRXo5U3Q1TzkzUGRMX1FIWHhiU3pWcUFfQkRpdmlLRk5iVUdva0VJdUtxMFJIOEZsMzZyQUZHMElOZW1hUVlWTk05ZllDcEE?oc=5\" target=\"_blank\">Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">InfoQ.cn</font>",
    "fetched_at": "2026-12-30T11:28:08+00:00"
+  },
+  {
+   "id": "web-101-d05a053bd3",
+   "source_id": "news",
+   "source_name": "Nature",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Medical AI education needs a contextual translation layer - Nature",
+   "summary": "Medical AI education needs a contextual translation layer &nbsp;&nbsp; Nature",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zWnc2T05NQ1dHdk12eEJ5eTVIS0p4NEFIaDROOFVXYUFlYkRaVVQwdEw3WmlmeWxBaVBZWVpkcXhqWFI1X29WZnBBRTA5Qi1mdUIyLU5SUnoxb0hqWUVr?oc=5",
+   "published_at": "2026-12-11T08:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zWnc2T05NQ1dHdk12eEJ5eTVIS0p4NEFIaDROOFVXYUFlYkRaVVQwdEw3WmlmeWxBaVBZWVpkcXhqWFI1X29WZnBBRTA5Qi1mdUIyLU5SUnoxb0hqWUVr?oc=5\" target=\"_blank\">Medical AI education needs a contextual translation layer</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nature</font>",
+   "fetched_at": "2027-01-02T10:59:42+00:00"
   }
  ]
 }

@@ -11632,6 +11632,72 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBDOTIyU1lXSE9mNHVFNWJ6QnJFMWwwV3lxa1VlcUxaUHdVTF80MnBRcl84YmlDMnM5WTZKaE1XU0FYTTA?oc=5\" target=\"_blank\">Claude 6 Release Date: When Will Claude Opus 6 and Fable 6 Come Out?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fello AI</font>",
    "fetched_at": "2027-01-01T12:00:26+00:00"
+  },
+  {
+   "id": "web-717-7e0c1ce2bc",
+   "source_id": "news",
+   "source_name": "The Japan Times",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Former OpenAI and Anthropic researchers detail effort to lower safety standards, court documents show - The Japan Times",
+   "summary": "Former OpenAI and Anthropic researchers detail effort to lower safety standards, court documents show &nbsp;&nbsp; The Japan Times",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNW05bEkxdjBOWGZia3Q5MVhyNFVfa1k5MVVFMk8yalNvRUpvLUFYVjRIUzNXbjlvX3ZyX2xnMUR0U3pIeFFaaW1kRUdZOEFRUlhOeURLYmNJUGxaamVnUlAzTDRORmlhaTlwaFNraDRCVUp6VFFiRWJSTTNiTmpnQVhjcy1laFNnSnpVc0ZqOG9lVWJI?oc=5",
+   "published_at": "2026-12-29T22:47:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPNW05bEkxdjBOWGZia3Q5MVhyNFVfa1k5MVVFMk8yalNvRUpvLUFYVjRIUzNXbjlvX3ZyX2xnMUR0U3pIeFFaaW1kRUdZOEFRUlhOeURLYmNJUGxaamVnUlAzTDRORmlhaTlwaFNraDRCVUp6VFFiRWJSTTNiTmpnQVhjcy1laFNnSnpVc0ZqOG9lVWJI?oc=5\" target=\"_blank\">Former OpenAI and Anthropic researchers detail effort to lower safety standards, court documents show</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Japan Times</font>",
+   "fetched_at": "2027-01-02T10:59:42+00:00"
+  },
+  {
+   "id": "web-455-e1e767d9d6",
+   "source_id": "news",
+   "source_name": "Decrypt",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too - Decrypt",
+   "summary": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too &nbsp;&nbsp; Decrypt",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EWGpBN1lMWmZMOE5iOEJreGpDQW9YaUpNREUtTHNRQzhZOU9VbzUtemROSGtNWklnWl9SMF82el9hbEF0eEp5ZEJIZHA3aDdkY2xEYmxzMlRKeWpIYVhIeVh1UFJlUHJhcUhzbzA5dUZTaVNVWmgwQVo4Q054Zw?oc=5",
+   "published_at": "2026-12-29T17:30:20+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5EWGpBN1lMWmZMOE5iOEJreGpDQW9YaUpNREUtTHNRQzhZOU9VbzUtemROSGtNWklnWl9SMF82el9hbEF0eEp5ZEJIZHA3aDdkY2xEYmxzMlRKeWpIYVhIeVh1UFJlUHJhcUhzbzA5dUZTaVNVWmgwQVo4Q054Zw?oc=5\" target=\"_blank\">Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Decrypt</font>",
+   "fetched_at": "2027-01-02T10:59:42+00:00"
+  },
+  {
+   "id": "web-1088-969d6941d1",
+   "source_id": "news",
+   "source_name": "Baidu AI Cloud",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "企业级AI智能体平台新突破：旗舰模型深度集成实践 - Baidu AI Cloud",
+   "summary": "企业级AI智能体平台新突破：旗舰模型深度集成实践 &nbsp;&nbsp; Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pVWx3X1NlUDNtOHl2SUxLZ01mYXhSRE81VkZJWHJJcEowX2RsT2JDMWVHMHY0QzJDcHFNVEpxX3hQV0ozNUlVMXdSdFR4M2RlSXc4ejJBWEpUTDg?oc=5",
+   "published_at": "2026-12-29T07:52:24+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pVWx3X1NlUDNtOHl2SUxLZ01mYXhSRE81VkZJWHJJcEowX2RsT2JDMWVHMHY0QzJDcHFNVEpxX3hQV0ozNUlVMXdSdFR4M2RlSXc4ejJBWEpUTDg?oc=5\" target=\"_blank\">企业级AI智能体平台新突破：旗舰模型深度集成实践</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Baidu AI Cloud</font>",
+   "fetched_at": "2027-01-02T10:59:42+00:00"
   }
  ]
 }

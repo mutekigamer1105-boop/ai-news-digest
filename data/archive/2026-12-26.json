@@ -6120,6 +6120,29 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQTW0tSzRnUS1rdWkyZUlDdlNRVTVIMkwzNGx6UFZVWGNOazRZRkdnelowVmthYkEwWFRsaE5RRUdwaEZwakhNd0tOT0FmanNUTlV3TmxkSWp2Zk10ZHBxZzRzdlpaSGZyck5lXzB6SGFzc0l1QUJFZmh1T21mMUVuTE5n?oc=5\" target=\"_blank\">An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
    "fetched_at": "2026-12-28T12:42:57+00:00"
+  },
+  {
+   "id": "web-1154-8b56bb1e28",
+   "source_id": "news",
+   "source_name": "腾讯新闻",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告 - 腾讯新闻",
+   "summary": "OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告 &nbsp;&nbsp; 腾讯新闻",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50dVI0Uk5rSjcyQmQxaVloaTZZZ29aSVVZSzIxU0tGdGVvVW1BRDdlSm02MDRmeDE3bFFaZ2ZCZWk1RVduTDd0TjhhRkw5V1pCNnZBd1hB?oc=5",
+   "published_at": "2026-12-26T05:31:39+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE50dVI0Uk5rSjcyQmQxaVloaTZZZ29aSVVZSzIxU0tGdGVvVW1BRDdlSm02MDRmeDE3bFFaZ2ZCZWk1RVduTDd0TjhhRkw5V1pCNnZBd1hB?oc=5\" target=\"_blank\">OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">腾讯新闻</font>",
+   "fetched_at": "2027-01-02T10:59:42+00:00"
   }
  ]
 }

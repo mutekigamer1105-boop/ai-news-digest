@@ -7805,6 +7805,49 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HdFlaa2xNT0pIVlA1d2dCUTdXZkhYcy1MODZQQVJrTzlsUEppOWlSQkZuUkZsWDBLY1VxcmNxclB3R3VybVVMQjRqOFJ2YU1uc0lzN2pkb29oZlVBVGVDYlNHZw?oc=5\" target=\"_blank\">Agent 们给自己造了身体结婚，穿中式礼服说我爱你|OpenAI|Agent_新浪新闻</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪网</font>",
    "fetched_at": "2026-12-31T11:48:01+00:00"
+  },
+  {
+   "id": "web-91-2c7f39b503",
+   "source_id": "news",
+   "source_name": "Abadia de Montserrat",
+   "source_type": "media",
+   "source_lang": "en",
+   "source_credibility": 0.62,
+   "title": "A Good and Merciful God, Who Goes Beyond Artificial Intelligence - Abadia de Montserrat",
+   "summary": "A Good and Merciful God, Who Goes Beyond Artificial Intelligence &nbsp;&nbsp; Abadia de Montserrat",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUlR2UWM5OU44RzljOTgwTTFLT3NoTkZzcnVKU0EzQTVCTDF5OXRPTTNES3g2TUtQVEdIanVya1JGUUxIVGtsRUhiZDBNTVA5ek1rWnhiQTgxbUlqSmVzdG1UbF9NMEFHUElOU0FMWGU5TkdzSUp1QkFaRlVLTXRGNExaTTRaU1RKeXpSbV9QMUwzNGFQVFpUcUlpUUl0eTFuSTFQaUkxb3U?oc=5",
+   "published_at": "2026-12-25T12:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUlR2UWM5OU44RzljOTgwTTFLT3NoTkZzcnVKU0EzQTVCTDF5OXRPTTNES3g2TUtQVEdIanVya1JGUUxIVGtsRUhiZDBNTVA5ek1rWnhiQTgxbUlqSmVzdG1UbF9NMEFHUElOU0FMWGU5TkdzSUp1QkFaRlVLTXRGNExaTTRaU1RKeXpSbV9QMUwzNGFQVFpUcUlpUUl0eTFuSTFQaUkxb3U?oc=5\" target=\"_blank\">A Good and Merciful God, Who Goes Beyond Artificial Intelligence</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Abadia de Montserrat</font>",
+   "fetched_at": "2027-01-02T10:59:42+00:00"
+  },
+  {
+   "id": "web-1171-1a72d6a9c6",
+   "source_id": "news",
+   "source_name": "https://www.me.news/",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了 - https://www.me.news/",
+   "summary": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了 &nbsp;&nbsp; https://www.me.news/",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zR3Q0b29XLTlUZ1FTNWFBcS1sdjBpWjhUQUJFNVdvWXZ0Ql9zMWZnVENnRmpxcWJLb3pzQmFrYks2SXBQM25nSzJ2QQ?oc=5",
+   "published_at": "2026-12-25T01:13:15+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zR3Q0b29XLTlUZ1FTNWFBcS1sdjBpWjhUQUJFNVdvWXZ0Ql9zMWZnVENnRmpxcWJLb3pzQmFrYks2SXBQM25nSzJ2QQ?oc=5\" target=\"_blank\">OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://www.me.news/</font>",
+   "fetched_at": "2027-01-02T10:59:42+00:00"
   }
  ]
 }

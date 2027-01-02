@@ -5931,6 +5931,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFA4OFd6NjRmbWZVNGJYV3JIX21JNVJ6ZXdHc0dHaTc4MFhGTnRzNlgwWTFvcXdEMnd2WExXc05YcmlHaEtBN1d4cDRWcEMyWGFQVVU3dlNFalQyRnc4Ujl4Z1FnV3Z3Ym5rdFE?oc=5\" target=\"_blank\">Funding India’s AI Startups – Assessing IndiaAI Startup Financing Pillar (2024)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IMPRI Impact and Policy Research Institute</font>",
    "fetched_at": "2026-12-31T11:48:01+00:00"
+  },
+  {
+   "id": "web-1047-6479652c60",
+   "source_id": "news",
+   "source_name": "CSDN",
+   "source_type": "media",
+   "source_lang": "zh",
+   "source_credibility": 0.62,
+   "title": "AI智能体落地：从任务颗粒度重排到可量化生产力提升 - CSDN",
+   "summary": "AI智能体落地：从任务颗粒度重排到可量化生产力提升 &nbsp;&nbsp; CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUYlljbTZwMTVrVUxLajVpRHJrdVQ3LUlnSkwwV3NOYUsxN245UzN5c0xBaTNYZ2xSWC1qSnhTdWpSaGFzeEE2ZWR1dEs0UWthdEJsalpFaTlQaW5SQ0VR?oc=5",
+   "published_at": "2026-12-27T05:04:25+00:00",
+   "author_handle": null,
+   "builder_id": "sundar-pichai",
+   "builder_name": "Sundar Pichai",
+   "tags": [
+    "AI",
+    "Agent"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUYlljbTZwMTVrVUxLajVpRHJrdVQ3LUlnSkwwV3NOYUsxN245UzN5c0xBaTNYZ2xSWC1qSnhTdWpSaGFzeEE2ZWR1dEs0UWthdEJsalpFaTlQaW5SQ0VR?oc=5\" target=\"_blank\">AI智能体落地：从任务颗粒度重排到可量化生产力提升</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CSDN</font>",
+   "fetched_at": "2027-01-02T10:59:42+00:00"
   }
  ]
 }

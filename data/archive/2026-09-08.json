@@ -11392,6 +11392,28 @@
    "engagement": 0.0,
    "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE96ems4SEYySDlhdEpSVkpsVmR6MzhiRmdsSzdsN1BDSURzZjN3NVhnRHdxOW94N1lzdi10ZU12S3FNRk5IOWRZMmdsZTFFQzl2LVdvT2liMHJjRGxrMUE?oc=5\" target=\"_blank\">OpenAI 首曝“AI 造 AI”内部数据，2028 年冲击 AI 研究员！黄仁勋高调祝贺：AGI 已到来</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">InfoQ.cn</font>",
    "fetched_at": "2026-12-11T20:19:56+00:00"
+  },
+  {
+   "id": "web-1120-e5854f6f1b",
+   "source_id": "openai-blog",
+   "source_name": "OpenAI Blog",
+   "source_type": "official",
+   "source_lang": "zh",
+   "source_credibility": 1.0,
+   "title": "关于纳维–斯托克斯千禧年大奖难题 - OpenAI",
+   "summary": "关于纳维–斯托克斯千禧年大奖难题 &nbsp;&nbsp; OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WOC1OQXRXd2xLd2VsOHRGcHBzYW1uSzM5d0ZUVGRmYm81YXJfNjBJM2JiMGtGbi1ERkJWT1MzRkFnRjFZLW84WnNoZmxKekFkbUNTWE5fMUxJclZ5dmVrR0FTZjZtaGxUVVZB?oc=5",
+   "published_at": "2026-09-08T07:00:00+00:00",
+   "author_handle": null,
+   "builder_id": "sam-altman",
+   "builder_name": "Sam Altman",
+   "tags": [
+    "AI",
+    "模型"
+   ],
+   "engagement": 0.0,
+   "raw_text": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5WOC1OQXRXd2xLd2VsOHRGcHBzYW1uSzM5d0ZUVGRmYm81YXJfNjBJM2JiMGtGbi1ERkJWT1MzRkFnRjFZLW84WnNoZmxKekFkbUNTWE5fMUxJclZ5dmVrR0FTZjZtaGxUVVZB?oc=5\" target=\"_blank\">关于纳维–斯托克斯千禧年大奖难题</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>",
+   "fetched_at": "2027-01-02T10:59:42+00:00"
   }
  ]
 }
